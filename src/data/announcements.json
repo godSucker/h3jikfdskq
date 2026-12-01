@@ -12664,5 +12664,69 @@
       }
     ],
     "link": "/bingo"
+  },
+  {
+    "id": "pvp-1796108573719-0",
+    "date": "2026-12-01T07:02:31.027Z",
+    "category": "pvp",
+    "title": "Сезон PvP 355",
+    "items": [
+      {
+        "id": "pvp-355",
+        "name": "Сезон PvP 355",
+        "pvpSeason": 355,
+        "exactDateLabel": "15 декабря",
+        "exactDateStart": "2026-12-01T07:02:20.805200+00:00",
+        "exactDateEnd": "2026-12-15T06:59:57.315108+00:00",
+        "pvpRewardTiers": [
+          {
+            "tier": 1,
+            "items": [
+              {
+                "amount": 5,
+                "id": "Material_Jackpot_Token"
+              }
+            ]
+          },
+          {
+            "tier": 2,
+            "items": [
+              {
+                "amount": 5,
+                "id": "Material_Event_Token"
+              }
+            ]
+          },
+          {
+            "tier": 3,
+            "items": [
+              {
+                "amount": 1,
+                "id": "Material_Gacha_Token"
+              }
+            ]
+          },
+          {
+            "tier": 4,
+            "items": [
+              {
+                "amount": 1000,
+                "id": "hardcurrency"
+              }
+            ]
+          },
+          {
+            "tier": 5,
+            "items": [
+              {
+                "amount": 1,
+                "id": "Specimen_BD_11"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "link": "/guides#pvp-seasons"
   }
 ]
