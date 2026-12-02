@@ -396,3 +396,9 @@
 {"ts":"2026-12-01T10:11:52.144Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":10,"promoActive":9}
 {"ts":"2026-12-01T11:03:00.383Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":10,"promoActive":9}
 {"ts":"2026-12-01T12:01:48.115Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":9.9,"promoActive":9}
+{"ts":"2026-12-02T07:02:57.979Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":9.1,"promoActive":9}
+{"ts":"2026-12-02T08:03:38.750Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":9.1,"promoActive":9}
+{"ts":"2026-12-02T09:03:36.300Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":9,"promoActive":9}
+{"ts":"2026-12-02T10:12:08.125Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":9,"promoActive":11}
+{"ts":"2026-12-02T11:02:36.692Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":9,"promoActive":11}
+{"ts":"2026-12-02T12:02:19.871Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":8.9,"promoActive":11}

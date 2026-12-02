@@ -12376,7 +12376,7 @@
         "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_tech_v2-ru.jpg",
         "price": null,
         "ribbon": null,
-        "discountPercent": null,
+        "discountPercent": 60,
         "exactDateLabel": "2 — 4 декабря",
         "exactDateStart": "2026-12-02T10:00:00+00:00",
         "exactDateEnd": "2026-12-04T10:00:00+00:00",
@@ -12728,5 +12728,18 @@
       }
     ],
     "link": "/guides#pvp-seasons"
+  },
+  {
+    "id": "evoDiscount-1796206429852",
+    "date": "2026-12-02T10:12:22.449Z",
+    "category": "evoDiscount",
+    "title": "Скидка на технический центр: золото 60% · серебро 60%",
+    "items": [
+      {
+        "id": "evo-discount-2026-12-02T10:12:10.147Z",
+        "name": "Скидка на технический центр: золото 60% · серебро 60%"
+      }
+    ],
+    "link": "/evolution/evotech-calculator"
   }
 ]
