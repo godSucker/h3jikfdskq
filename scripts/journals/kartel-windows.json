@@ -2,11 +2,6 @@
   "version": 1,
   "bootstrapAt": "2026-10-16T17:19:22.836Z",
   "filters": {
-    "PayWall_Sprint_121_independence_2021": {
-      "first": null,
-      "start": "2026-07-03T10:00:00.000Z",
-      "end": "2026-07-06T10:00:00.000Z"
-    },
     "gacha_pack_starwars": {
       "first": null,
       "start": "2026-07-30T10:00:00.000Z",
