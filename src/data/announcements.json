@@ -12376,7 +12376,7 @@
         "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_tech_v2-ru.jpg",
         "price": null,
         "ribbon": null,
-        "discountPercent": 60,
+        "discountPercent": null,
         "exactDateLabel": "2 — 4 декабря",
         "exactDateStart": "2026-12-02T10:00:00+00:00",
         "exactDateEnd": "2026-12-04T10:00:00+00:00",

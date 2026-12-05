@@ -5,8 +5,6 @@
     "Mutants-Jackpot-Advertisement": 30000,
     "Mutants-Promo-Gacha-Gachaboss": 30,
     "Mutants-Promo-Gacha-Gothic": 30,
-    "Mutants-Promo-TechCenter-HC": 60,
-    "Mutants-Promo-TechCenter-SC": 60,
     "Mutants-StartHC": 250,
     "Mutants-WritePermissionsMinimalLevel": 5,
     "Mutants-WritePermissionsReminder": 72,
@@ -79,6 +77,18 @@
       "name": "Mutants-Promo-TechCenter-SC",
       "from": null,
       "to": 60
+    },
+    {
+      "ts": "2026-12-05T07:03:02.709Z",
+      "name": "Mutants-Promo-TechCenter-HC",
+      "from": 60,
+      "to": null
+    },
+    {
+      "ts": "2026-12-05T07:03:02.709Z",
+      "name": "Mutants-Promo-TechCenter-SC",
+      "from": 60,
+      "to": null
     }
   ]
 }
