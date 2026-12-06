@@ -59,6 +59,7 @@ interface TgChatMemberUpdate {
   new_chat_member?: TgMember
 }
 interface TgMessage {
+  message_id?: number
   chat: TgChat
   from?: TgUser
   text?: string
@@ -69,18 +70,19 @@ export interface TgUpdate {
   message?: TgMessage
 }
 
+// Без username: его текст в сообщении Telegram авто-линкует как упоминание, даже без
+// parse_mode - бот писал бы невольный пинг человеку из базы спамеров в каждом посте.
 const userLabel = (u: TgUser) => {
   const name = [u.first_name, u.last_name].filter(Boolean).join(' ') || 'без имени'
-  return `${name} (${u.username ? '@' + u.username : 'без username'}, id ${u.id})`
+  return `${name} (id ${u.id})`
 }
 
-// Короткая подпись для объявления в чат: имя и username без id; чужой текст, поэтому
-// без переводов строк и с ограничением длины.
+// Короткая подпись для объявления в чат: только имя, без username и без id; чужой
+// текст, поэтому без переводов строк и с ограничением длины.
 const publicLabel = (u: TgUser) => {
   const name = [u.first_name, u.last_name].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim()
   const short = name.length > 40 ? `${name.slice(0, 40)}…` : name
-  const who = short || 'Без имени'
-  return u.username ? `${who} (@${u.username})` : who
+  return short || 'Без имени'
 }
 
 const LOLS_RU: Record<LolsVerdict, string> = {
@@ -227,6 +229,15 @@ async function onFlagged(
     } catch (err) {
       error = `\n⚠️ Ошибка применения: ${err instanceof Error ? err.message : String(err)}`
     }
+    // Бан с revokeMessages должен сам стереть всё от человека, но на практике
+    // переживают форварды (баг, замечен 2026-12-06: спам-форвард остался после бана
+    // по отложенной перепроверке) - поэтому вдобавок явно удаляем то, что сами видели
+    // от него с момента входа (store.rememberMessage в onMessage), а не полагаемся
+    // только на побочный эффект бана.
+    const messageIds = await safe(() => store.takeMessages(chatKey, userId), [])
+    await Promise.all(
+      messageIds.map((id) => deps.api.deleteMessage(chat.id, id).catch(() => {})),
+    )
     if (!error) {
       await deps.api
         .sendText(chat.id, `🚫 ${publicLabel(user)} забанен навсегда: найден в базе спамеров.`)
@@ -250,6 +261,15 @@ async function onMessage(msg: TgMessage, deps: GuardDeps): Promise<boolean> {
   const chatKey = String(msg.chat.id)
   const joinedAt = await safe(() => store.joinedAt(chatKey, msg.from!.id), null)
   if (joinedAt === null) return false
+  // Запоминаем id до рубильника частоты проверок ниже: даже сообщение, для которого
+  // базу сейчас не спросили (слишком рано после прошлой проверки), должно быть
+  // стёрто, если человека забанят позже - по этому сообщению или по расписанию.
+  if (typeof msg.message_id === 'number') {
+    await safe(
+      () => store.rememberMessage(chatKey, msg.from!.id, msg.message_id!, deps.nowSec()),
+      undefined,
+    )
+  }
   if (!(await safe(() => store.claimMessageCheck(chatKey, msg.from!.id), false))) return false
   const check = await deps.spamDb(msg.from.id)
   if (check.verdict === 'banned') {

@@ -21,6 +21,10 @@ export interface BotApi {
   sendText(chatId: ChatId, text: string): Promise<void>
   getMemberStatus(chatId: ChatId, userId: number): Promise<string>
   getMember(chatId: ChatId, userId: number): Promise<ChatMemberInfo>
+  // Best-effort зачистка конкретных сообщений (например форвардов, которые
+  // revoke_messages при бане не всегда стирает); бот должен быть админом с правом
+  // удаления сообщений.
+  deleteMessage(chatId: ChatId, messageId: number): Promise<void>
 }
 
 export function createBotApi(token: string, fetchImpl: typeof fetch = fetch): BotApi {
@@ -62,6 +66,9 @@ export function createBotApi(token: string, fetchImpl: typeof fetch = fetch): Bo
     },
     async getMemberStatus(chatId, userId) {
       return (await this.getMember(chatId, userId)).status
+    },
+    async deleteMessage(chatId, messageId) {
+      await call('deleteMessage', { chat_id: chatId, message_id: messageId })
     },
   }
 }
