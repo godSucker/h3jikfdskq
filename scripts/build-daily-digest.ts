@@ -37,6 +37,13 @@ import fs from 'node:fs/promises'
 import path from 'node:path'
 import { runMain } from './lib/run-main'
 import { selectTodayShopItems, shopOfferSpecimenId } from '../src/lib/today-shop-items'
+import {
+  buildPanelData,
+  normalizeMutant,
+  orbBuildsFor,
+  orbIdsFromBuild,
+} from '../src/lib/stats/panel-data'
+import { renderStatsCard } from '../src/lib/stats/telegram-card-render'
 
 const ROOT = process.cwd()
 // DIGEST_SITE_ORIGIN - только для ручных тестов вне CI: archivist-library.com
@@ -55,6 +62,9 @@ interface AnnouncementItemLike {
   exactDateStart?: string | null
   specimenId?: string | null
   pvpRewardTiers?: { tier: number; items: { amount: number; id: string }[] }[]
+  // Специмены ВНУТРИ пака (shopitems.xml ArticleItem, см. detect-shop-forecast.ts) -
+  // оригинальный регистр (Specimen_BA_09), не lowercase.
+  packMutants?: string[]
 }
 interface AnnouncementLike {
   id: string
@@ -97,14 +107,17 @@ const ruDateLabel = (d: Date) => {
 
 // Порядок карточек в альбоме - todayShop первым (Женя 2026-11-25: "последний
 // скрин в посте по сути должен быть первым" - раньше был последним). exchange
-// возвращён в область 2026-11-25 (Женя настоял: "обменники(все)").
-const CATEGORY_ORDER = ['todayShop', 'exchange', 'pvp', 'evoDiscount', 'madnessDiscount']
+// возвращён в область 2026-11-25 (Женя настоял: "обменники(все)"). box
+// возвращён 2026-12-06 (Женя: отдельно просит скрины боксов) - сразу после
+// todayShop, рядом с паками/мутантами из того же магазина.
+const CATEGORY_ORDER = ['todayShop', 'box', 'exchange', 'pvp', 'evoDiscount', 'madnessDiscount']
 const CATEGORY_ICON: Record<string, string> = {
   exchange: '💱',
   pvp: '🥊',
   evoDiscount: '🧪',
   madnessDiscount: '🎡',
   todayShop: '🛒',
+  box: '📦',
 }
 const CATEGORY_LABEL: Record<string, string> = {
   exchange: 'Обменники',
@@ -112,6 +125,7 @@ const CATEGORY_LABEL: Record<string, string> = {
   evoDiscount: 'Скидка на эво',
   madnessDiscount: 'Скидка на рулетку',
   todayShop: 'Сегодня в магазине',
+  box: 'Боксы',
 }
 // Хэштег на категорию, виден в подписи внизу поста - для поиска по каналу
 // (юзер 2026-11-23, по образцу его же канала mutants_mgg_fb: там один тег на
@@ -122,6 +136,7 @@ const CATEGORY_HASHTAG: Record<string, string> = {
   evoDiscount: '#MGGdiscount',
   madnessDiscount: '#MGGdiscount',
   todayShop: '#MGGshop',
+  box: '#MGGshop',
 }
 
 // --- Вердикт-движок подписи (юзер 2026-11-23, брейншторм по образцу его
@@ -139,15 +154,18 @@ interface MutantLite {
 let mutantsById: Map<string, MutantLite> = new Map()
 let goldCoverage: Set<string> = new Set()
 let boxIds: Set<string> = new Set()
+// Полные записи мутантов (не урезанный MutantLite) - нужны только для
+// Satori-карточки пак-мутантов (buildPanelData хочет весь объект).
+let mutantsRawById: Map<string, any> = new Map()
 
 async function loadVerdictData(): Promise<void> {
-  const mutants = await readJson<{ id: string; name: string; tier?: string | null }[]>(
-    'src/data/mutants/mutants.json',
-    [],
-  )
+  // any - полная запись мутанта нужна как есть (buildPanelData принимает
+  // rawMutant: any), доставать из неё только name/tier для MutantLite ниже.
+  const mutants = await readJson<any[]>('src/data/mutants/mutants.json', [])
   mutantsById = new Map(
     mutants.map((m) => [m.id.toLowerCase(), { name: m.name, tier: m.tier ?? null }]),
   )
+  mutantsRawById = new Map(mutants.map((m) => [m.id.toLowerCase(), m]))
 
   interface BingoLike {
     mutants: { specimenId: string }[]
@@ -245,6 +263,81 @@ function isBoxOffer(rawId: string): boolean {
   return boxIds.has(afterSprint.toLowerCase()) || boxIds.has(withoutShopPrefix.toLowerCase())
 }
 
+// Уровень/звезда для Satori-карточки пак-мутанта - то же, что стат-бот
+// показывает по умолчанию, когда игрок просит мутанта без модификаторов
+// (DEFAULT_LEVEL в bot-parser.ts, старшая доступная звезда).
+const CARD_LEVEL = 30
+const CARD_ATK_MULTIPLIERS = { 1: 1, 2: 1 }
+
+// specimenId - lowercase id. null, если мутанта нет в mutants.json вообще
+// (награда ещё не резолвится на сайте) - рендерить нечего.
+async function renderPackMutantCard(specimenId: string): Promise<Buffer | null> {
+  const raw = mutantsRawById.get(specimenId)
+  if (!raw) return null
+  const normalized = normalizeMutant(raw)
+  const starIndex = normalized.availableStars.size > 0 ? Math.max(...normalized.availableStars) : 0
+  // Сферовка №1 с сайта, если она есть у мутанта - "со сферовками", как
+  // просил Женя 2026-12-06, а не голые слоты (дефолт стат-бота без модификатора
+  // ничего не подставляет сам, см. bot-parser.ts - сборку нужно запросить явно).
+  const builds = orbBuildsFor(String(raw.id ?? specimenId))
+  let basicOrbIds: (string | null)[] | undefined
+  let specialOrbId: string | null = null
+  if (builds.length > 0) {
+    const fromBuild = orbIdsFromBuild(builds[0], normalized.basicSlotCount)
+    basicOrbIds = fromBuild.basicOrbIds
+    specialOrbId = fromBuild.specialOrbId
+  }
+  const panel = buildPanelData(raw, {
+    level: CARD_LEVEL,
+    starIndex,
+    basicOrbIds,
+    specialOrbId,
+    orbBuildIndex: builds.length > 0 ? 0 : null,
+    atkMultipliers: CARD_ATK_MULTIPLIERS,
+  })
+  return renderStatsCard({
+    panel,
+    level: CARD_LEVEL,
+    starIndex,
+    atkMultipliers: CARD_ATK_MULTIPLIERS,
+  })
+}
+
+// Женя 2026-12-06: мут внутри пака с тиром 3 и выше (т.е. тир вообще есть -
+// '4none' значит тира нет или он худший, см. tierBucket) - отдельное фото со
+// статами и сферовкой, как даёт стат-бот, не громоздкая модалка сайта.
+// Дедуп по специмену на весь todayShop-пост: один и тот же мут в двух паках в
+// один день - редкость, но карточку всё равно шлём один раз. Без рендера -
+// чтобы --dry-run мог показать, кого бы отрендерил, не дёргая CDN/Satori.
+function collectPackMutantSpecimens(todayShop: AnnouncementLike): string[] {
+  const seen = new Set<string>()
+  for (const x of todayShop.items) {
+    for (const rawSid of x.packMutants ?? []) {
+      const sid = rawSid.toLowerCase()
+      if (seen.has(sid)) continue
+      if (tierBucket(mutantsById.get(sid)?.tier) === '4none') continue
+      seen.add(sid)
+    }
+  }
+  return [...seen]
+}
+
+async function packMutantCardJobs(
+  todayShop: AnnouncementLike,
+  specimenIds: string[],
+): Promise<ImageJob[]> {
+  const jobs: ImageJob[] = []
+  for (const sid of specimenIds) {
+    try {
+      const buffer = await renderPackMutantCard(sid)
+      if (buffer) jobs.push({ announcement: todayShop, buffer })
+    } catch (err) {
+      console.error(`[digest] карточка пак-мутанта ${sid} не отрендерилась:`, err)
+    }
+  }
+  return jobs
+}
+
 // Основная строка подписи для ОДНОЙ записи дайджеста (область сузена до
 // todayShop/pvp/evoDiscount/madnessDiscount, юзер 2026-11-25):
 // todayShop - по 1 офферу в строку (Женя: "чуть другой формат... по 1
@@ -274,10 +367,24 @@ function captionLineFor(a: AnnouncementLike): string {
         const verdict = mutantVerdict(specimenId)
         return verdict ? `${x.name ?? x.id} (${verdict})` : (x.name ?? x.id)
       }
+      // Пак с фиксированным содержимым (shopitems.xml ArticleItem) - в самом id
+      // нет specimen_*, зато есть packMutants. Женя 2026-12-06: упоминать имена
+      // мутантов внутри пака в подписи (тир - только если он у мутанта есть).
+      if (x.packMutants && x.packMutants.length > 0) {
+        const names = x.packMutants.map((sid) => {
+          const m = mutantsById.get(sid.toLowerCase())
+          const label = m?.name ?? sid
+          return m?.tier ? `${label} тир ${m.tier}` : label
+        })
+        return `${x.name ?? x.id} (${names.join(', ')})`
+      }
       if (isBoxOffer(x.id)) return `${x.name ?? x.id} (покупать не советуем)`
       return x.name ?? x.id
     })
     return `${icon} ${a.title}:\n${parts.join(',\n')}`
+  }
+  if (a.category === 'box') {
+    return `${icon} ${a.title} — покупать не советуем`
   }
   if (a.category === 'evoDiscount') {
     const goldPct = /золото (\d+)%/.exec(a.title)?.[1]
@@ -291,9 +398,14 @@ function captionLineFor(a: AnnouncementLike): string {
   return `${icon} ${a.title}`
 }
 
+// url - обычный живой скрин (screenshot-today-shop/screenshot-announcement,
+// Chromium на отдельном Vercel-запросе); buffer - готовый PNG, отрендеренный
+// тут же в процессе (Satori-карточка мутанта из пака, см. packMutantCardJobs) -
+// для него сети вообще не нужно, только отправка в альбом.
 interface ImageJob {
   announcement: AnnouncementLike
-  url: string
+  url?: string
+  buffer?: Buffer
 }
 
 // todayShop - синтетическая запись (см. main()), страница сама вычисляет
@@ -352,11 +464,18 @@ async function sendAlbum(
   for (let i = 0; i < jobs.length; i++) {
     const job = jobs[i]
     try {
-      const res = await fetch(job.url, { signal: AbortSignal.timeout(30_000) })
-      if (!res.ok) throw new Error(`HTTP ${res.status}`)
-      const buffer = Buffer.from(await res.arrayBuffer())
+      let buffer: Buffer
+      if (job.buffer) {
+        buffer = job.buffer
+      } else if (job.url) {
+        const res = await fetch(job.url, { signal: AbortSignal.timeout(30_000) })
+        if (!res.ok) throw new Error(`HTTP ${res.status}`)
+        buffer = Buffer.from(await res.arrayBuffer())
+      } else {
+        throw new Error('job has neither url nor buffer')
+      }
       const field = `file${i}`
-      form.append(field, new Blob([buffer]), `${field}.png`)
+      form.append(field, new Blob([new Uint8Array(buffer)]), `${field}.png`)
       // БЕЗ parse_mode: подпись с 2026-11-23 несёт настоящие игровые имена
       // (мутант/бокс/бинго-доска) - те несут "_"/"*"/"[" (реальные примеры,
       // см. тот же класс бага в telegram-admin-bot.ts), Markdown-парсинг на
@@ -406,13 +525,14 @@ async function main() {
   }
 
   const announcements = await readJson<AnnouncementLike[]>('src/data/announcements.json', [])
-  // Область дайджеста - ТОЛЬКО pvp/evoDiscount/madnessDiscount из обычных
+  // Область дайджеста - pvp/evoDiscount/madnessDiscount/box из обычных
   // announcements.json-категорий (юзер 2026-11-25, после фидбека Жени - см.
-  // докстринг файла). shopForecast/dailyNews тоже не отсюда - их несёт
-  // отдельная синтетическая категория 'todayShop' (todayShopItems ниже):
-  // срез уже известных офферов из ЛЮБОЙ (не обязательно сегодняшней) записи
-  // этих категорий, чей exactDateStart приходится именно на сегодня.
-  const DIGEST_CATEGORIES = new Set(['exchange', 'pvp', 'evoDiscount', 'madnessDiscount'])
+  // докстринг файла; box возвращён 2026-12-06). shopForecast/dailyNews тоже не
+  // отсюда - их несёт отдельная синтетическая категория 'todayShop'
+  // (todayShopItems ниже): срез уже известных офферов из ЛЮБОЙ (не обязательно
+  // сегодняшней) записи этих категорий, чей exactDateStart приходится именно
+  // на сегодня.
+  const DIGEST_CATEGORIES = new Set(['exchange', 'pvp', 'evoDiscount', 'madnessDiscount', 'box'])
   const todays = announcements.filter(
     (a) => DIGEST_CATEGORIES.has(a.category) && mskDateKey(new Date(a.date)) === todayKey,
   )
@@ -484,9 +604,16 @@ async function main() {
     todays.map(async (a) => ({ announcement: a, url: await resolveImageUrl(a) })),
   )
 
+  // Карточки пак-мутантов - сразу после фото самого todayShop (это его
+  // детализация), перед exchange/box/pvp/..., не отдельной строкой подписи.
+  const todayShopAnnouncement = todays.find((a) => a.category === 'todayShop')
+  const packSpecimenIds = todayShopAnnouncement
+    ? collectPackMutantSpecimens(todayShopAnnouncement)
+    : []
+
   if (dryRun) {
     console.log(
-      `[digest] --dry-run: за ${todayKey} отправилось бы ${jobs.length} карточек (до ${Math.ceil(jobs.length / MAX_ALBUM_SIZE)} альбомов):`,
+      `[digest] --dry-run: за ${todayKey} отправилось бы ${jobs.length} карточек + ${packSpecimenIds.length} карточек пак-мутантов (до ${Math.ceil((jobs.length + packSpecimenIds.length) / MAX_ALBUM_SIZE)} альбомов):`,
     )
     console.log(caption)
     if (truncated) {
@@ -497,7 +624,15 @@ async function main() {
     }
     for (const j of jobs)
       console.log(`  - [${j.announcement.category}] ${j.announcement.title} -> ${j.url}`)
+    for (const sid of packSpecimenIds)
+      console.log(`  - [pack-mutant] ${mutantsById.get(sid)?.name ?? sid} -> Satori-карточка`)
     return
+  }
+
+  if (todayShopAnnouncement && packSpecimenIds.length > 0) {
+    const todayShopIdx = jobs.findIndex((j) => j.announcement === todayShopAnnouncement)
+    const packJobs = await packMutantCardJobs(todayShopAnnouncement, packSpecimenIds)
+    if (packJobs.length > 0) jobs.splice(todayShopIdx + 1, 0, ...packJobs)
   }
 
   const creds = getCreds()

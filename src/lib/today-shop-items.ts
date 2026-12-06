@@ -109,6 +109,12 @@ export function selectTodayShopItems<T extends TodayShopItemLike>(
     const specimen = shopOfferSpecimenId(it.id)
     if (specimen && shopForecastSpecimens.has(specimen)) return false
     if (shopForecastStrippedIds.has(strippedId(it.id))) return false
+    // "BACK FOR 24H ONLY" - чистый teaser на распродажу, которая тем же днём
+    // уже попадает сюда как обычный shopForecast-оффер со своей ценой; без
+    // specimen-id в своём собственном id (BANNER_24H_RE в detect-daily-news.ts)
+    // через два фильтра выше не отсеивается (юзер 2026-12-06: убрать всё, что
+    // дублирует уже добавленное в магазин).
+    if (/^daily_news_shop_24h_/i.test(strippedId(it.id))) return false
     return true
   })
 
