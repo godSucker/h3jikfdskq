@@ -54,6 +54,7 @@ beforeEach(() => {
       status: 'member',
       user: { id, first_name: 'Вася', username: 'vasya' },
     })),
+    deleteMessage: vi.fn(async () => {}),
   }
 })
 
@@ -62,7 +63,8 @@ describe('joins', () => {
     expect(await handleGuardUpdate(join(), deps({ ban: true }))).toBe('join')
     expect(api.banMember).not.toHaveBeenCalled()
     expect(sent).toHaveLength(1)
-    expect(sent[0]).toContain('Вася (@vasya, id 7)')
+    expect(sent[0]).toContain('Вася (id 7)')
+    expect(sent[0]).not.toContain('@vasya')
     expect(sent[0]).toContain('LOLS: чист - нет в базе спамеров')
     expect(sent[0]).not.toContain('24')
   })
@@ -88,9 +90,7 @@ describe('joins', () => {
       join({ first_name: 'Вася', last_name: 'Спамов' }),
       deps({ lols: 'banned', ban: true }),
     )
-    expect(chatTexts()).toEqual([
-      '🚫 Вася Спамов (@vasya) забанен навсегда: найден в базе спамеров.',
-    ])
+    expect(chatTexts()).toEqual(['🚫 Вася Спамов забанен навсегда: найден в базе спамеров.'])
   })
 
   it('the chat announcement has no id, no line breaks and a bounded name', async () => {
@@ -284,13 +284,32 @@ describe('rechecking people who joined recently', () => {
 
     now.t += 600
     verdicts.value = 'banned'
-    expect(await handleGuardUpdate(msgFrom(7), d)).toBe('recheck')
+    expect(await handleGuardUpdate(msgFrom(7, { message_id: 501 }), d)).toBe('recheck')
     expect(api.banMember).toHaveBeenCalledWith(CHAT, 7, { revokeMessages: true })
-    expect(chatTexts()).toEqual(['🚫 Вася (@vasya) забанен навсегда: найден в базе спамеров.'])
+    expect(chatTexts()).toEqual(['🚫 Вася забанен навсегда: найден в базе спамеров.'])
     expect(
       sent.some((t) => t.includes('Перепроверка') && t.includes('при входе в базе не было')),
     ).toBe(true)
     expect(await store.joinedAt(String(CHAT), 7)).toBeNull()
+    // Бан не всегда стирает форварды сам (баг 2026-12-06) - сообщение, по которому
+    // человека поймали, бот теперь удаляет явно, а не только через revokeMessages.
+    expect(api.deleteMessage).toHaveBeenCalledWith(CHAT, 501)
+  })
+
+  it('messages seen before the ban lands are deleted even when caught by the later sweep, not the triggering one', async () => {
+    const store = createMemoryStore()
+    const now = { t: NOW }
+    const { d, verdicts } = flippingDeps(store, now)
+    await handleGuardUpdate(join(), d)
+    // Пока база молчит, человек шлёт форвард - запоминается id, проверка чиста.
+    await handleGuardUpdate(msgFrom(7, { message_id: 777 }), d)
+    api.sendText.mockClear()
+
+    now.t += 3700 // пора по расписанию
+    verdicts.value = 'banned'
+    await handleGuardUpdate(msgFrom(99), d) // пишет кто-то другой, перепроверка едет попутно
+    expect(api.banMember).toHaveBeenCalledWith(CHAT, 7, { revokeMessages: true })
+    expect(api.deleteMessage).toHaveBeenCalledWith(CHAT, 777)
   })
 
   it('a message from someone who did not just join costs nothing: no database call', async () => {

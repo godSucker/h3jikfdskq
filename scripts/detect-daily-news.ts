@@ -37,6 +37,27 @@ import type { DateSource } from '../src/lib/announcement-schema'
 
 // Баннер "BACK FOR 24H ONLY" - см. сдвиг дат и подмену блока в конце fetch.
 const BANNER_24H_RE = /^Daily_news_shop_24h_/i
+
+// itemId-паттерны, для которых localisation_ru.txt никогда не даёт перевод
+// (см. комментарий у resolveName) - общая русская подпись вместо сырого
+// английского id. Юзер подтвердил 2026-12-06, что обменник/зал испытаний/
+// джекпот-уикенд стоит оставлять в дайджесте (это ротации/события, не
+// дубликат обычного шопа) - значит их имя тоже должно быть читаемым.
+const KNOWN_UNLOCALIZED_BANNERS: { pattern: RegExp; label: string }[] = [
+  {
+    pattern: /^Daily_news_exchange_office_block_\d+_\d{4}$/i,
+    label: 'Скоро: обновление зала обмена',
+  },
+  {
+    pattern: /^Daily_news_challenge_hall_block_\d+_\d{4}$/i,
+    label: 'Скоро: обновление зала испытаний',
+  },
+  { pattern: /^Daily_news_tech_v2$/i, label: 'Скоро: скидка техцентра' },
+  {
+    pattern: /^daily_news_jackpot_madness_weekend_\w+$/i,
+    label: 'Скоро: уикенд джекпота рулетки',
+  },
+]
 const DAILYPOPUP_URL = 'https://s-beta.kobojo.com/mutants/gameconfig/dailypopup.xml'
 const SHOPITEMS_URL = 'https://s-beta.kobojo.com/mutants/gameconfig/shopitems.xml'
 const LOC_RU_URL = 'https://s-beta.kobojo.com/mutants/gameconfig/localisation_ru.txt'
@@ -190,6 +211,16 @@ async function buildShopItemIndex(): Promise<Map<string, ShopItemInfo>> {
         .replace(/_(description|payment_text|tooltip)$/, '')
       const byCaption = lookup(strippedKey) ?? lookup(caption)
       if (byCaption && byCaption.length <= 80) return balanceQuotes(byCaption)
+    }
+    // Эти баннеры (teaser-ы на ротации/скидки/события) никогда не находятся в
+    // localisation_ru.txt - похоже, игра никогда не показывает их текстом, только
+    // локализованной картинкой (news_*-ru.jpg). Без перевода в loc-файле честнее
+    // дать общую русскую подпись, чем протащить сырой английский id на сайт (юзер,
+    // 2026-12-06: "Daily News Exchange Office Block 11 2026" - писать "условно
+    // скидка/ротация обменника", без выдумывания названия конкретного зала - сам id
+    // его не называет).
+    for (const { pattern, label } of KNOWN_UNLOCALIZED_BANNERS) {
+      if (pattern.test(itemId)) return label
     }
     return itemId
       .replace(/^#\w+-\d+-/, '')

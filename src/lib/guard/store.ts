@@ -10,6 +10,10 @@ const FIRST_DAY_EVERY_SEC = 3600
 const LATER_EVERY_SEC = 6 * 3600
 const MESSAGE_CHECK_EVERY_SEC = 600
 const EXEMPT_SEC = 30 * 86400
+// Сколько id сообщений человека помним на удаление и как долго - бот редко молчит
+// дольше пары суток до бана, а безлимитный список/вечный ключ в Redis не нужен.
+const MESSAGE_IDS_TTL_SEC = 2 * 86400
+const MESSAGE_IDS_LIMIT = 20
 
 // Первые сутки проверяем каждый час (там основной риск), дальше раз в 6 часов.
 export function nextCheckAt(nowSec: number, joinedAtSec: number): number {
@@ -36,11 +40,18 @@ export interface GuardStore {
   // Админ сказал ".разбан": этого человека перепроверка и повторный вход больше не банят.
   exempt(userId: number): Promise<void>
   isExempt(userId: number): Promise<boolean>
+  // Сообщения человека с момента входа - на случай, если его забанят позже
+  // (перепроверка/расписание) и понадобится явно удалить то, что revokeMessages при
+  // бане не стёр (замечены переживающие форварды).
+  rememberMessage(chatId: string, userId: number, messageId: number, nowSec: number): Promise<void>
+  // Забирает и стирает запомненные id - дважды одно и то же сообщение не удаляем.
+  takeMessages(chatId: string, userId: number): Promise<number[]>
 }
 
 export function createRedisStore(redis: Redis): GuardStore {
   const joined = (chat: string) => `guard:joined:${chat}`
   const dueKey = (chat: string) => `guard:due:${chat}`
+  const msgsKey = (chat: string, userId: number) => `guard:msgs:${chat}:${userId}`
   return {
     async recordJoin(chat, userId, ts) {
       await redis.hset(joined(chat), { [userId]: ts })
@@ -94,6 +105,20 @@ export function createRedisStore(redis: Redis): GuardStore {
     async isExempt(userId) {
       return (await redis.exists(`guard:exempt:${userId}`)) > 0
     },
+    // nowSec тут не нужен - срок хранения в Redis сам считает EXPIRE; параметр есть
+    // в сигнатуре только потому, что in-memory версии (тесты) TTL эмулируют вручную.
+    async rememberMessage(chat, userId, messageId, _nowSec) {
+      const key = msgsKey(chat, userId)
+      await redis.lpush(key, messageId)
+      await redis.ltrim(key, 0, MESSAGE_IDS_LIMIT - 1)
+      await redis.expire(key, MESSAGE_IDS_TTL_SEC)
+    },
+    async takeMessages(chat, userId) {
+      const key = msgsKey(chat, userId)
+      const ids = (await redis.lrange<number>(key, 0, -1)) ?? []
+      await redis.del(key)
+      return ids
+    },
   }
 }
 
@@ -103,6 +128,7 @@ export function createMemoryStore(): GuardStore & { _joined: Map<string, number>
   const dueMap = new Map<string, number>()
   const claims = new Set<string>()
   const exempts = new Set<number>()
+  const msgs = new Map<string, { id: number; at: number }[]>()
   const k = (c: string, u: number | string) => `${c}|${u}`
   return {
     _joined: joinedMap,
@@ -144,6 +170,20 @@ export function createMemoryStore(): GuardStore & { _joined: Map<string, number>
     },
     async isExempt(u) {
       return exempts.has(u)
+    },
+    async rememberMessage(c, u, messageId, nowSec) {
+      const key = k(c, u)
+      const list = [{ id: messageId, at: nowSec }, ...(msgs.get(key) ?? [])].slice(
+        0,
+        MESSAGE_IDS_LIMIT,
+      )
+      msgs.set(key, list)
+    },
+    async takeMessages(c, u) {
+      const key = k(c, u)
+      const list = msgs.get(key) ?? []
+      msgs.delete(key)
+      return list.map((m) => m.id)
     },
   }
 }
