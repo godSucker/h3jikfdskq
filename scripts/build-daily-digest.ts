@@ -44,6 +44,8 @@ import {
   orbIdsFromBuild,
 } from '../src/lib/stats/panel-data'
 import { renderStatsCard } from '../src/lib/stats/telegram-card-render'
+import orbsRaw from '../src/data/materials/orbs.json'
+import materialsRaw from '../src/data/materials/material.json'
 
 const ROOT = process.cwd()
 // DIGEST_SITE_ORIGIN - только для ручных тестов вне CI: archivist-library.com
@@ -65,6 +67,8 @@ interface AnnouncementItemLike {
   // Специмены ВНУТРИ пака (shopitems.xml ArticleItem, см. detect-shop-forecast.ts) -
   // оригинальный регистр (Specimen_BA_09), не lowercase.
   packMutants?: string[]
+  // Не-мутантские награды пака/адвент-бокса (ресурсы/сферы) - см. detect-shop-forecast.ts.
+  packRewards?: { name: string; type: string; amount: number }[]
 }
 interface AnnouncementLike {
   id: string
@@ -263,6 +267,33 @@ function isBoxOffer(rawId: string): boolean {
   return boxIds.has(afterSprint.toLowerCase()) || boxIds.has(withoutShopPrefix.toLowerCase())
 }
 
+// Не-мутантские награды пака/адвент-бокса (packRewards) - на сайте по клику
+// открывается лист состава (AnnouncementCard.astro, getRewardLabel из
+// bingo-textures.ts), но тот резолвер тянет craft-simulator.ts -> raw-text
+// импорт .txt через Vite-плагин, который голый tsx не понимает (см. комментарий
+// про границу tsx/Vite в today-shop-items.ts). Вместо полного резолвера -
+// прямой лукап по тем же JSON (orbs.json/material.json), которых обычно
+// достаточно для содержимого паков; необычный id просто человекочитаемо
+// причёсываем, а не падаем.
+const orbNameById = new Map((orbsRaw as { id: string; name: string }[]).map((o) => [o.id, o.name]))
+const materialNameById = new Map(
+  (materialsRaw as { id: string; name: string }[]).map((m) => [m.id, m.name]),
+)
+const CURRENCY_WORD: Record<string, string> = { hardcurrency: 'золота', softcurrency: 'серебра' }
+
+function rewardLabel(reward: { name: string; type: string; amount: number }): string {
+  const currencyWord = CURRENCY_WORD[reward.type]
+  if (currencyWord) return `${reward.amount.toLocaleString('ru-RU')} ${currencyWord}`
+  const known = orbNameById.get(reward.name) ?? materialNameById.get(reward.name)
+  const label =
+    known ??
+    reward.name
+      .replace(/^(Material_|orb_)/i, '')
+      .replace(/_/g, ' ')
+      .trim()
+  return `${reward.amount}× ${label}`
+}
+
 // Уровень/звезда для Satori-карточки пак-мутанта - то же, что стат-бот
 // показывает по умолчанию, когда игрок просит мутанта без модификаторов
 // (DEFAULT_LEVEL в bot-parser.ts, старшая доступная звезда).
@@ -364,20 +395,27 @@ function captionLineFor(a: AnnouncementLike): string {
     const parts = a.items.map((x) => {
       const specimenId = shopOfferSpecimenId(x.id)
       if (specimenId) {
-        const verdict = mutantVerdict(specimenId)
-        return verdict ? `${x.name ?? x.id} (${verdict})` : (x.name ?? x.id)
+        // Тир пишем явно числом, не только вердиктом - юзер 2026-12-07:
+        // "в подписи у ламы не написан тир" (вердикт был, тира самого не было).
+        const tier = mutantsById.get(specimenId)?.tier
+        const bits = [tier ? `тир ${tier}` : null, mutantVerdict(specimenId)].filter(
+          (b): b is string => !!b,
+        )
+        return bits.length > 0 ? `${x.name ?? x.id} (${bits.join(', ')})` : (x.name ?? x.id)
       }
-      // Пак с фиксированным содержимым (shopitems.xml ArticleItem) - в самом id
-      // нет specimen_*, зато есть packMutants. Женя 2026-12-06: упоминать имена
-      // мутантов внутри пака в подписи (тир - только если он у мутанта есть).
-      if (x.packMutants && x.packMutants.length > 0) {
-        const names = x.packMutants.map((sid) => {
-          const m = mutantsById.get(sid.toLowerCase())
-          const label = m?.name ?? sid
-          return m?.tier ? `${label} тир ${m.tier}` : label
-        })
-        return `${x.name ?? x.id} (${names.join(', ')})`
-      }
+      // Пак с фиксированным содержимым (shopitems.xml ArticleItem) и/или
+      // адвент-бокс с ресурсной наградой - в самом id нет specimen_*. Женя
+      // 2026-12-06/07: упоминать мутантов внутри пака (с тиром, если есть) и,
+      // раз на сайте по клику уже открывается состав, писать текстом и
+      // ресурсные награды (packRewards) - у адвент-бокса мутантов нет вообще,
+      // только награда.
+      const mutantParts = (x.packMutants ?? []).map((sid) => {
+        const m = mutantsById.get(sid.toLowerCase())
+        const label = m?.name ?? sid
+        return m?.tier ? `${label} тир ${m.tier}` : label
+      })
+      const contentParts = [...mutantParts, ...(x.packRewards ?? []).map(rewardLabel)]
+      if (contentParts.length > 0) return `${x.name ?? x.id} (${contentParts.join(', ')})`
       if (isBoxOffer(x.id)) return `${x.name ?? x.id} (покупать не советуем)`
       return x.name ?? x.id
     })
@@ -496,11 +534,25 @@ async function sendAlbum(
   form.append('chat_id', channelId)
   form.append('media', JSON.stringify(media))
 
-  const res = await fetch(`https://api.telegram.org/bot${botToken}/sendMediaGroup`, {
-    method: 'POST',
-    body: form,
-  })
-  if (!res.ok) throw new Error(`sendMediaGroup ${res.status}: ${await res.text()}`)
+  // НАЙДЕНО 2026-12-07: этот fetch был без try/catch - сетевой сбой (голый
+  // "fetch failed", без HTTP-статуса) падал необработанным исключением через
+  // main() и ронял весь скрипт (exit 1) раньше, чем успевал записаться итоговый
+  // лог или текстовый фолбэк; пост в тот день ушёл только со второго часового
+  // прогона. Раз уже собрали карточки в память - сетевой сбой именно здесь не
+  // повод терять весь альбом молча, тем более других альбомов/прогонов может
+  // не быть: считаем chunk целиком неудавшимся, чтобы main() включил текстовый
+  // фолбэк, как для любой другой неудачной карточки.
+  try {
+    const res = await fetch(`https://api.telegram.org/bot${botToken}/sendMediaGroup`, {
+      method: 'POST',
+      body: form,
+      signal: AbortSignal.timeout(60_000),
+    })
+    if (!res.ok) throw new Error(`sendMediaGroup ${res.status}: ${await res.text()}`)
+  } catch (err) {
+    console.error('[digest] sendMediaGroup не удался:', err)
+    return { sent: [], failed: [...failed, ...sent] }
+  }
   return { sent, failed }
 }
 
