@@ -440,3 +440,6 @@
 {"ts":"2026-12-09T07:03:50.378Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":2.1,"promoActive":9}
 {"ts":"2026-12-09T08:03:37.618Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":2.1,"promoActive":9}
 {"ts":"2026-12-09T09:03:12.169Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":2,"promoActive":9}
+{"ts":"2026-12-09T10:13:43.383Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":2,"promoActive":9}
+{"ts":"2026-12-09T11:02:28.685Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":2,"promoActive":9}
+{"ts":"2026-12-09T12:03:51.700Z","fetch":"success","status":"full","requested":4517,"returned":304,"failed":[],"horizonDays":1.9,"promoActive":9}

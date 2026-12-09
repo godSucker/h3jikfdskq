@@ -49,7 +49,6 @@ beforeEach(() => {
     banMember: vi.fn(async () => {}),
     unbanMember: vi.fn(async () => {}),
     sendText: vi.fn(async (_c: unknown, t: string) => void sent.push(t)),
-    getMemberStatus: vi.fn(async () => 'administrator'),
     getMember: vi.fn(async (_c: unknown, id: number) => ({
       status: 'member',
       user: { id, first_name: 'Вася', username: 'vasya' },
@@ -212,42 +211,121 @@ describe('joins', () => {
   })
 })
 
-describe('admin commands', () => {
-  const msg = (text: string, extra: Record<string, unknown> = {}) => ({
-    message: { chat: { id: CHAT }, from: { id: 1, first_name: 'Админ' }, text, ...extra },
+describe('.бан / .разбан: only from the admin DM, act in every allowed chat', () => {
+  const OTHER = -1003416347963
+  const THIRD = -1001665477937
+  const allowed = [String(CHAT), String(OTHER), String(THIRD)]
+  // Команды живут в logChatIds (личка бота с админом) - по умолчанию это LOG.
+  const cmd = (text: string, extra: Record<string, unknown> = {}) => ({
+    message: { chat: { id: LOG }, from: { id: 1226995713, first_name: 'Админ' }, text, ...extra },
   })
 
-  it('.разбан takes an id', async () => {
-    expect(await handleGuardUpdate(msg('.разбан 123456789'), deps())).toBe('command')
+  it('.бан by id bans in every allowed chat with a short reply', async () => {
+    expect(await handleGuardUpdate(cmd('.бан 123456789'), deps({ allowed }))).toBe('command')
+    expect(api.banMember).toHaveBeenCalledWith(CHAT, 123456789, { revokeMessages: true })
+    expect(api.banMember).toHaveBeenCalledWith(OTHER, 123456789, { revokeMessages: true })
+    expect(api.banMember).toHaveBeenCalledWith(THIRD, 123456789, { revokeMessages: true })
+    expect(sent).toEqual(['✅ бан 123456789: 3/3'])
+  })
+
+  it('.разбан by id unbans in every allowed chat with a short reply', async () => {
+    expect(await handleGuardUpdate(cmd('.разбан 123456789'), deps({ allowed }))).toBe('command')
     expect(api.unbanMember).toHaveBeenCalledWith(CHAT, 123456789)
+    expect(api.unbanMember).toHaveBeenCalledWith(OTHER, 123456789)
+    expect(api.unbanMember).toHaveBeenCalledWith(THIRD, 123456789)
+    expect(sent).toEqual(['✅ разбан 123456789: 3/3'])
   })
 
-  it('.разбан as a reply unbans the author of the replied message', async () => {
-    await handleGuardUpdate(msg('.разбан', { reply_to_message: { from: { id: 7 } } }), deps())
-    expect(api.unbanMember).toHaveBeenCalledWith(CHAT, 7)
+  it('.бан as a reply to the target person bans the author of the replied message', async () => {
+    await handleGuardUpdate(
+      cmd('.бан', { reply_to_message: { from: { id: 777, first_name: 'Фейк' } } }),
+      deps({ allowed }),
+    )
+    expect(api.banMember).toHaveBeenCalledWith(CHAT, 777, { revokeMessages: true })
   })
 
-  it('non-admins are silently ignored', async () => {
-    api.getMemberStatus.mockResolvedValue('member')
-    await handleGuardUpdate(msg('.разбан 123456789'), deps())
+  it("as a reply to the bot's own log/join message, extracts the id from its text", async () => {
+    await handleGuardUpdate(
+      cmd('.бан', {
+        reply_to_message: {
+          from: { id: 999, is_bot: true },
+          text: '👤 Вход в «Чат»: Fake Guy (id 8136992867)\nLOLS: чист - нет в базе спамеров',
+        },
+      }),
+      deps({ allowed }),
+    )
+    expect(api.banMember).toHaveBeenCalledWith(CHAT, 8136992867, { revokeMessages: true })
+    expect(api.banMember).toHaveBeenCalledWith(OTHER, 8136992867, { revokeMessages: true })
+  })
+
+  it('sent to a regular chat instead of the DM, the command is not recognized at all', async () => {
+    const regular = {
+      message: { chat: { id: CHAT }, from: { id: 1226995713 }, text: '.бан 123456789' },
+    }
+    expect(await handleGuardUpdate(regular, deps({ allowed }))).toBe('ignored')
+    expect(api.banMember).not.toHaveBeenCalled()
+  })
+
+  it('a command without a resolvable target explains what is needed and acts on nobody', async () => {
+    await handleGuardUpdate(cmd('.бан'), deps({ allowed }))
+    expect(api.banMember).not.toHaveBeenCalled()
+    expect(sent[0]).toContain('нужен id')
+
+    await handleGuardUpdate(cmd('.разбан'), deps({ allowed }))
     expect(api.unbanMember).not.toHaveBeenCalled()
-    expect(sent).toHaveLength(0)
+    expect(sent[1]).toContain('нужен id')
   })
 
-  it('a command without a target explains what is needed', async () => {
-    await handleGuardUpdate(msg('.разбан'), deps())
+  it('.бан takes several ids at once (space or comma separated) and reports one summary line', async () => {
+    await handleGuardUpdate(cmd('.бан 111111111 222222222, 333333333'), deps({ allowed }))
+    for (const id of [111111111, 222222222, 333333333]) {
+      expect(api.banMember).toHaveBeenCalledWith(CHAT, id, { revokeMessages: true })
+      expect(api.banMember).toHaveBeenCalledWith(OTHER, id, { revokeMessages: true })
+      expect(api.banMember).toHaveBeenCalledWith(THIRD, id, { revokeMessages: true })
+    }
+    expect(sent).toEqual(['✅ бан 3 id: 3/3'])
+  })
+
+  it('.разбан also takes several ids at once with the same short summary', async () => {
+    await handleGuardUpdate(cmd('.разбан 111111111 222222222'), deps({ allowed }))
+    expect(api.unbanMember).toHaveBeenCalledWith(CHAT, 111111111)
+    expect(api.unbanMember).toHaveBeenCalledWith(CHAT, 222222222)
+    expect(sent).toEqual(['✅ разбан 2 id: 3/3'])
+  })
+
+  it('with several ids, a failure anywhere expands into one line per id instead of hiding it', async () => {
+    api.banMember.mockImplementation(async (chatId: number, userId: number) => {
+      if (chatId === OTHER && userId === 222222222) {
+        throw new Error('banChatMember: not enough rights')
+      }
+    })
+    await handleGuardUpdate(cmd('.бан 111111111 222222222'), deps({ allowed }))
+    expect(sent).toEqual([
+      '✅ бан 111111111: 3/3\n' +
+        `⚠️ бан 222222222: 2/3\n${OTHER}: banChatMember: not enough rights`,
+    ])
+  })
+
+  it('one failing chat does not block the rest; the short reply turns into a warning with details', async () => {
+    api.banMember.mockImplementation(async (chatId: number) => {
+      if (chatId === OTHER) throw new Error('banChatMember: not enough rights')
+    })
+    await handleGuardUpdate(cmd('.бан 123456789'), deps({ allowed }))
+    expect(api.banMember).toHaveBeenCalledWith(CHAT, 123456789, { revokeMessages: true })
+    expect(api.banMember).toHaveBeenCalledWith(THIRD, 123456789, { revokeMessages: true })
+    expect(sent).toEqual([`⚠️ бан 123456789: 2/3\n${OTHER}: banChatMember: not enough rights`])
+  })
+
+  it('the removed .довер command is still not a command', async () => {
+    expect(await handleGuardUpdate(cmd('.довер 123456789'), deps({ allowed }))).toBe('ignored')
+    expect(api.banMember).not.toHaveBeenCalled()
     expect(api.unbanMember).not.toHaveBeenCalled()
-    expect(sent[0]).toContain('нужен ответ на сообщение')
   })
 
-  it('the removed .довер command is no longer a command', async () => {
-    expect(await handleGuardUpdate(msg('.довер 123456789'), deps())).toBe('ignored')
-    expect(api.getMemberStatus).not.toHaveBeenCalled()
-  })
-
-  it('ordinary chat messages are not even looked at', async () => {
-    expect(await handleGuardUpdate(msg('привет всем'), deps())).toBe('ignored')
-    expect(api.getMemberStatus).not.toHaveBeenCalled()
+  it('ordinary chat messages in the DM are not commands', async () => {
+    expect(await handleGuardUpdate(cmd('привет'), deps({ allowed }))).toBe('ignored')
+    expect(api.banMember).not.toHaveBeenCalled()
+    expect(api.unbanMember).not.toHaveBeenCalled()
   })
 })
 
@@ -434,8 +512,8 @@ describe('rechecking people who joined recently', () => {
     await handleGuardUpdate(
       {
         message: {
-          chat: { id: CHAT },
-          from: { id: 1, first_name: 'Админ' },
+          chat: { id: LOG },
+          from: { id: 1226995713, first_name: 'Админ' },
           text: '.разбан 7000000',
         },
       },
