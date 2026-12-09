@@ -345,21 +345,23 @@ jobs:
         run: npx tsx scripts/sync-obtain-names.ts
 
       - name: 10.6 Ежедневный дайджест (Telegram-канал)
-        # Бьёт в админский алерт-чат (TELEGRAM_CHAT_ID - тот же личный чат, что
-        # notifyDetectorFailure()/notifyRunSummary() в build-announcements.ts),
+        # Бьёт в группу «MGG Fb | Админка» (TELEGRAM_ANNOUNCE_CHAT_ID - тот же
+        # секрет, что у sendAdminText/sendAdminPhoto в telegram-admin-bot.ts),
         # не в тестовый @pepgape и не в боевой публичный - юзер 2026-12-09 явно
-        # попросил сменить тестовый чат на админку. Боевой публичный канал -
-        # следующий шаг, после того как формат (вердикты/рендеры боксов/HTML-
-        # подпись) обкатается здесь. Сам скрипт реально отправляет только на
-        # прогоне с МСК-час >= 13 (Женя 2026-11-25, ближе к ротации шопа 13:00
-        # МСК - см. докстринг build-daily-digest.ts) и только раз в календарный
-        # МСК-день - на остальных прогонах это no-op.
+        # попросил сменить тестовый чат на админку (TELEGRAM_CHAT_ID - это общий
+        # личный алерт-чат юзера, не админка - перепутали при первой правке,
+        # исправлено 2026-12-09). Боевой публичный канал - следующий шаг, после
+        # того как формат (вердикты/рендеры боксов/HTML-подпись) обкатается
+        # здесь. Сам скрипт реально отправляет только на прогоне с МСК-час >= 13
+        # (Женя 2026-11-25, ближе к ротации шопа 13:00 МСК - см. докстринг
+        # build-daily-digest.ts) и только раз в календарный МСК-день - на
+        # остальных прогонах это no-op.
         if: always()
         continue-on-error: true
         run: npx tsx scripts/build-daily-digest.ts
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_ANNOUNCE_CHAT_ID }}
 
       - name: 11. Коммит всех изменений
         id: commit
