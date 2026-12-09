@@ -32,11 +32,18 @@ export const GET: APIRoute = async ({ url }) => {
   // и обрезался). Запас с той же логикой, что у forecast - клип клампится
   // по viewport в обе стороны, лучше с запасом, чем резать снизу молча.
   const isExchange = id.startsWith('exchange-')
+  // Синтетический рендер бокса/пака из "Сегодня в магазине" (build-daily-
+  // digest.ts, см. render/[id].astro) - дроп-лист может быть большим (живой
+  // пример: 38 мутантов в пуле "Усиленный контейнер «Ранение»"), дефолтных
+  // 1000px не хватает - та же проблема, что у forecast/exchange выше.
+  const isBoxRender = id.startsWith('box-render-')
   const viewport = isForecast
     ? { width: 1400, height: 5000 }
     : isExchange
       ? { width: 900, height: 1800 }
-      : { width: 800, height: 1000 }
+      : isBoxRender
+        ? { width: 800, height: 2600 }
+        : { width: 800, height: 1000 }
 
   // Хардкод, не url.origin: см. комментарий в screenshot.ts (SSRF через Host).
   // lang=en - английская карточка (рендер-страница читает ?lang=).

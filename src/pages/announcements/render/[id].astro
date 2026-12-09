@@ -15,12 +15,37 @@ import { renderLocale } from '@/lib/render-locale';
 
 const id = Astro.params.id;
 const announcements = (announcementsData as Announcement[]) ?? [];
-const a = announcements.find((x) => x.id === id);
 // ?lang=en - английская версия карточки для англоязычной группы (карточка и
 // контекст уже умеют locale, как живая /en/announcements). Без параметра - RU
 // для админки, как раньше.
 const locale = renderLocale(Astro.url.searchParams.get('lang'));
 const ctx = buildAnnouncementContext(locale);
+
+// "box-render-<itemId>" - синтетический id БЕЗ записи в announcements.json
+// (build-daily-digest.ts, найдено 2026-12-09: боксы/паки внутри "Сегодня в
+// магазине" никогда не получали собственную картинку, только строку в
+// подписи - категория 'box' в announcements.json почти не пополняется,
+// большинство контейнеров приходят только через todayShop). Собираем
+// Announcement на лету из boxes.json - та же карточка-дроп-лист, что у
+// обычной категории 'box', без привязки к конкретной опубликованной записи.
+const BOX_RENDER_PREFIX = 'box-render-';
+let a: Announcement | undefined;
+if (id?.startsWith(BOX_RENDER_PREFIX)) {
+  const itemId = id.slice(BOX_RENDER_PREFIX.length);
+  const box = ctx.findBox(itemId);
+  if (box) {
+    const name = ctx.boxName(box);
+    a = {
+      id,
+      date: new Date().toISOString(),
+      category: 'box',
+      title: name,
+      items: [{ id: itemId, name, exactDateLabel: null, exactDateStart: null, exactDateEnd: null }],
+    } as Announcement;
+  }
+} else {
+  a = announcements.find((x) => x.id === id);
+}
 
 // Прогноз магазина/«скоро в игре» - доска офферов. Юзеру FHD-ширина (8
 // мелких колонок) не зашла - вернули к «крупным плиткам» ~4 в ряд (фидбек

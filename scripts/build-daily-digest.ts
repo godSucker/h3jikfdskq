@@ -46,6 +46,7 @@ import {
 import { renderStatsCard } from '../src/lib/stats/telegram-card-render'
 import orbsRaw from '../src/data/materials/orbs.json'
 import materialsRaw from '../src/data/materials/material.json'
+import obtainRaw from '../src/data/mutants/obtain.json'
 
 const ROOT = process.cwd()
 // DIGEST_SITE_ORIGIN - только для ручных тестов вне CI: archivist-library.com
@@ -69,6 +70,9 @@ interface AnnouncementItemLike {
   packMutants?: string[]
   // Не-мутантские награды пака/адвент-бокса (ресурсы/сферы) - см. detect-shop-forecast.ts.
   packRewards?: { name: string; type: string; amount: number }[]
+  // Цена оффера - нужна для вердикта прямой покупки мутанта (см. mutantVerdict):
+  // серебряная цена меняет вердикт слабого тира, см. комментарий у SILVER_EXEMPT_TYPES.
+  price?: { amount: number; type: 'hardcurrency' | 'softcurrency' | 'usd' } | null
 }
 interface AnnouncementLike {
   id: string
@@ -158,6 +162,10 @@ interface MutantLite {
 let mutantsById: Map<string, MutantLite> = new Map()
 let goldCoverage: Set<string> = new Set()
 let boxIds: Set<string> = new Set()
+// obtain.json (ключ - specimenId в оригинальном регистре) -> список путей
+// получения {type, where, ...}. Нужен только для SILVER_EXEMPT_TYPES ниже
+// (вердикт серебряной покупки, см. mutantVerdict).
+let obtainTypesById: Map<string, Set<string>> = new Map()
 // Полные записи мутантов (не урезанный MutantLite) - нужны только для
 // Satori-карточки пак-мутантов (buildPanelData хочет весь объект).
 let mutantsRawById: Map<string, any> = new Map()
@@ -220,6 +228,13 @@ async function loadVerdictData(): Promise<void> {
   // тихо пропадало бы.
   const boxes = await readJson<{ itemId: string }[]>('src/data/boxes.json', [])
   boxIds = new Set(boxes.map((b) => b.itemId.toLowerCase()))
+
+  obtainTypesById = new Map(
+    Object.entries(obtainRaw as Record<string, { type: string }[]>).map(([id, entries]) => [
+      id.toLowerCase(),
+      new Set(entries.map((e) => e.type)),
+    ]),
+  )
 }
 
 function tierBucket(tier: string | null | undefined): '12' | '3' | '4none' {
@@ -235,14 +250,44 @@ function tierVerdictText(bucket: '12' | '3' | '4none'): string {
   return 'неиграбелен, не берём'
 }
 
+// Пути получения, которые "перебивают" серебряную рекомендацию ниже - юзер
+// 2026-12-09 (слова Жени): "если мут за серебро продаётся и он не среди
+// выводимых легендарок или получаемых мутов за кампанию, то можно советовать
+// забирать за серебро". jackpot_hall/event_hall/mystery_hall - залы обмена,
+// выводящие легендарных мутантов отдельным (лучшим) путём; campaign - квестовая
+// кампания. Если у мутанта есть хоть один такой путь - тир-вердикт остаётся
+// как есть (ждать лучший путь), иначе дешёвая серебряная цена сама по себе
+// повод взять, даже если тир слабый/неизвестный. Подтверждено живым кейсом
+// (specimen_ee_06 "Королева Раккти" - только gold_shop/box/bundle/breeding/
+// roulette, живой тест 2026-12-08 ошибочно дал "неиграбелен, не берём" на
+// серебряный оффер).
+const SILVER_EXEMPT_TYPES = new Set(['jackpot_hall', 'event_hall', 'mystery_hall', 'campaign'])
+
+function hasBetterObtainRoute(id: string): boolean {
+  const types = obtainTypesById.get(id)
+  if (!types) return false
+  for (const t of SILVER_EXEMPT_TYPES) if (types.has(t)) return true
+  return false
+}
+
 // specimenId - lowercase id мутанта. Возвращает null, только если id не дан
 // (например, награда ещё не резолвится) - сам факт отсутствия тира на сайте
 // это ВАЛИДНЫЙ вердикт ("неиграбелен"), не повод пропустить оценку.
-function mutantVerdict(specimenId: string | null | undefined): string | null {
+// priceType - валюта ТЕКУЩЕГО оффера (если это прямая покупка мутанта) - см.
+// SILVER_EXEMPT_TYPES выше; не задан для PvP-наград/пак-мутантов, где нет
+// отдельной цены за конкретного мутанта.
+function mutantVerdict(
+  specimenId: string | null | undefined,
+  priceType?: 'hardcurrency' | 'softcurrency' | 'usd' | null,
+): string | null {
   if (!specimenId) return null
   const id = specimenId.toLowerCase()
   const m = mutantsById.get(id)
-  let text = tierVerdictText(tierBucket(m?.tier))
+  const bucket = tierBucket(m?.tier)
+  let text =
+    bucket === '4none' && priceType === 'softcurrency' && !hasBetterObtainRoute(id)
+      ? 'тир слабый, но цена в серебре - можно забрать'
+      : tierVerdictText(bucket)
   if (goldCoverage.has(id)) text += ', кроет плав/кузню'
   return text
 }
@@ -261,10 +306,35 @@ function pvpTopRewardSpecimenId(tiers: AnnouncementItemLike['pvpRewardTiers']): 
 // specimenId БЕЗ суффикса варианта - для вердикта. boxIds - "скам"-оговорка
 // для сундуков/паков, которые приезжают в todayShop из того же дневного пула,
 // что и специмены (см. комментарий у boxIds в loadVerdictData).
-function isBoxOffer(rawId: string): boolean {
+// Возвращает канонический (lowercase, как в boxIds/boxes.json) itemId бокса,
+// если rawId - оффер бокса/пака из boxes.json, иначе null. findBox на
+// странице рендера принимает lowercase как есть (есть lowercase-фолбэк), так
+// что сам регистр не важен.
+function boxOfferItemId(rawId: string): string | null {
   const afterSprint = rawId.includes('|') ? rawId.slice(rawId.indexOf('|') + 1) : rawId
   const withoutShopPrefix = afterSprint.replace(/^shop_/i, '')
-  return boxIds.has(afterSprint.toLowerCase()) || boxIds.has(withoutShopPrefix.toLowerCase())
+  if (boxIds.has(afterSprint.toLowerCase())) return afterSprint.toLowerCase()
+  if (boxIds.has(withoutShopPrefix.toLowerCase())) return withoutShopPrefix.toLowerCase()
+  return null
+}
+
+function isBoxOffer(rawId: string): boolean {
+  return boxOfferItemId(rawId) !== null
+}
+
+// Юзер 2026-12-09: "нет рендеров боксов" - для боксов/паков внутри
+// "Сегодня в магазине" раньше была только текстовая строка в подписи, без
+// собственной картинки (в отличие от пак-мутантов, см. packMutantCardJobs
+// ниже). Дедуп по itemId на весь todayShop-пост - тот же бокс в двух офферах
+// (бронза/серебро/золото/платина одного контейнера) в один день не редкость,
+// карточка контента у него одна и та же.
+function collectBoxOfferItemIds(todayShop: AnnouncementLike): string[] {
+  const seen = new Set<string>()
+  for (const x of todayShop.items) {
+    const itemId = boxOfferItemId(x.id)
+    if (itemId) seen.add(itemId)
+  }
+  return [...seen]
 }
 
 // Не-мутантские награды пака/адвент-бокса (packRewards) - на сайте по клику
@@ -369,6 +439,27 @@ async function packMutantCardJobs(
   return jobs
 }
 
+// HTML parse_mode (см. sendMessage/sendAlbum) - только &/</> значат что-то
+// особое, экранируем их в КАЖДОМ динамическом куске (настоящее игровое имя)
+// перед вставкой в шаблон. Статичные части шаблона (иконки, "тир", "—", сами
+// теги <b>) пишем как есть - это наша собственная разметка, не данные.
+function escapeHtml(s: string): string {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+}
+
+// Юзер 2026-12-09: "поиграть с MD-редактированием, чтобы подпись читалась
+// приятнее и целостнее" - раньше подпись шла БЕЗ parse_mode вообще (см.
+// комментарий у sendAlbum ниже про 400-ку 2026-11-23 от "_"/"*"/"[" в
+// реальных игровых именах). Markdown/MarkdownV2 держат ~10+ спецсимволов,
+// которые пришлось бы экранировать в каждом имени - тот же класс бага легко
+// вернуть по невнимательности. HTML safer: по факту ломают разметку только
+// &/</>, их и экранируем (escapeHtml) в каждом месте, где в шаблон попадает
+// НЕ наша строка, а игровое имя/заголовок - жирный заголовок категории
+// добавляем тут же, вокруг избегаем вложенных тегов.
+function boldHeader(icon: string, title: string): string {
+  return `${icon} <b>${escapeHtml(title)}</b>`
+}
+
 // Основная строка подписи для ОДНОЙ записи дайджеста (область сузена до
 // todayShop/pvp/evoDiscount/madnessDiscount, юзер 2026-11-25):
 // todayShop - по 1 офферу в строку (Женя: "чуть другой формат... по 1
@@ -380,7 +471,7 @@ function captionLineFor(a: AnnouncementLike): string {
   const it = a.items[0]
   if (a.category === 'pvp') {
     const verdict = mutantVerdict(pvpTopRewardSpecimenId(it?.pvpRewardTiers))
-    return `${icon} ${a.title}${verdict ? ` — награда: ${verdict}` : ''}`
+    return `${boldHeader(icon, a.title)}${verdict ? ` — награда: ${escapeHtml(verdict)}` : ''}`
   }
   if (a.category === 'exchange') {
     const covering = a.items
@@ -388,41 +479,55 @@ function captionLineFor(a: AnnouncementLike): string {
       .filter((sid): sid is string => !!sid && goldCoverage.has(sid.toLowerCase()))
     const names = a.items
       .filter((x) => x.specimenId && covering.includes(x.specimenId))
-      .map((x) => x.name ?? x.id)
-    return `${icon} ${a.title}${names.length > 0 ? ` — кроет плав/кузню: ${names.join(', ')}` : ''}`
+      .map((x) => escapeHtml(x.name ?? x.id))
+    return `${boldHeader(icon, a.title)}${names.length > 0 ? ` — кроет плав/кузню: ${names.join(', ')}` : ''}`
   }
   if (a.category === 'todayShop') {
     const parts = a.items.map((x) => {
+      const xName = escapeHtml(x.name ?? x.id)
       const specimenId = shopOfferSpecimenId(x.id)
       if (specimenId) {
         // Тир пишем явно числом, не только вердиктом - юзер 2026-12-07:
         // "в подписи у ламы не написан тир" (вердикт был, тира самого не было).
         const tier = mutantsById.get(specimenId)?.tier
-        const bits = [tier ? `тир ${tier}` : null, mutantVerdict(specimenId)].filter(
-          (b): b is string => !!b,
-        )
-        return bits.length > 0 ? `${x.name ?? x.id} (${bits.join(', ')})` : (x.name ?? x.id)
+        const bits = [tier ? `тир ${tier}` : null, mutantVerdict(specimenId, x.price?.type)]
+          .filter((b): b is string => !!b)
+          .map(escapeHtml)
+        return bits.length > 0 ? `• ${xName} (${bits.join(', ')})` : `• ${xName}`
       }
       // Пак с фиксированным содержимым (shopitems.xml ArticleItem) и/или
       // адвент-бокс с ресурсной наградой - в самом id нет specimen_*. Женя
       // 2026-12-06/07: упоминать мутантов внутри пака (с тиром, если есть) и,
       // раз на сайте по клику уже открывается состав, писать текстом и
       // ресурсные награды (packRewards) - у адвент-бокса мутантов нет вообще,
-      // только награда.
-      const mutantParts = (x.packMutants ?? []).map((sid) => {
-        const m = mutantsById.get(sid.toLowerCase())
-        const label = m?.name ?? sid
-        return m?.tier ? `${label} тир ${m.tier}` : label
-      })
-      const contentParts = [...mutantParts, ...(x.packRewards ?? []).map(rewardLabel)]
-      if (contentParts.length > 0) return `${x.name ?? x.id} (${contentParts.join(', ')})`
-      if (isBoxOffer(x.id)) return `${x.name ?? x.id} (покупать не советуем)`
-      return x.name ?? x.id
+      // только награда. Юзер 2026-12-09: перечислять только тир 3 и выше (как
+      // уже фильтрует collectPackMutantSpecimens для самих карточек ниже) -
+      // иначе список на крупный контейнер (видели живьём 38 имён на "Усиленный
+      // контейнер «Ранение»") нечитаем и бесполезен (слабые мутанты всё равно
+      // "не берём"); и ставить тот же вердикт, что и прямым офферам.
+      const mutantParts = (x.packMutants ?? [])
+        .filter((sid) => tierBucket(mutantsById.get(sid.toLowerCase())?.tier) !== '4none')
+        .map((sid) => {
+          const id = sid.toLowerCase()
+          const m = mutantsById.get(id)
+          const label = escapeHtml(m?.name ?? sid)
+          const bits = [m?.tier ? `тир ${m.tier}` : null, mutantVerdict(id)]
+            .filter((b): b is string => !!b)
+            .map(escapeHtml)
+          return bits.length > 0 ? `${label} (${bits.join(', ')})` : label
+        })
+      const contentParts = [
+        ...mutantParts,
+        ...(x.packRewards ?? []).map(rewardLabel).map(escapeHtml),
+      ]
+      if (contentParts.length > 0) return `• ${xName} (${contentParts.join(', ')})`
+      if (isBoxOffer(x.id)) return `• ${xName} (покупать не советуем)`
+      return `• ${xName}`
     })
-    return `${icon} ${a.title}:\n${parts.join(',\n')}`
+    return `${boldHeader(icon, a.title)}:\n${parts.join('\n')}`
   }
   if (a.category === 'box') {
-    return `${icon} ${a.title} — покупать не советуем`
+    return `${boldHeader(icon, a.title)} — покупать не советуем`
   }
   if (a.category === 'evoDiscount') {
     const goldPct = /золото (\d+)%/.exec(a.title)?.[1]
@@ -431,9 +536,9 @@ function captionLineFor(a: AnnouncementLike): string {
       goldPct ? Number(goldPct) : Infinity,
       silverPct ? Number(silverPct) : Infinity,
     )
-    return `${icon} ${a.title}${Number.isFinite(min) && min < 80 ? ' — скип, ждём повыгоднее' : ''}`
+    return `${boldHeader(icon, a.title)}${Number.isFinite(min) && min < 80 ? ' — скип, ждём повыгоднее' : ''}`
   }
-  return `${icon} ${a.title}`
+  return boldHeader(icon, a.title)
 }
 
 // url - обычный живой скрин (screenshot-today-shop/screenshot-announcement,
@@ -471,7 +576,7 @@ async function sendMessage(
   botToken: string,
   channelId: string,
   text: string,
-  markdown = true,
+  html = true,
 ): Promise<void> {
   const res = await fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
     method: 'POST',
@@ -479,7 +584,7 @@ async function sendMessage(
     body: JSON.stringify({
       chat_id: channelId,
       text,
-      ...(markdown ? { parse_mode: 'Markdown' } : {}),
+      ...(html ? { parse_mode: 'HTML' } : {}),
     }),
   })
   if (!res.ok) throw new Error(`sendMessage ${res.status}: ${await res.text()}`)
@@ -514,13 +619,16 @@ async function sendAlbum(
       }
       const field = `file${i}`
       form.append(field, new Blob([new Uint8Array(buffer)]), `${field}.png`)
-      // БЕЗ parse_mode: подпись с 2026-11-23 несёт настоящие игровые имена
-      // (мутант/бокс/бинго-доска) - те несут "_"/"*"/"[" (реальные примеры,
-      // см. тот же класс бага в telegram-admin-bot.ts), Markdown-парсинг на
-      // них падает 400-кой.
+      // parse_mode HTML (юзер 2026-12-09, "поиграть с MD-редактированием"):
+      // подпись несёт настоящие игровые имена - те несут "_"/"*"/"[" (реальные
+      // примеры, см. тот же класс бага в telegram-admin-bot.ts), под которыми
+      // Markdown падает 400-кой. HTML ломают только &/</>, которые captionLineFor
+      // экранирует в каждом динамическом куске (escapeHtml) - сама же разметка
+      // (<b>/<a>) добавляется ТОЛЬКО нами, не из игровых данных.
       const entry: Record<string, unknown> = { type: 'photo', media: `attach://${field}` }
       if (i === 0 && caption) {
         entry.caption = caption
+        entry.parse_mode = 'HTML'
       }
       media.push(entry)
       sent.push(job)
@@ -627,13 +735,13 @@ async function main() {
   const contentLines = todays.map(captionLineFor)
   const hashtags = [...new Set(todays.map((a) => CATEGORY_HASHTAG[a.category]).filter(Boolean))]
   const fullText = [
-    `📅 Обновления за ${ruDateLabel(now)}`,
+    `📅 <b>Обновления за ${ruDateLabel(now)}</b>`,
     '',
     ...contentLines,
     '',
     hashtags.join(' '),
     '',
-    'Подробнее: archivist-library.com/announcements',
+    '<a href="https://archivist-library.com/announcements">Подробнее на сайте</a>',
     'Что берём сегодня?',
   ].join('\n')
 
@@ -656,16 +764,23 @@ async function main() {
     todays.map(async (a) => ({ announcement: a, url: await resolveImageUrl(a) })),
   )
 
-  // Карточки пак-мутантов - сразу после фото самого todayShop (это его
-  // детализация), перед exchange/box/pvp/..., не отдельной строкой подписи.
+  // Карточки боксов/паков и пак-мутантов - сразу после фото самого todayShop
+  // (это его детализация), перед exchange/pvp/..., не отдельной строкой
+  // подписи. Порядок: сам грид todayShop -> карточки контента боксов -> карточки
+  // пак-мутантов (найдено 2026-12-09: боксы/паки внутри todayShop раньше
+  // никогда не получали собственную картинку, только текстовую строку в
+  // подписи - используем ТОТ ЖЕ screenshot-announcement, что и для отдельной
+  // категории 'box', через синтетический id "box-render-<itemId>", см.
+  // render/[id].astro и screenshot-announcement.ts).
   const todayShopAnnouncement = todays.find((a) => a.category === 'todayShop')
+  const boxOfferItemIds = todayShopAnnouncement ? collectBoxOfferItemIds(todayShopAnnouncement) : []
   const packSpecimenIds = todayShopAnnouncement
     ? collectPackMutantSpecimens(todayShopAnnouncement)
     : []
 
   if (dryRun) {
     console.log(
-      `[digest] --dry-run: за ${todayKey} отправилось бы ${jobs.length} карточек + ${packSpecimenIds.length} карточек пак-мутантов (до ${Math.ceil((jobs.length + packSpecimenIds.length) / MAX_ALBUM_SIZE)} альбомов):`,
+      `[digest] --dry-run: за ${todayKey} отправилось бы ${jobs.length} карточек + ${boxOfferItemIds.length} карточек боксов + ${packSpecimenIds.length} карточек пак-мутантов (до ${Math.ceil((jobs.length + boxOfferItemIds.length + packSpecimenIds.length) / MAX_ALBUM_SIZE)} альбомов):`,
     )
     console.log(caption)
     if (truncated) {
@@ -676,15 +791,26 @@ async function main() {
     }
     for (const j of jobs)
       console.log(`  - [${j.announcement.category}] ${j.announcement.title} -> ${j.url}`)
+    for (const itemId of boxOfferItemIds)
+      console.log(
+        `  - [box-offer] ${itemId} -> ${SITE_ORIGIN}/api/screenshot-announcement?id=box-render-${itemId}`,
+      )
     for (const sid of packSpecimenIds)
       console.log(`  - [pack-mutant] ${mutantsById.get(sid)?.name ?? sid} -> Satori-карточка`)
     return
   }
 
-  if (todayShopAnnouncement && packSpecimenIds.length > 0) {
+  if (todayShopAnnouncement) {
     const todayShopIdx = jobs.findIndex((j) => j.announcement === todayShopAnnouncement)
-    const packJobs = await packMutantCardJobs(todayShopAnnouncement, packSpecimenIds)
-    if (packJobs.length > 0) jobs.splice(todayShopIdx + 1, 0, ...packJobs)
+    const boxJobs: ImageJob[] = boxOfferItemIds.map((itemId) => ({
+      announcement: todayShopAnnouncement,
+      url: `${SITE_ORIGIN}/api/screenshot-announcement?id=${encodeURIComponent(`box-render-${itemId}`)}`,
+    }))
+    if (boxJobs.length > 0) jobs.splice(todayShopIdx + 1, 0, ...boxJobs)
+    if (packSpecimenIds.length > 0) {
+      const packJobs = await packMutantCardJobs(todayShopAnnouncement, packSpecimenIds)
+      if (packJobs.length > 0) jobs.splice(todayShopIdx + 1 + boxJobs.length, 0, ...packJobs)
+    }
   }
 
   const creds = getCreds()
@@ -711,23 +837,28 @@ async function main() {
   const totalFailure = jobs.length > 0 && failedAll.length === jobs.length
   let textFallbackOk = false
   if (totalFailure) {
-    textFallbackOk = await sendMessage(creds.botToken, creds.channelId, fullText, false)
+    // fullText уже собран с HTML-тегами (<b>/<a>, см. captionLineFor/boldHeader) -
+    // html=true (дефолт) обязателен, иначе Telegram покажет теги буквально.
+    textFallbackOk = await sendMessage(creds.botToken, creds.channelId, fullText)
       .then(() => true)
       .catch((err) => {
         console.error('[digest] текстовый фолбэк тоже не ушёл:', err)
         return false
       })
   } else if (truncated) {
-    await sendMessage(creds.botToken, creds.channelId, fullText, false).catch((err) =>
+    await sendMessage(creds.botToken, creds.channelId, fullText).catch((err) =>
       console.error('[digest] полный текст (после обрезанной подписи) не ушёл (best-effort):', err),
     )
   }
   if (failedAll.length > 0 && !totalFailure) {
-    // markdown=false: title - настоящее игровое имя, может содержать _*[ (реальные
-    // примеры) и ломает Markdown-парсинг Telegram 400-кой (см. комментарий в
-    // telegram-admin-bot.ts про тот же класс багов).
-    const lines = failedAll.map((j) => `⚠️ ${j.announcement.title} - скриншот не удался`)
-    await sendMessage(creds.botToken, creds.channelId, lines.join('\n'), false).catch((err) =>
+    // escapeHtml(title): настоящее игровое имя - раньше здесь отправляли
+    // html=false (plain) именно чтобы не ломаться на нём под Markdown; теперь,
+    // раз остальной дайджест уже на HTML, держим один parse_mode везде, просто
+    // экранируем сам текст заголовка.
+    const lines = failedAll.map(
+      (j) => `⚠️ ${escapeHtml(j.announcement.title)} - скриншот не удался`,
+    )
+    await sendMessage(creds.botToken, creds.channelId, lines.join('\n')).catch((err) =>
       console.error('[digest] алерт про упавшие скриншоты не ушёл:', err),
     )
   }
