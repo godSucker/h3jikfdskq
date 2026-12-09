@@ -63,7 +63,7 @@ interface TgMessage {
   chat: TgChat
   from?: TgUser
   text?: string
-  reply_to_message?: { from?: TgUser }
+  reply_to_message?: { from?: TgUser; text?: string }
 }
 export interface TgUpdate {
   chat_member?: TgChatMemberUpdate
@@ -134,6 +134,13 @@ async function safe<T>(fn: () => Promise<T> | undefined, fallback: T): Promise<T
 
 const isEnforced = (deps: GuardDeps, chatId: number | string) =>
   deps.enforceChats === null || deps.enforceChats.has(String(chatId))
+
+// .бан/.разбан живут только в личке бота с админом (logChatIds - туда же бот пишет
+// журнал с id людей; публичные объявления в обычных чатах id не содержат, см.
+// publicLabel). Приватный чат с ботом может написать только сам этот человек, так что
+// отдельная проверка прав не нужна - достаточно того, что сообщение вообще оттуда.
+const isTrustedChat = (deps: GuardDeps, chatId: number | string) =>
+  deps.logChatIds.some((id) => String(id) === String(chatId))
 
 function agoRu(sec: number): string {
   if (sec < 3600) return `${Math.max(1, Math.round(sec / 60))} мин`
@@ -235,9 +242,7 @@ async function onFlagged(
     // от него с момента входа (store.rememberMessage в onMessage), а не полагаемся
     // только на побочный эффект бана.
     const messageIds = await safe(() => store.takeMessages(chatKey, userId), [])
-    await Promise.all(
-      messageIds.map((id) => deps.api.deleteMessage(chat.id, id).catch(() => {})),
-    )
+    await Promise.all(messageIds.map((id) => deps.api.deleteMessage(chat.id, id).catch(() => {})))
     if (!error) {
       await deps.api
         .sendText(chat.id, `🚫 ${publicLabel(user)} забанен навсегда: найден в базе спамеров.`)
@@ -300,36 +305,134 @@ async function sweep(chat: TgChat, deps: GuardDeps): Promise<void> {
   )
 }
 
-// ".разбан" (ответом на сообщение или с id) - снять бан, если база ошиблась.
-// Только для админов чата.
-const COMMAND = /^\.разбан(?:\s+(\d{5,}))?\s*$/i
+// .бан/.разбан (один id или несколько через пробел/запятую, ответом на сообщение
+// человека, или ответом на сообщение бота - тогда id берём из его текста, см.
+// ID_IN_TEXT) - бьют сразу по всем чатам из allowedChats (боевой чат, архив, комменты
+// канала - весь периметр бота) и по всем переданным id. Обе только из личного DM с
+// ботом (isTrustedChat), см. handleGuardUpdate.
+const BAN_COMMAND = /^\.бан(?:\s+([\s\S]+))?\s*$/i
+const UNBAN_COMMAND = /^\.разбан(?:\s+([\s\S]+))?\s*$/i
+const ID_IN_TEXT = /\(id (\d{5,})\)/
 
-async function onCommand(msg: TgMessage, deps: GuardDeps): Promise<boolean> {
-  const m = COMMAND.exec(String(msg.text ?? '').trim())
-  if (!m || !msg.from) return false
-  const chatId = msg.chat.id
-  const status = await deps.api.getMemberStatus(chatId, msg.from.id).catch(() => '')
-  if (status !== 'creator' && status !== 'administrator') return true // молча: не админ
+function parseIds(text: string): number[] {
+  return [...text.matchAll(/\d{5,}/g)].map((m) => Number(m[0]))
+}
 
-  const targetId = m[1] ? Number(m[1]) : msg.reply_to_message?.from?.id
-  if (!targetId) {
-    await log(deps, '⚠️ .разбан: нужен ответ на сообщение человека или его id')
+function resolveTargetIds(msg: TgMessage, argsText?: string): number[] {
+  const parsed = argsText ? parseIds(argsText) : []
+  if (parsed.length) return parsed
+  const reply = msg.reply_to_message
+  if (!reply) return []
+  // Ответ на сообщение бота (журнал/вход): там есть "(id N)" в тексте, а from - сам
+  // бот, не тот человек, над кем команда.
+  if (reply.from?.is_bot) {
+    const m = ID_IN_TEXT.exec(String(reply.text ?? ''))
+    return m ? [Number(m[1])] : []
+  }
+  return reply.from?.id ? [reply.from.id] : []
+}
+
+interface ChatOutcome {
+  chatId: number
+  ok: boolean
+  error: string
+}
+
+async function actEverywhere(
+  deps: GuardDeps,
+  apply: (chatId: number) => Promise<void>,
+): Promise<ChatOutcome[]> {
+  return Promise.all(
+    [...deps.allowedChats].map(async (chatIdStr) => {
+      const chatId = Number(chatIdStr)
+      try {
+        await apply(chatId)
+        return { chatId, ok: true, error: '' }
+      } catch (err) {
+        return { chatId, ok: false, error: err instanceof Error ? err.message : String(err) }
+      }
+    }),
+  )
+}
+
+// Короткий ответ: "✅/⚠️ бан 123: 3/3", детали по чатам - только если что-то не прошло.
+function summarize(label: string, targetId: number, outcomes: ChatOutcome[]): string {
+  const failed = outcomes.filter((o) => !o.ok)
+  const head = `${failed.length ? '⚠️' : '✅'} ${label} ${targetId}: ${outcomes.length - failed.length}/${outcomes.length}`
+  return head + failed.map((f) => `\n${f.chatId}: ${f.error}`).join('')
+}
+
+const NO_TARGET =
+  '⚠️ нужен id (можно несколько через пробел/запятую), ответ на сообщение человека, или ответ на сообщение бота с id в тексте'
+
+// Общий прогон для .бан/.разбан: каждый id - по всем чатам параллельно, потом короткий
+// ответ. Один id - одна строка, как раньше. Несколько id и все прошли без ошибок -
+// одна сводная строка на всех (это и просили: "успех 3/3"), а не N одинаковых строк.
+// Есть хоть одна ошибка - разворачиваем в строку на каждый id, чтобы было видно, где.
+async function actOnMany(
+  deps: GuardDeps,
+  label: string,
+  targetIds: number[],
+  apply: (chatId: number, targetId: number) => Promise<void>,
+  afterEach: (targetId: number) => Promise<void>,
+): Promise<string> {
+  const perId = await Promise.all(
+    targetIds.map(async (targetId) => {
+      const outcomes = await actEverywhere(deps, (chatId) => apply(chatId, targetId))
+      await safe(() => afterEach(targetId), undefined)
+      return { targetId, outcomes }
+    }),
+  )
+  if (targetIds.length === 1) return summarize(label, targetIds[0], perId[0].outcomes)
+  const allOk = perId.every((p) => p.outcomes.every((o) => o.ok))
+  if (allOk) {
+    const total = perId[0].outcomes.length
+    return `✅ ${label} ${targetIds.length} id: ${total}/${total}`
+  }
+  return perId.map((p) => summarize(label, p.targetId, p.outcomes)).join('\n')
+}
+
+async function onBanCommand(msg: TgMessage, deps: GuardDeps): Promise<boolean> {
+  const m = BAN_COMMAND.exec(String(msg.text ?? '').trim())
+  if (!m) return false
+  const targetIds = resolveTargetIds(msg, m[1])
+  if (!targetIds.length) {
+    await deps.api.sendText(msg.chat.id, NO_TARGET).catch(() => {})
     return true
   }
-  try {
-    await deps.api.unbanMember(chatId, targetId)
-    // Админ решил, что база ошиблась: ни перепроверка, ни повторный вход его не баны.
-    await safe(async () => {
-      await deps.store?.forget(String(chatId), targetId)
-      await deps.store?.exempt(targetId)
-    }, undefined)
-    await log(deps, `✅ .разбан: id ${targetId} разбанен (${userLabel(msg.from)})`)
-  } catch (err) {
-    await log(
-      deps,
-      `⚠️ .разбан id ${targetId}: ${err instanceof Error ? err.message : String(err)}`,
-    )
+  const text = await actOnMany(
+    deps,
+    'бан',
+    targetIds,
+    (chatId, targetId) => deps.api.banMember(chatId, targetId, { revokeMessages: true }),
+    async (targetId) => {
+      await Promise.all([...deps.allowedChats].map((c) => deps.store?.forget(c, targetId)))
+    },
+  )
+  await deps.api.sendText(msg.chat.id, text).catch(() => {})
+  return true
+}
+
+async function onUnbanCommand(msg: TgMessage, deps: GuardDeps): Promise<boolean> {
+  const m = UNBAN_COMMAND.exec(String(msg.text ?? '').trim())
+  if (!m) return false
+  const targetIds = resolveTargetIds(msg, m[1])
+  if (!targetIds.length) {
+    await deps.api.sendText(msg.chat.id, NO_TARGET).catch(() => {})
+    return true
   }
+  const text = await actOnMany(
+    deps,
+    'разбан',
+    targetIds,
+    (chatId, targetId) => deps.api.unbanMember(chatId, targetId),
+    // Админ решил, что база ошиблась: ни перепроверка, ни повторный вход не банят снова.
+    async (targetId) => {
+      await Promise.all([...deps.allowedChats].map((c) => deps.store?.forget(c, targetId)))
+      await deps.store?.exempt(targetId)
+    },
+  )
+  await deps.api.sendText(msg.chat.id, text).catch(() => {})
   return true
 }
 
@@ -341,11 +444,18 @@ export async function handleGuardUpdate(update: TgUpdate, deps: GuardDeps): Prom
     return 'join'
   }
   const msg = update.message
-  if (msg && deps.allowedChats.has(String(msg.chat?.id))) {
-    if (typeof msg.text === 'string' && (await onCommand(msg, deps))) return 'command'
-    const checked = await onMessage(msg, deps)
-    await sweep(msg.chat, deps)
-    return checked ? 'recheck' : 'ignored'
+  if (msg) {
+    // .бан/.разбан существуют только в личке с ботом (владелец её одна и есть).
+    if (isTrustedChat(deps, msg.chat.id) && typeof msg.text === 'string') {
+      if (await onBanCommand(msg, deps)) return 'command'
+      if (await onUnbanCommand(msg, deps)) return 'command'
+    }
+    const chatKey = String(msg.chat?.id)
+    if (deps.allowedChats.has(chatKey)) {
+      const checked = await onMessage(msg, deps)
+      await sweep(msg.chat, deps)
+      return checked ? 'recheck' : 'ignored'
+    }
   }
   return 'ignored'
 }
