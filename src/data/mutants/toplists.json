@@ -258,6 +258,13 @@
             "value": 2046
           },
           {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+            "value": 2026
+          },
+          {
             "id": "specimen_bb_13",
             "name": "Фосфоресцент",
             "star": "platinum",
@@ -976,6 +983,13 @@
             "name": "ТЦБ-8566 Trafficroid",
             "star": "platinum",
             "icon": "/textures_by_mutant/aa_13/specimen_aa_13_platinum.webp",
+            "value": 1510
+          },
+          {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
             "value": 1510
           },
           {
@@ -3963,6 +3977,13 @@
             "value": 1496
           },
           {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+            "value": 1486
+          },
+          {
             "id": "specimen_fb_13",
             "name": "Владыка Свечей",
             "star": "platinum",
@@ -6576,6 +6597,13 @@
             "value": 3858
           },
           {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+            "value": 3857
+          },
+          {
             "id": "specimen_de_07",
             "name": "Капитан Космоцып",
             "star": "platinum",
@@ -8522,6 +8550,13 @@
             "value": 2506
           },
           {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
+            "value": 2490
+          },
+          {
             "id": "specimen_aa_07",
             "name": "Проект 3V3",
             "star": "platinum",
@@ -9739,6 +9774,13 @@
             "name": "Капитан Орлан",
             "star": "normal",
             "icon": "/textures_by_mutant/cd_12/specimen_cd_12_normal.webp",
+            "value": 6.9
+          },
+          {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
             "value": 6.9
           },
           {
@@ -12413,6 +12455,13 @@
             "name": "Гео-Алмаз",
             "star": "platinum",
             "icon": "/textures_by_mutant/ef_15/specimen_ef_15_normal.webp",
+            "value": 3.57
+          },
+          {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
             "value": 3.57
           },
           {
@@ -16819,6 +16868,20 @@
             "star": "platinum",
             "icon": "/textures_by_mutant/cb_15/specimen_cb_15_platinum.webp",
             "value": 42
+          },
+          {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
+            "value": 42
+          },
+          {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+            "value": 42
           }
         ],
         "abilities": {
@@ -18178,6 +18241,14 @@
               "icon": "/textures_by_mutant/af_14/specimen_af_14_platinum.webp",
               "pct": 65,
               "value": 893
+            },
+            {
+              "id": "specimen_ee_14",
+              "name": "Астеро, Владыка Космоса",
+              "star": "normal",
+              "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+              "pct": 40,
+              "value": 810
             },
             {
               "id": "specimen_bb_13",
@@ -20554,6 +20625,14 @@
               "value": 605
             },
             {
+              "id": "specimen_eb_14",
+              "name": "Ботаник",
+              "star": "platinum",
+              "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
+              "pct": 40,
+              "value": 604
+            },
+            {
               "id": "specimen_fb_14",
               "name": "Загам, Великий Король Жадности",
               "star": "normal",
@@ -21589,6 +21668,13 @@
             "value": 12564
           },
           {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+            "value": 12530
+          },
+          {
             "id": "specimen_cc_10",
             "name": "Урган",
             "star": "platinum",
@@ -22455,6 +22541,13 @@
             "star": "normal",
             "icon": "/textures_by_mutant/dc_12/specimen_dc_12_normal.webp",
             "value": 9032
+          },
+          {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
+            "value": 9024
           },
           {
             "id": "specimen_fb_10",
@@ -25322,6 +25415,13 @@
             "value": 8400
           },
           {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+            "value": 8291
+          },
+          {
             "id": "specimen_cc_14",
             "name": "Голубой король",
             "star": "platinum",
@@ -27921,6 +28021,13 @@
             "value": 15046
           },
           {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+            "value": 15042
+          },
+          {
             "id": "specimen_de_07",
             "name": "Капитан Космоцып",
             "star": "platinum",
@@ -29867,6 +29974,13 @@
             "value": 9772
           },
           {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
+            "value": 9710
+          },
+          {
             "id": "specimen_aa_07",
             "name": "Проект 3V3",
             "star": "platinum",
@@ -31084,6 +31198,13 @@
             "name": "Капитан Орлан",
             "star": "normal",
             "icon": "/textures_by_mutant/cd_12/specimen_cd_12_normal.webp",
+            "value": 6.9
+          },
+          {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
             "value": 6.9
           },
           {
@@ -33758,6 +33879,13 @@
             "name": "Гео-Алмаз",
             "star": "platinum",
             "icon": "/textures_by_mutant/ef_15/specimen_ef_15_normal.webp",
+            "value": 3.57
+          },
+          {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
             "value": 3.57
           },
           {
@@ -38164,6 +38292,20 @@
             "star": "platinum",
             "icon": "/textures_by_mutant/cb_15/specimen_cb_15_platinum.webp",
             "value": 1260
+          },
+          {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
+            "value": 1260
+          },
+          {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+            "value": 1260
           }
         ],
         "abilities": {
@@ -39531,6 +39673,14 @@
               "icon": "/textures_by_mutant/ec_13/specimen_ec_13_platinum.webp",
               "pct": 35,
               "value": 5028
+            },
+            {
+              "id": "specimen_ee_14",
+              "name": "Астеро, Владыка Космоса",
+              "star": "normal",
+              "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+              "pct": 40,
+              "value": 5012
             },
             {
               "id": "specimen_bb_13",
@@ -41931,6 +42081,14 @@
               "value": 3702
             },
             {
+              "id": "specimen_eb_14",
+              "name": "Ботаник",
+              "star": "platinum",
+              "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
+              "pct": 40,
+              "value": 3608
+            },
+            {
               "id": "specimen_fc_99",
               "name": "Нимрод",
               "star": "platinum",
@@ -44286,6 +44444,13 @@
             "value": 3858
           },
           {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+            "value": 3857
+          },
+          {
             "id": "specimen_de_07",
             "name": "Капитан Космоцып",
             "star": "platinum",
@@ -46239,6 +46404,13 @@
             "value": 2506
           },
           {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
+            "value": 2490
+          },
+          {
             "id": "specimen_aa_07",
             "name": "Проект 3V3",
             "star": "platinum",
@@ -47470,6 +47642,13 @@
             "name": "Капитан Орлан",
             "star": "normal",
             "icon": "/textures_by_mutant/cd_12/specimen_cd_12_normal.webp",
+            "value": 6.9
+          },
+          {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
             "value": 6.9
           },
           {
@@ -50137,6 +50316,13 @@
             "name": "Гео-Алмаз",
             "star": "platinum",
             "icon": "/textures_by_mutant/ef_15/specimen_ef_15_normal.webp",
+            "value": 3.57
+          },
+          {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
             "value": 3.57
           },
           {
@@ -54550,6 +54736,20 @@
             "star": "platinum",
             "icon": "/textures_by_mutant/cb_15/specimen_cb_15_platinum.webp",
             "value": 42
+          },
+          {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
+            "value": 42
+          },
+          {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+            "value": 42
           }
         ],
         "abilities": {
@@ -54779,6 +54979,13 @@
             "star": "platinum",
             "icon": "/textures_by_mutant/ef_15/specimen_ef_15_normal.webp",
             "value": 12564
+          },
+          {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+            "value": 12530
           },
           {
             "id": "specimen_cc_10",
@@ -55647,6 +55854,13 @@
             "star": "normal",
             "icon": "/textures_by_mutant/dc_12/specimen_dc_12_normal.webp",
             "value": 9032
+          },
+          {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
+            "value": 9024
           },
           {
             "id": "specimen_fb_10",
@@ -58528,6 +58742,13 @@
             "value": 8400
           },
           {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+            "value": 8291
+          },
+          {
             "id": "specimen_cc_14",
             "name": "Голубой король",
             "star": "platinum",
@@ -61113,6 +61334,13 @@
             "value": 15046
           },
           {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+            "value": 15042
+          },
+          {
             "id": "specimen_de_07",
             "name": "Капитан Космоцып",
             "star": "platinum",
@@ -63066,6 +63294,13 @@
             "value": 9773
           },
           {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
+            "value": 9711
+          },
+          {
             "id": "specimen_aa_07",
             "name": "Проект 3V3",
             "star": "platinum",
@@ -64297,6 +64532,13 @@
             "name": "Капитан Орлан",
             "star": "normal",
             "icon": "/textures_by_mutant/cd_12/specimen_cd_12_normal.webp",
+            "value": 6.9
+          },
+          {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
             "value": 6.9
           },
           {
@@ -66964,6 +67206,13 @@
             "name": "Гео-Алмаз",
             "star": "platinum",
             "icon": "/textures_by_mutant/ef_15/specimen_ef_15_normal.webp",
+            "value": 3.57
+          },
+          {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
             "value": 3.57
           },
           {
@@ -71377,6 +71626,20 @@
             "star": "platinum",
             "icon": "/textures_by_mutant/cb_15/specimen_cb_15_platinum.webp",
             "value": 1260
+          },
+          {
+            "id": "specimen_eb_14",
+            "name": "Ботаник",
+            "star": "platinum",
+            "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
+            "value": 1260
+          },
+          {
+            "id": "specimen_ee_14",
+            "name": "Астеро, Владыка Космоса",
+            "star": "normal",
+            "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+            "value": 1260
           }
         ],
         "abilities": {
@@ -72744,6 +73007,14 @@
               "icon": "/textures_by_mutant/ec_13/specimen_ec_13_platinum.webp",
               "pct": 35,
               "value": 5028
+            },
+            {
+              "id": "specimen_ee_14",
+              "name": "Астеро, Владыка Космоса",
+              "star": "normal",
+              "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
+              "pct": 40,
+              "value": 5012
             },
             {
               "id": "specimen_bb_13",
@@ -75134,6 +75405,14 @@
               "icon": "/textures_by_mutant/cb_12/specimen_cb_12_platinum.webp",
               "pct": 33,
               "value": 3702
+            },
+            {
+              "id": "specimen_eb_14",
+              "name": "Ботаник",
+              "star": "platinum",
+              "icon": "/textures_by_mutant/eb_14/specimen_eb_14_platinum.webp",
+              "pct": 40,
+              "value": 3608
             },
             {
               "id": "specimen_fc_99",

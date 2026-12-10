@@ -3382,5 +3382,17 @@
     "lore": "Dieser Dämon, der mit dem Siegel der schwarzen Sonne gezeichnet ist, sucht ständig den Kampf, um stärker zu werden und seine Macht zu demonstrieren. Jedes seiner Opfer stärkt ihn, und er zögert nicht, die gesammelten Seelen als Geschosse einzusetzen, um noch mehr Opfer zu fordern.",
     "atk1Name": "Hinoyari",
     "atk2Name": "Hitodama"
+  },
+  "specimen_eb_14": {
+    "name": "Die Botanikerin",
+    "lore": "Ein außerirdisches Wesen unbekannter Spezies. Sie scheint Macht über Pflanzenleben und Zersetzung zu besitzen und kann Pflanzen, Pilze, Moose, Flechten und Schimmelpilze gleichermaßen manipulieren. Ihre Fähigkeit, sowohl schnelles Wachstum als auch Zersetzung zu beeinflussen, lässt Bedenken hinsichtlich einer Bedrohung für andere Formen des Pflanzenlebens aufkommen.",
+    "atk1Name": "Lebenskraftblüte",
+    "atk2Name": "Pilzverfall"
+  },
+  "specimen_ee_14": {
+    "name": "Astero, Sternenlord",
+    "lore": "Dieser Weltraumkommandant hat beeindruckende telekinetische Kräfte entwickelt, die es ihm ermöglichen, Gesteinsansammlungen im Weltraum zu orten und zu kontrollieren. Durch den wiederholten Einsatz dieser Kraft gelang es ihm, die Kontrolle über einen ganzen Quadranten der Galaxie zu erlangen, bevor sein Imperium zusammenbrach – zerstört durch einen riesigen Meteoriten, der während eines Konflikts aus seiner Umlaufbahn abgelenkt worden war. Seitdem begnügt er sich damit, in den Arenen der Galaxie Ruhm zu erlangen, indem er den ganzen Tag lang Meteoriten auf seine Gegner herabregnen lässt.",
+    "atk1Name": "Meteoritenschauer",
+    "atk2Name": "Meteoritenapokalypse"
   }
 }

@@ -3382,5 +3382,17 @@
     "lore": "Kara Güneş’in mührüyle damgalanmış bu iblis, daha da güçlenmek ve gücünü göstermek için sürekli savaş peşindedir. Kurbanlarının her biri onun gücünü besler ve topladığı ruhları, daha fazla kurban elde etmek için mermi olarak kullanmaktan çekinmez.",
     "atk1Name": "Hinoyari",
     "atk2Name": "Hitodama"
+  },
+  "specimen_eb_14": {
+    "name": "Botanikçi",
+    "lore": "Türü bilinmeyen bir uzaylı yaratık. Bitki yaşamı ve çürüme üzerinde güce sahip gibi görünüyor; bitkileri, mantarları, yosunları, likenleri ve küfleri aynı şekilde manipüle edebiliyor. Hem hızlı büyümeyi hem de çürümeyi etkileme yeteneği, diğer bitki türleri için bir tehdit oluşturduğu endişesini doğuruyor.",
+    "atk1Name": "Yaşam Çiçeklenmesi",
+    "atk2Name": "Mantar Çürümesi"
+  },
+  "specimen_ee_14": {
+    "name": "Astero, Uzay Efendisi",
+    "lore": "Bu uzay komutanı, uzaydaki kaya kümelerini tespit edip kontrol etmesini sağlayan etkileyici telekinetik güçler geliştirmiştir. Bu gücü tekrar tekrar kullanarak, bir çatışma sırasında yörüngesinden saptırılan dev bir göktaşının imparatorluğunu yok etmesinden önce, galaksinin kadrantının tamamı üzerinde kontrolü ele geçirmeyi başarmıştır. O günden beri, galaksinin arenalarında zaferler kazanarak, gün boyu rakiplerinin üzerine göktaşları yağdırarak kendini avutmaktadır.",
+    "atk1Name": "Göktaşı Yağmuru",
+    "atk2Name": "Göktaşı Kıyameti"
   }
 }

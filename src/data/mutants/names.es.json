@@ -3382,5 +3382,17 @@
     "lore": "Este demonio, marcado con el sello del sol negro, busca constantemente la batalla para hacerse más fuerte y demostrar su poder. Cada una de sus víctimas alimenta su fuerza, y no dudará en utilizar las almas que ha recogido como proyectiles para reclamar aún más víctimas.",
     "atk1Name": "Hinoyari",
     "atk2Name": "Hitodama"
+  },
+  "specimen_eb_14": {
+    "name": "La Botánica",
+    "lore": "Una criatura alienígena de una especie desconocida. Parece poseer poder sobre la vida vegetal y la descomposición, manipulando por igual plantas, hongos, musgos, líquenes y mohos. Su capacidad para influir tanto en el crecimiento rápido como en la descomposición suscita preocupación por una posible amenaza para otras formas de vida vegetal.",
+    "atk1Name": "Eflorescencia vital",
+    "atk2Name": "Descomposición fúngica"
+  },
+  "specimen_ee_14": {
+    "name": "Astero, Señor del Espacio",
+    "lore": "Este comandante espacial ha desarrollado unos impresionantes poderes telequinéticos que le permiten detectar y controlar agrupaciones de rocas en el espacio. El uso repetido de este poder le permitió hacerse con el control de todo un cuadrante de la galaxia, antes de que su imperio se derrumbara, destruido por un meteorito gigante desviado de su órbita durante un conflicto. Desde entonces, se ha conformado con la gloria en las arenas de la galaxia, lanzando meteoritos contra sus oponentes sin cesar.",
+    "atk1Name": "Lluvia de meteoritos",
+    "atk2Name": "Armagedón meteórico"
   }
 }
