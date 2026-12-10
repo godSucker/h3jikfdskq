@@ -19,7 +19,22 @@
         "dateSource": "kartel-news",
         "block": "Daily_news_challenge_hall_block_7_2026"
       }
-    ]
+    ],
+    "candidate": {
+      "fp": "READY_04:specimen_ea_09,READY_07:specimen_ff_07,READY_09:specimen_ee_14",
+      "slots": {
+        "READY_04": "specimen_ea_09",
+        "READY_07": "specimen_ff_07",
+        "READY_09": "specimen_ee_14"
+      },
+      "amounts": {
+        "READY_04": 40,
+        "READY_07": 100,
+        "READY_09": 240
+      },
+      "firstSeen": "2026-12-10T12:03:14.180Z",
+      "runs": 1
+    }
   },
   "jackpot_hall": {
     "rotations": [
@@ -72,7 +87,28 @@
         "dateSource": "filter-window",
         "block": "Building_Jackpot_2026_11"
       }
-    ]
+    ],
+    "candidate": {
+      "fp": "READY_04:specimen_ce_09,READY_05:specimen_ba_10,READY_06:specimen_cb_11,READY_07:specimen_bb_09,READY_08:specimen_af_10,READY_09:specimen_e_12",
+      "slots": {
+        "READY_04": "specimen_ce_09",
+        "READY_05": "specimen_ba_10",
+        "READY_06": "specimen_cb_11",
+        "READY_07": "specimen_bb_09",
+        "READY_08": "specimen_af_10",
+        "READY_09": "specimen_e_12"
+      },
+      "amounts": {
+        "READY_04": 50,
+        "READY_05": 150,
+        "READY_06": 200,
+        "READY_07": 50,
+        "READY_08": 150,
+        "READY_09": 250
+      },
+      "firstSeen": "2026-12-10T12:03:14.180Z",
+      "runs": 1
+    }
   },
   "mystery_hall": {
     "rotations": [
@@ -99,6 +135,26 @@
         "dateSource": "filter-window",
         "block": "Building_Mystery_2026_02"
       }
-    ]
+    ],
+    "candidate": {
+      "fp": "READY_01:specimen_ab_10|science,READY_02:specimen_ce_06|autumn,READY_03:specimen_bf_08|jefferson,READY_04:specimen_ad_02|xinnian,READY_05:specimen_ef_05|blueplanet,READY_06:specimen_eb_11|summer,READY_07:specimen_ed_11|carnival,READY_08:specimen_bf_12|patrick,READY_09:specimen_cd_08|oktoberfest,READY_10:specimen_ec_10|revolution,READY_11:specimen_ca_05|worker,READY_12:specimen_da_03|spring",
+      "slots": {
+        "READY_01": "specimen_ab_10|science",
+        "READY_02": "specimen_ce_06|autumn",
+        "READY_03": "specimen_bf_08|jefferson",
+        "READY_04": "specimen_ad_02|xinnian",
+        "READY_05": "specimen_ef_05|blueplanet",
+        "READY_06": "specimen_eb_11|summer",
+        "READY_07": "specimen_ed_11|carnival",
+        "READY_08": "specimen_bf_12|patrick",
+        "READY_09": "specimen_cd_08|oktoberfest",
+        "READY_10": "specimen_ec_10|revolution",
+        "READY_11": "specimen_ca_05|worker",
+        "READY_12": "specimen_da_03|spring"
+      },
+      "amounts": {},
+      "firstSeen": "2026-12-10T12:03:14.180Z",
+      "runs": 1
+    }
   }
 }

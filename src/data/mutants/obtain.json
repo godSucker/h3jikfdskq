@@ -175,6 +175,12 @@
     {
       "type": "breeding_duplicate",
       "where": "Скрещивание НЕ даёт первую копию — только размножает уже имеющегося мутанта (один из родителей должен быть им самим)"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Зимняя таинственная коробка (3★, скин «winter»)",
+      "icon": "/boxes/mystery_winter_2.png",
+      "itemId": "Mystery_Winter_2026"
     }
   ],
   "specimen_a_13": [
@@ -2585,6 +2591,11 @@
       "where": "Мистери-бокс: Таинственная коробка ко Дню науки (3★, скин «science»)",
       "icon": "/boxes/mystery_science.png",
       "itemId": "Mystery_Science_2026"
+    },
+    {
+      "type": "mystery_hall",
+      "where": "Зал обмена — 10 таинственных жетонов 2025 (3★, скин «science»)",
+      "icon": "/materials/Material_Mystery25_Token.png"
     }
   ],
   "specimen_ab_11": [
@@ -4244,6 +4255,11 @@
       "where": "Лаки-бокс: элитный контейнер «зооморфа» (золото)",
       "icon": "/boxes/mystery_elite_zoo.png",
       "itemId": "LuckyBox_Zoo_Elite"
+    },
+    {
+      "type": "mystery_hall",
+      "where": "Зал обмена — 10 таинственных жетонов 2026 (3★, скин «xinnian»)",
+      "icon": "/materials/Material_Mystery26_Token.png"
     }
   ],
   "specimen_ad_03": [
@@ -5556,6 +5572,12 @@
     {
       "type": "jackpot_hall",
       "where": "Зал обмена — 150 жетонов джекпота"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Зимняя таинственная коробка (3★, скин «winter»)",
+      "icon": "/boxes/mystery_winter_2.png",
+      "itemId": "Mystery_Winter_2026"
     }
   ],
   "specimen_ad_12": [
@@ -10211,6 +10233,12 @@
     {
       "type": "pvp",
       "where": "PVP: Сезон 226"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Зимняя таинственная коробка (3★, скин «winter»)",
+      "icon": "/boxes/mystery_winter_2.png",
+      "itemId": "Mystery_Winter_2026"
     }
   ],
   "specimen_ba_10": [
@@ -17526,6 +17554,11 @@
     {
       "type": "pvp",
       "where": "PVP: Сезон 113"
+    },
+    {
+      "type": "mystery_hall",
+      "where": "Зал обмена — 10 таинственных жетонов 2025 (3★, скин «jefferson»)",
+      "icon": "/materials/Material_Mystery25_Token.png"
     }
   ],
   "specimen_bf_09": [
@@ -20522,6 +20555,10 @@
     {
       "type": "roulette",
       "where": "Рулетка «Mutants Madness»"
+    },
+    {
+      "type": "credits_shop",
+      "where": "Магазин за 11 400 000 серебра/кредитов (версия: бронзовый)"
     }
   ],
   "specimen_cb_09": [
@@ -20830,6 +20867,11 @@
     {
       "type": "pvp",
       "where": "PVP: Сезон 345"
+    },
+    {
+      "type": "jackpot_hall",
+      "where": "Зал обмена — 200 жетонов джекпота",
+      "icon": "/materials/Material_Jackpot_Token.png"
     }
   ],
   "specimen_cb_12": [
@@ -24654,6 +24696,11 @@
     {
       "type": "event_raid",
       "where": "Лесенки: Темный город"
+    },
+    {
+      "type": "mystery_hall",
+      "where": "Зал обмена — 10 таинственных жетонов 2025 (3★, скин «autumn»)",
+      "icon": "/materials/Material_Mystery25_Token.png"
     }
   ],
   "specimen_ce_07": [
@@ -25059,6 +25106,11 @@
       "type": "jackpot_hall",
       "where": "Зал обмена — 1000 жетонов Селенита (3★, скин «halloween»)",
       "icon": "/materials/Material_Halloween26_Token.png"
+    },
+    {
+      "type": "jackpot_hall",
+      "where": "Зал обмена — 50 жетонов джекпота",
+      "icon": "/materials/Material_Jackpot_Token.png"
     }
   ],
   "specimen_ce_10": [
@@ -27613,6 +27665,12 @@
       "where": "Лаки-бокс: элитный контейнер «зооморфа» (золото)",
       "icon": "/boxes/mystery_elite_zoo.png",
       "itemId": "LuckyBox_Zoo_Elite"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Зимняя таинственная коробка (3★, скин «winter»)",
+      "icon": "/boxes/mystery_winter_2.png",
+      "itemId": "Mystery_Winter_2026"
     }
   ],
   "specimen_da_05": [
@@ -27871,6 +27929,12 @@
       "where": "Лаки-бокс: элитный контейнер «зооморфа» (золото)",
       "icon": "/boxes/mystery_elite_zoo.png",
       "itemId": "LuckyBox_Zoo_Elite"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Зимняя таинственная коробка (3★, скин «winter»)",
+      "icon": "/boxes/mystery_winter_2.png",
+      "itemId": "Mystery_Winter_2026"
     }
   ],
   "specimen_da_06": [
@@ -38244,6 +38308,11 @@
     {
       "type": "roulette",
       "where": "Рулетка «Mutants Madness»"
+    },
+    {
+      "type": "event_hall",
+      "where": "Зал обмена — 40 жетонов ивента",
+      "icon": "/materials/Material_Event_Token.png"
     }
   ],
   "specimen_ea_10": [
@@ -39684,6 +39753,11 @@
     {
       "type": "jackpot_hall",
       "where": "Зал обмена — 200 жетонов джекпота"
+    },
+    {
+      "type": "mystery_hall",
+      "where": "Зал обмена — 10 таинственных жетонов 2026 (3★, скин «summer»)",
+      "icon": "/materials/Material_Mystery26_Token.png"
     }
   ],
   "specimen_eb_12": [
@@ -45446,6 +45520,11 @@
     {
       "type": "roulette",
       "where": "Рулетка «Mutants Madness»"
+    },
+    {
+      "type": "mystery_hall",
+      "where": "Зал обмена — 10 таинственных жетонов 2025 (3★, скин «blueplanet»)",
+      "icon": "/materials/Material_Mystery25_Token.png"
     }
   ],
   "specimen_ef_06": [
@@ -53439,6 +53518,12 @@
       "type": "bundle",
       "where": "Набор: Mystery Winter (1 000 золота)",
       "icon": "/cash/hardcurrency.webp"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Зимняя таинственная коробка (скин «winter»)",
+      "icon": "/boxes/mystery_winter_2.png",
+      "itemId": "Mystery_Winter_2026"
     }
   ],
   "specimen_fe_14": [
@@ -54604,6 +54689,11 @@
     {
       "type": "roulette",
       "where": "Рулетка «Mutants Madness»"
+    },
+    {
+      "type": "event_hall",
+      "where": "Зал обмена — 100 жетонов ивента",
+      "icon": "/materials/Material_Event_Token.png"
     }
   ],
   "specimen_ff_08": [
@@ -55278,6 +55368,13 @@
     {
       "type": "gold_shop",
       "where": "Магазин за 3 300 золота (версия: золотой)"
+    }
+  ],
+  "specimen_ee_14": [
+    {
+      "type": "event_hall",
+      "where": "Зал обмена — 240 жетонов ивента",
+      "icon": "/materials/Material_Event_Token.png"
     }
   ]
 }

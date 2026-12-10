@@ -518,5 +518,12 @@
     "description": "",
     "texture": "/materials/Material_Halloween26_Token.png",
     "eventDate": "2026-10-02"
+  },
+  {
+    "id": "Material_Xmas26_Token",
+    "name": "Арктический жетон",
+    "description": "",
+    "texture": "/materials/Material_Xmas26_Token.png",
+    "eventDate": "2026-12-10"
   }
 ]
