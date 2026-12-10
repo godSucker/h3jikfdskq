@@ -3,11 +3,5 @@
     "type": "reactor",
     "id": "zodiac",
     "alertedAt": "2026-08-07T15:59:57.842Z"
-  },
-  "dungeon:xmas26_1": {
-    "type": "dungeon",
-    "id": "xmas26_1",
-    "dungeonType": "experiment",
-    "alertedAt": "2026-12-10T15:18:34.451Z"
   }
 }

@@ -3322,6 +3322,59 @@
           }
         ]
       }
+    },
+    {
+      "id": "xmas26_1",
+      "name": "Зима 2026",
+      "nameAuthored": true,
+      "mutantId": null,
+      "fightCount": 100,
+      "bossCount": 10,
+      "rewards": {
+        "currency": {
+          "softcurrency": 266800,
+          "hardcurrency": 0,
+          "experience": 26680
+        },
+        "items": [
+          {
+            "id": "Star_Bronze",
+            "amount": 4
+          },
+          {
+            "id": "Material_Xmas26_Token",
+            "amount": 100
+          },
+          {
+            "id": "Material_Jackpot_Token",
+            "amount": 25
+          },
+          {
+            "id": "orb_special_speed_01",
+            "amount": 2
+          },
+          {
+            "id": "Material_XP1000",
+            "amount": 5
+          },
+          {
+            "id": "Star_Silver",
+            "amount": 1
+          },
+          {
+            "id": "orb_basic_attack_03",
+            "amount": 2
+          },
+          {
+            "id": "orb_basic_critical_03",
+            "amount": 2
+          },
+          {
+            "id": "Material_Gacha_Token",
+            "amount": 1
+          }
+        ]
+      }
     }
   ],
   "challenge": [

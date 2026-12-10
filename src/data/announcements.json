@@ -12791,7 +12791,7 @@
       {
         "id": "262|Shop_Luckybox_Hyperspeed",
         "name": "Контейнер с мутантом-Молниеносный",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_mystery_hyperspeed-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_mystery_hyperspeed-en.jpg",
         "price": {
           "amount": 1000,
           "type": "hardcurrency"
@@ -12836,7 +12836,7 @@
       {
         "id": "262|Shop_bundle_orbs_shield_5_26",
         "name": "Щит пакет",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_bundle_orbs_shield_5-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_bundle_orbs_shield_5-ru.jpg",
         "price": {
           "amount": 600,
           "type": "hardcurrency"
@@ -17273,7 +17273,7 @@
       {
         "id": "263|Shop_Luckybox_Hyperheavy",
         "name": "Огромный таинственный контейнер",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_mystery_hyperheavy-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_mystery_hyperheavy-ru.jpg",
         "price": {
           "amount": 1000,
           "type": "hardcurrency"
@@ -17303,7 +17303,7 @@
       {
         "id": "263|Shop_Pack_daily_10_challenge_47",
         "name": "Предложение жетонов испытаний",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_10_challenge_token-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_bundle_orbs_basic_06-ru.jpg",
         "price": {
           "amount": 4.99,
           "type": "usd"
@@ -20331,7 +20331,7 @@
       {
         "id": "264|daily_news_jackpot_madness_weekend_25jt",
         "name": "Скоро: уикенд джекпота рулетки",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_jackpot_madness_weekend_25jt-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
