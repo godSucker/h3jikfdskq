@@ -126,7 +126,8 @@
         "image": "textures_by_mutant/ce_11/specimen_ce_11_normal.webp",
         "exactDateLabel": "12 сентября — 2 октября",
         "exactDateStart": "2026-09-12T10:00:00+00:00",
-        "exactDateEnd": "2026-10-02T00:00:00.000Z"
+        "exactDateEnd": "2026-10-02T00:00:00.000Z",
+        "rewardMutantId": "specimen_ce_11"
       }
     ],
     "link": "/guides"
@@ -143,7 +144,8 @@
         "image": "textures_by_mutant/cc_10/specimen_cc_10_normal.webp",
         "exactDateLabel": "2 — 22 октября",
         "exactDateStart": "2026-10-02T10:00:00+00:00",
-        "exactDateEnd": "2026-10-22T00:00:00.000Z"
+        "exactDateEnd": "2026-10-22T00:00:00.000Z",
+        "rewardMutantId": "specimen_cc_10"
       }
     ],
     "link": "/guides"
@@ -10319,7 +10321,8 @@
         "image": "/dungeon-covers/boneyard.png",
         "exactDateLabel": "17 ноября — 10 февраля",
         "exactDateStart": "2026-11-17T10:00:00+00:00",
-        "exactDateEnd": "2027-02-10T10:00:00+00:00"
+        "exactDateEnd": "2027-02-10T10:00:00+00:00",
+        "rewardMutantId": "specimen_bd_15"
       }
     ],
     "link": "/guides"
