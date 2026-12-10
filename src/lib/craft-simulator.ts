@@ -167,6 +167,7 @@ const ITEM_TRANSLATIONS: Record<string, string> = {
   Material_Capsule_Token: 'Жетон капсулы',
   Material_Xmas24_Token: 'Закатный жетон',
   Material_Xmas25_Token: 'Рождественский жетон 2025',
+  Material_Xmas26_Token: 'Арктический жетон',
 
   // Buildings
   Building_HC_1: 'Златокузня',
@@ -322,6 +323,11 @@ const ITEM_TEXTURES: Record<string, string> = {
   Material_Crawling_Token: '/materials/Material_Crawling_Token.png',
   Material_Plague_Token: '/materials/Material_Plague_Token.png',
   Material_Trick_Token: '/materials/Material_Trick_Token.png',
+  // Путь и регистр - из src/data/materials/material.json (там уже заведён
+  // правильно); здесь отсутствовал вовсе - getRewardTexturePath() угадывал
+  // lowercase .webp, которого на CDN нет, иконка 404-илась (найдено 2026-12-10,
+  // жетон в 20-й адвент-коробке).
+  Material_Xmas26_Token: '/materials/Material_Xmas26_Token.png',
 
   // Buildings, выданные как награда (не здание на /materials, а сам предмет-приз)
   Building_Hospital_1: '/buildings/hospital.png',
