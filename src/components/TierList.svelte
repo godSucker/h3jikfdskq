@@ -11,12 +11,41 @@
     locale = 'ru' as Locale,
     names = {} as Record<string, { name: string; lore: string; atk1Name: string; atk2Name: string }>,
     obtainNames = {} as Record<string, string>,
+    alwaysAvailableIds = [] as string[],
+    liveWindows = [] as { id: string; start: string; end: string | null }[],
   }: {
     mutants: any[]
     locale?: Locale
     names?: Record<string, { name: string; lore: string; atk1Name: string; atk2Name: string }>
     obtainNames?: Record<string, string>
+    alwaysAvailableIds?: string[]
+    liveWindows?: { id: string; start: string; end: string | null }[]
   } = $props()
+
+  // Фильтр "Доступные мутанты" (юзер 2026-12-10). alwaysAvailableIds -
+  // статично посчитано на билде (скрещивание/секретки/кампания). liveWindows -
+  // ВСЕ кандидатные окна (магазин/обменник/пвп/рейд/лесенка), "активно ли
+  // сейчас" считаем ЗДЕСЬ, по реальной дате браузера зрителя, а не билда -
+  // тот же паттерн, что /announcements::"Сегодня" (страница пререндерится и
+  // живёт между часовыми прогонами крона, билд-время тут не авторитет).
+  const alwaysAvailableSet = new Set(alwaysAvailableIds)
+  const now = Date.now()
+  const liveAvailableSet = new Set(
+    liveWindows
+      .filter((w) => {
+        const start = new Date(w.start).getTime()
+        if (Number.isNaN(start) || start > now) return false
+        if (!w.end) return true
+        const end = new Date(w.end).getTime()
+        return Number.isNaN(end) || now < end
+      })
+      .map((w) => w.id),
+  )
+  let showOnlyAvailable = $state(false)
+  function isAvailableNow(m: any): boolean {
+    const id = String(m.id ?? '').toLowerCase()
+    return alwaysAvailableSet.has(id) || liveAvailableSet.has(id)
+  }
 
   // Тот же приём, что MutantsBrowser.svelte: mutants.json остаётся
   // RU-каноном, names[] - сиблинг-словарь официальных переводов по id.
@@ -63,7 +92,10 @@
     return groups
   }
 
-  const grouped = $derived(groupByTier(mutants))
+  const visibleMutants = $derived(
+    showOnlyAvailable ? mutants.filter((m) => isAvailableNow(m)) : mutants,
+  )
+  const grouped = $derived(groupByTier(visibleMutants))
 
   let modalOpen = $state(false)
   let selectedMutant: any = $state(null)
@@ -135,6 +167,13 @@
     return textureUrl(`/textures_by_mutant/${base}/specimen_${base}_normal.webp`)
   }
 </script>
+
+<div class="flex justify-center mb-2 sm:mb-3">
+  <label class="inline-flex items-center gap-2 text-xs sm:text-sm text-slate-200 cursor-pointer select-none px-3 py-1.5 rounded-full bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+    <input type="checkbox" bind:checked={showOnlyAvailable} class="accent-sky-500" />
+    {t('tierList.filterAvailable', locale)}
+  </label>
+</div>
 
 <div class="space-y-2 sm:space-y-3">
   {#each MAIN_TIERS as mainTier}
