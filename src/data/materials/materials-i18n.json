@@ -1128,6 +1128,9 @@
     },
     "Material_Halloween26_Token": {
       "name": "Selenite Token"
+    },
+    "Material_Xmas26_Token": {
+      "name": "Arctic Token"
     }
   },
   "es": {
@@ -2259,6 +2262,9 @@
     },
     "Material_Halloween26_Token": {
       "name": "Ficha selenita"
+    },
+    "Material_Xmas26_Token": {
+      "name": "Ficha ártica"
     }
   },
   "fr": {
@@ -3390,6 +3396,9 @@
     },
     "Material_Halloween26_Token": {
       "name": "Jeton Sélénite"
+    },
+    "Material_Xmas26_Token": {
+      "name": "Jeton Arctique"
     }
   },
   "de": {
@@ -4521,6 +4530,9 @@
     },
     "Material_Halloween26_Token": {
       "name": "Selenit-Chip"
+    },
+    "Material_Xmas26_Token": {
+      "name": "Arktisch-Chip"
     }
   },
   "pt": {
@@ -5649,6 +5661,9 @@
     },
     "Material_Halloween26_Token": {
       "name": "Ficha de Selênita"
+    },
+    "Material_Xmas26_Token": {
+      "name": "Ficha Ártica"
     }
   },
   "it": {
@@ -6780,6 +6795,9 @@
     },
     "Material_Halloween26_Token": {
       "name": "Gettone Selenite"
+    },
+    "Material_Xmas26_Token": {
+      "name": "Gettone artico"
     }
   },
   "tr": {
@@ -7911,6 +7929,9 @@
     },
     "Material_Halloween26_Token": {
       "name": "Selenit Jetonu"
+    },
+    "Material_Xmas26_Token": {
+      "name": "Arktik Jetonu"
     }
   },
   "nl": {
@@ -9042,6 +9063,9 @@
     },
     "Material_Halloween26_Token": {
       "name": "Seleniet-muntje"
+    },
+    "Material_Xmas26_Token": {
+      "name": "Arctisch muntje"
     }
   }
 }
