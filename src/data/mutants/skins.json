@@ -998,6 +998,33 @@
       ]
     },
     {
+      "id": "Specimen_AD_10",
+      "name": "Гиппопотанк",
+      "genes": [
+        "A",
+        "D"
+      ],
+      "base_stats": {
+        "lvl1": {
+          "hp": 4334,
+          "atk1": 1650,
+          "atk2": 1650
+        },
+        "lvl30": {
+          "hp": 16905,
+          "atk1": 10571,
+          "atk2": 10571
+        }
+      },
+      "star": "gold",
+      "bonus": 0,
+      "skin": "winter",
+      "image": [
+        "textures_by_skins/textures_by_skin/full/FULL_ad_10_winter.png",
+        "textures_by_skins/textures_by_skin/semi-full/specimen_ad_10_winter.webp"
+      ]
+    },
+    {
       "id": "Specimen_AE_01",
       "name": "Колосс",
       "genes": [
@@ -4369,6 +4396,33 @@
       ]
     },
     {
+      "id": "Specimen_DA_06",
+      "name": "Трицератанк",
+      "genes": [
+        "D",
+        "A"
+      ],
+      "base_stats": {
+        "lvl1": {
+          "hp": 3215,
+          "atk1": 1485,
+          "atk2": 1485
+        },
+        "lvl30": {
+          "hp": 12542,
+          "atk1": 9455,
+          "atk2": 9455
+        }
+      },
+      "star": "gold",
+      "bonus": 12,
+      "skin": "xmas26",
+      "image": [
+        "textures_by_skins/textures_by_skin/full/FULL_da_06_xmas26.png",
+        "textures_by_skins/textures_by_skin/semi-full/specimen_da_06_xmas26.webp"
+      ]
+    },
+    {
       "id": "Specimen_DA_08",
       "name": "Асайлан",
       "genes": [
@@ -7683,6 +7737,60 @@
       "image": [
         "textures_by_skins/textures_by_skin/full/FULL_fd_09_anniversary.png",
         "textures_by_skins/textures_by_skin/semi-full/specimen_fd_09_anniversary.webp"
+      ]
+    },
+    {
+      "id": "Specimen_FD_11",
+      "name": "Иши-но-Оками",
+      "genes": [
+        "F",
+        "D"
+      ],
+      "base_stats": {
+        "lvl1": {
+          "hp": 3191,
+          "atk1": 531,
+          "atk2": 531
+        },
+        "lvl30": {
+          "hp": 12446,
+          "atk1": 4910,
+          "atk2": 4910
+        }
+      },
+      "star": "gold",
+      "bonus": -8,
+      "skin": "xmas26",
+      "image": [
+        "textures_by_skins/textures_by_skin/full/FULL_fd_11_xmas26.png",
+        "textures_by_skins/textures_by_skin/semi-full/specimen_fd_11_xmas26.webp"
+      ]
+    },
+    {
+      "id": "Specimen_FD_12",
+      "name": "Симург",
+      "genes": [
+        "F",
+        "D"
+      ],
+      "base_stats": {
+        "lvl1": {
+          "hp": 2392,
+          "atk1": 1250,
+          "atk2": 937
+        },
+        "lvl30": {
+          "hp": 9329,
+          "atk1": 7310,
+          "atk2": 3655
+        }
+      },
+      "star": "gold",
+      "bonus": 4,
+      "skin": "xmas26",
+      "image": [
+        "textures_by_skins/textures_by_skin/full/FULL_fd_12_xmas26.png",
+        "textures_by_skins/textures_by_skin/semi-full/specimen_fd_12_xmas26.webp"
       ]
     },
     {

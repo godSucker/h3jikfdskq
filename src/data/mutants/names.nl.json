@@ -3382,5 +3382,17 @@
     "lore": "Deze demon, gemerkt met het zegel van de zwarte zon, is voortdurend op zoek naar gevechten om sterker te worden en zijn macht te tonen. Elk van zijn slachtoffers voedt zijn kracht, en hij zal niet aarzelen om de zielen die hij heeft verzameld als projectielen te gebruiken om nog meer slachtoffers te maken.",
     "atk1Name": "Hinoyari",
     "atk2Name": "Hitodama"
+  },
+  "specimen_eb_14": {
+    "name": "De Botanicus",
+    "lore": "Een buitenaards wezen van een onbekende soort. Ze lijkt macht te hebben over het plantenleven en het verval, en kan planten, schimmels, mossen, korstmossen en schimmels naar believen manipuleren. Haar vermogen om zowel snelle groei als verval te beïnvloeden, roept zorgen op over een bedreiging voor andere vormen van plantenleven.",
+    "atk1Name": "Vitale bloei",
+    "atk2Name": "Schimmelverval"
+  },
+  "specimen_ee_14": {
+    "name": "Astero, Ruimteheer",
+    "lore": "Deze ruimtecommandant heeft indrukwekkende telekinetische krachten ontwikkeld waarmee hij rotsformaties in de ruimte kan opsporen en beheersen. Door herhaaldelijk gebruik van deze kracht wist hij de controle te verwerven over een heel kwadrant van de melkweg, voordat zijn rijk instortte, vernietigd door een gigantische meteoriet die tijdens een conflict uit zijn baan was afgebogen. Sindsdien stelt hij zich tevreden met roem in de arena’s van de melkweg, waar hij de hele dag door meteorieten op zijn tegenstanders laat neerstorten.",
+    "atk1Name": "Meteorenregen",
+    "atk2Name": "Meteorische Apocalyps"
   }
 }

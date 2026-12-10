@@ -3382,5 +3382,17 @@
     "lore": "Questo demone, contrassegnato dal sigillo del sole nero, è costantemente alla ricerca di battaglie per diventare più forte e dimostrare il proprio potere. Ciascuna delle sue vittime alimenta la sua forza, e non esiterà a usare le anime che ha raccolto come proiettili per mietere ancora più vittime.",
     "atk1Name": "Hinoyari",
     "atk2Name": "Hitodama"
+  },
+  "specimen_eb_14": {
+    "name": "La Botanica",
+    "lore": "Una creatura aliena di specie sconosciuta. Sembra possedere potere sulla vita vegetale e sulla decomposizione, manipolando piante, funghi, muschi, licheni e muffe allo stesso modo. La sua capacità di influenzare sia la crescita rapida che la decomposizione solleva preoccupazioni riguardo a una potenziale minaccia per altre forme di vita vegetale.",
+    "atk1Name": "Efflorescenza vitale",
+    "atk2Name": "Decomposizione fungina"
+  },
+  "specimen_ee_14": {
+    "name": "Astero, Signore dello Spazio",
+    "lore": "Questo comandante spaziale ha sviluppato straordinari poteri telecinetici che gli consentono di individuare e controllare ammassi di rocce nello spazio. L'uso ripetuto di questo potere gli ha permesso di ottenere il controllo su un intero quadrante della galassia, prima che il suo impero crollasse, distrutto da un meteorite gigante deviato dalla sua orbita durante un conflitto. Da allora, si è accontentato della gloria nelle arene della galassia, scagliando meteoriti sui suoi avversari per tutto il giorno.",
+    "atk1Name": "Pioggia di meteoriti",
+    "atk2Name": "Armagheddon meteorico"
   }
 }

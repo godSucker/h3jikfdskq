@@ -3382,5 +3382,17 @@
     "lore": "This demon, marked by the seal of the black sun, is constantly seeking battle to grow stronger and demonstrate its power. Each of its victims feeds its strength, and it will not hesitate to use the souls it has collected as projectiles to claim even more victims.",
     "atk1Name": "Hinoyari",
     "atk2Name": "Hitodama"
+  },
+  "specimen_eb_14": {
+    "name": "The Botanist",
+    "lore": "An alien creature of an unknown species. She appears to possess power over plant life and decomposition, manipulating plants, fungi, mosses, lichens, and molds alike. Her ability to influence both rapid growth and decomposition raises concerns about a threat to other forms of plant life.",
+    "atk1Name": "Vital Efflorescence",
+    "atk2Name": "Fungal Decay"
+  },
+  "specimen_ee_14": {
+    "name": "Astero, Spacelord",
+    "lore": "This space commander has developed impressive telekinetic powers that allow him to detect and control clusters of rocks in space. Repeated use of this power allowed him to gain control over an entire quadrant of the galaxy, before his empire collapsed, destroyed by a giant meteorite diverted from its orbit during a conflict. Since then, he has contented himself with glory in the galaxy’s arenas, crushing meteorites onto his opponents all day long.",
+    "atk1Name": "Meteor Shower",
+    "atk2Name": "Meteoric Armageddon"
   }
 }

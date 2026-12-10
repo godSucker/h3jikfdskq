@@ -3382,5 +3382,17 @@
     "lore": "Ce démon frappé du sceau du soleil noir cherche en permanence le combat pour se renforcer et démontrer sa puissance. Chacune de ses victimes nourrit sa force, et il n’hésitera pas à utiliser les âmes collectées comme projectiles pour faire encore plus de victimes.",
     "atk1Name": "Hinoyari",
     "atk2Name": "Hitodama"
+  },
+  "specimen_eb_14": {
+    "name": "La Botaniste",
+    "lore": "Une créature alien d’une espèce inconnue. Elle semble disposer d’un pouvoir sur la vie et la décomposition végétale, manipulant à la fois plantes, champignons, mousses, lichens et moisissures. Sa capacité à influencer la croissance rapide comme la décomposition laisse craindre un danger pour d’autres formes de vie végétales.",
+    "atk1Name": "Efflorescence Vitale",
+    "atk2Name": "Décomposition Fongique"
+  },
+  "specimen_ee_14": {
+    "name": "Seigneur Spatial Astero",
+    "lore": "Ce commandant spatial a développé d’impressionnants pouvoir télékinétiques lui permettant de détecter et contrôler les amas de roches présents dans l’espace. L’utilisation de ce pouvoir de façon répétée lui a permis d’acquérir le contrôle sur un quadrant entier de la galaxie, avant que son empire s’effondre, détruit par un météore géant détourné de son orbite lors d’un conflit. Depuis, il se contente de la gloire dans les arènes de la galaxie en écrasant des météorites sur ses adversaires à longueur de journée.",
+    "atk1Name": "Pluie de Météores",
+    "atk2Name": "Apocalypse Météorique"
   }
 }
