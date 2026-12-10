@@ -39836,6 +39836,10 @@
     {
       "type": "pvp",
       "where": "PVP: Сезон 328"
+    },
+    {
+      "type": "pvp",
+      "where": "PVP: Сезон 355"
     }
   ],
   "specimen_eb_13": [
@@ -55375,6 +55379,12 @@
       "type": "event_hall",
       "where": "Зал обмена — 240 жетонов ивента",
       "icon": "/materials/Material_Event_Token.png"
+    }
+  ],
+  "specimen_eb_14": [
+    {
+      "type": "gold_shop",
+      "where": "Магазин за 3 200 золота (версия: золотой)"
     }
   ]
 }

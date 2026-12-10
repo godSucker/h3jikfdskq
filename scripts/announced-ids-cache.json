@@ -563,7 +563,9 @@
     "specimen_ec_14",
     "specimen_ba_15",
     "specimen_bd_15",
-    "specimen_cb_15"
+    "specimen_cb_15",
+    "specimen_eb_14",
+    "specimen_ee_14"
   ],
   "skin": [
     "Specimen_A_01|japan",
@@ -603,6 +605,7 @@
     "Specimen_AD_06|valentines",
     "Specimen_AD_07|gemstones",
     "Specimen_AD_08|winter",
+    "Specimen_AD_10|winter",
     "Specimen_AE_01|heroes",
     "Specimen_AE_03|winter",
     "Specimen_AE_05|blueplanet",
@@ -728,6 +731,7 @@
     "Specimen_DA_03|spring",
     "Specimen_DA_04|winter",
     "Specimen_DA_05|winter",
+    "Specimen_DA_06|xmas26",
     "Specimen_DA_08|winter",
     "Specimen_DA_10|halloween",
     "Specimen_DA_11|anniversary",
@@ -851,6 +855,8 @@
     "Specimen_FD_07|easter",
     "Specimen_FD_08|winter",
     "Specimen_FD_09|anniversary",
+    "Specimen_FD_11|xmas26",
+    "Specimen_FD_12|xmas26",
     "Specimen_FE_02|halloween",
     "Specimen_FE_03|wireframe",
     "Specimen_FE_04|lucha",
@@ -1037,7 +1043,7 @@
     "2026_skins|Specimen_CF_10",
     "2026_skins|Specimen_CC_06",
     "2026_mutants|Specimen_BF_14",
-    "2026_mutants|Specimen_FF_98",
+    "2026_mutants|Specimen_EB_14",
     "2026_mutants|Specimen_FC_14",
     "2026_mutants|Specimen_BE_15",
     "2026_mutants|Specimen_BA_15",
@@ -1059,7 +1065,7 @@
     "2026_mutants|Specimen_DF_14",
     "2026_mutants|Specimen_AB_15",
     "2026_mutants|Specimen_AA_14",
-    "2026_mutants|Specimen_FF_98",
+    "2026_mutants|Specimen_EE_14",
     "2026_mutants|Specimen_CE_14",
     "anniversary_25|Specimen_BC_11",
     "anniversary_25|Specimen_AA_07",
@@ -2517,7 +2523,8 @@
     "260",
     "261",
     "262",
-    "263"
+    "263",
+    "264"
   ],
   "dailyNews": [
     "254",
@@ -2529,7 +2536,8 @@
     "260",
     "261",
     "262",
-    "263"
+    "263",
+    "264"
   ],
   "eventQuests": [
     "filter_missions_anniversary26_2",
