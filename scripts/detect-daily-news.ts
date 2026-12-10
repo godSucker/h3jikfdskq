@@ -58,6 +58,20 @@ const KNOWN_UNLOCALIZED_BANNERS: { pattern: RegExp; label: string }[] = [
     label: 'Скоро: уикенд джекпота рулетки',
   },
 ]
+
+// Вынесено из resolveName() ниже - нужно И там (itemId из shopitems.xml
+// известен), И в основном цикле ниже (НАЙДЕНО 2026-12-10: Offer без Tag
+// key="entity" или с entity, которого нет в shopitems.xml - resolveName()
+// вообще не вызывается, имя строится из `it.filter` через prettifyFilter(),
+// который про эту таблицу не знает - "Daily_news_challenge_hall_block_8_2026"
+// превращался в "Daily News Challenge Hall Block 8 2026", сырой английский
+// id вместо "Скоро: обновление зала испытаний").
+function matchKnownUnlocalizedBanner(id: string): string | null {
+  for (const { pattern, label } of KNOWN_UNLOCALIZED_BANNERS) {
+    if (pattern.test(id)) return label
+  }
+  return null
+}
 const DAILYPOPUP_URL = 'https://s-beta.kobojo.com/mutants/gameconfig/dailypopup.xml'
 const SHOPITEMS_URL = 'https://s-beta.kobojo.com/mutants/gameconfig/shopitems.xml'
 const LOC_RU_URL = 'https://s-beta.kobojo.com/mutants/gameconfig/localisation_ru.txt'
@@ -219,9 +233,8 @@ async function buildShopItemIndex(): Promise<Map<string, ShopItemInfo>> {
     // 2026-12-06: "Daily News Exchange Office Block 11 2026" - писать "условно
     // скидка/ротация обменника", без выдумывания названия конкретного зала - сам id
     // его не называет).
-    for (const { pattern, label } of KNOWN_UNLOCALIZED_BANNERS) {
-      if (pattern.test(itemId)) return label
-    }
+    const known = matchKnownUnlocalizedBanner(itemId)
+    if (known) return known
     return itemId
       .replace(/^#\w+-\d+-/, '')
       .replace(/^#/, '')
@@ -354,7 +367,7 @@ export async function fetchDailyNewsForecast(
       !exactRange && it.entity ? (dayMap?.get(it.entity.toLowerCase()) ?? null) : null
     items.push({
       filter: it.filter,
-      name: shopInfo?.name ?? prettifyFilter(it.filter),
+      name: shopInfo?.name ?? matchKnownUnlocalizedBanner(it.filter) ?? prettifyFilter(it.filter),
       category: it.category,
       image,
       price: shopInfo?.price ?? null,

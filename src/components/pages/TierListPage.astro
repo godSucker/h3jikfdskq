@@ -4,9 +4,16 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import TierList from '@/components/TierList.svelte';
 import mutants from '@/data/mutants/mutants.json';
 import tierMeta from '@/data/mutants/tier-updated-at.json';
+import obtainData from '@/data/mutants/obtain.json';
+import announcementsData from '@/data/announcements.json';
 import { t, localeFromAstro, type Locale } from '@/lib/i18n';
 import { geneLabelL } from '@/lib/mutant-dicts';
 import { getLocalizedMutantNames } from '@/lib/mutant-names-i18n';
+import { canBreedByType } from '@/lib/breeding/type-filters';
+import { secretCombos } from '@/lib/secretCombos';
+import { normalizeSearch } from '@/lib/search-normalize';
+import { shopOfferSpecimenId } from '@/lib/today-shop-items';
+import type { Announcement } from '@/lib/announcement-schema';
 
 // Тиры живут прямо в mutants.json (поле `tier`); писать их может и
 // телеграм-вебхук (src/pages/api/telegram-webhook.ts -> tier-parser.js), и
@@ -14,6 +21,76 @@ import { getLocalizedMutantNames } from '@/lib/mutant-names-i18n';
 // пути обновляют tier-updated-at.json той же коммитной операцией, так что
 // дата на странице не зависит от того, кто именно правил тиры последним.
 const tieredMutants = mutants.filter((m) => m.name && String(m.tier ?? '').trim());
+
+// Фильтр "Доступные мутанты" (запрос Жени, 2026-12-10, обсуждено с юзером):
+// две независимые части.
+//
+// (а) "Выводимые" - структурно доступны ВСЕГДА, не зависит от текущей даты:
+// обычные мутанты + выводимые легенды (canBreedByType с сентинел-родителями
+// 'none'/'none' - тот же приём, что breeding.ts::findParentsFor использует
+// для вопроса "доступен ли структурно, без привязки к конкретной паре") +
+// дети секретных комбо (type='recipe', canBreedByType их отсекает, но
+// рецепт известен - считаем выводимыми) + кампания (obtain.json type=
+// 'campaign' - юзер подтвердил: список неполный, всего 4 записи, но включаем
+// как есть, честно неполно лучше, чем ничего).
+const secretChildNames = new Set(
+  secretCombos.map((c) => normalizeSearch(c.childName)),
+);
+const campaignIds = new Set(
+  Object.entries(obtainData as Record<string, { type: string }[]>)
+    .filter(([, entries]) => entries.some((e) => e.type === 'campaign'))
+    .map(([id]) => id.toLowerCase()),
+);
+const alwaysAvailableIds = tieredMutants
+  .filter(
+    (m) =>
+      canBreedByType(m as { id: string; name: string; type?: string }, 'none', 'none') ||
+      secretChildNames.has(normalizeSearch(m.name)) ||
+      campaignIds.has(String(m.id).toLowerCase()),
+  )
+  .map((m) => String(m.id).toLowerCase());
+
+// (б) "Сейчас доступны" - окна из announcements.json (магазин/обменник/пвп/
+// рейд/лесенка - именно эти 4 назвал Женя + лесенка как тот же механизм,
+// что рейд). У каждой категории specimenId лежит в своём поле (см. находки
+// разведки 2026-12-10): exchange - specimenId, raid/ladder - rewardMutantId
+// (бэкафиллено в этой же сессии), shopForecast - нужно вычленять из itemId
+// (shopOfferSpecimenId - тот же резолвер, что у today-shop-items.ts), pvp -
+// внутри pvpRewardTiers[].items[] (нет отдельного specimenId на items-
+// уровне). "Активно ли сейчас" СЧИТАЕТ КЛИЕНТ по реальной дате зрителя (см.
+// TierList.svelte) - страница пререндерится и может быть за много часов до
+// пересборки, см. тот же паттерн на /announcements::todayShopTiles.
+const LIVE_CATEGORIES = new Set(['shopForecast', 'exchange', 'pvp', 'raid', 'ladder']);
+const liveWindows: { id: string; start: string; end: string | null }[] = [];
+for (const a of announcementsData as Announcement[]) {
+  if (!LIVE_CATEGORIES.has(a.category)) continue;
+  for (const it of a.items ?? []) {
+    if (a.category === 'pvp') {
+      for (const tier of it.pvpRewardTiers ?? []) {
+        for (const ri of tier.items ?? []) {
+          if (/^specimen_/i.test(ri.id) && it.exactDateStart) {
+            liveWindows.push({
+              id: ri.id.toLowerCase(),
+              start: it.exactDateStart,
+              end: it.exactDateEnd ?? null,
+            });
+          }
+        }
+      }
+      continue;
+    }
+    const id =
+      a.category === 'exchange'
+        ? (it.specimenId ?? null)
+        : a.category === 'raid' || a.category === 'ladder'
+          ? (it.rewardMutantId ?? null)
+          : a.category === 'shopForecast'
+            ? shopOfferSpecimenId(it.id)
+            : null;
+    if (!id || !it.exactDateStart) continue;
+    liveWindows.push({ id: id.toLowerCase(), start: it.exactDateStart, end: it.exactDateEnd ?? null });
+  }
+}
 
 const locale = localeFromAstro(Astro.currentLocale);
 
@@ -49,7 +126,15 @@ const subtitleGenes = t('tierList.subtitleGenes', locale)
     </p>
   </div>
 
-  <TierList client:load mutants={tieredMutants} locale={locale} names={names} obtainNames={obtainNames} />
+  <TierList
+    client:load
+    mutants={tieredMutants}
+    locale={locale}
+    names={names}
+    obtainNames={obtainNames}
+    alwaysAvailableIds={alwaysAvailableIds}
+    liveWindows={liveWindows}
+  />
 
   <p class="mt-4 sm:mt-6 text-[10px] sm:text-xs text-slate-300 leading-relaxed text-center max-w-3xl mx-auto">
     {t('tierList.disclaimer', locale)}

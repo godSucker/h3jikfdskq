@@ -34,6 +34,7 @@ import {
   boxMutantIcon,
   uniqueBoxMutants,
   boxGroupedOutcomes,
+  tierToStar,
   TIER_ICON,
   fmtDate,
   ribbonLabel,
@@ -300,7 +301,12 @@ const pvpHeroMutantId = pvpTopTier?.rewards.find((r) => /^specimen_/i.test(r.id)
 const pvpHeroMutant = pvpHeroMutantId ? resolveMutantLite(pvpHeroMutantId, ctx.mutantsById) : null
 ---
 
-<article class="card" data-category={a.category ?? ''} data-announcement-id={a.id}>
+<article
+  class="card"
+  data-category={a.category ?? ''}
+  data-announcement-id={a.id}
+  data-exclude-from-all={a.category === 'bingo' ? 'true' : undefined}
+>
   {kind === 'quests' && questChain ? (
     <!-- Цепочка ивентовых заданий. Вид повторяет карточку цепочки на /guides
          (таб квестов): номер этапа, условие, награды. Этапы и награды берутся
@@ -576,10 +582,17 @@ const pvpHeroMutant = pvpHeroMutantId ? resolveMutantLite(pvpHeroMutantId, ctx.m
                   )
                 })}
                 {o.mutants.map((m) => (
-                  <span class="box-drop-chip">
+                  <button
+                    type="button"
+                    class="box-drop-chip box-drop-chip-clickable"
+                    data-open-mutant={m.id}
+                    data-open-mutant-star={tierToStar(m.tier)}
+                    data-open-mutant-skin={m.skin ?? undefined}
+                    title={tr('announcements.open').replace('{name}', ctx.mutantName(m.id) ?? m.name)}
+                  >
                     <img src={textureUrl(boxMutantIcon(m))} alt="" loading="lazy" decoding="async" />
                     {ctx.mutantName(m.id) ?? m.name}
-                  </span>
+                  </button>
                 ))}
               </>
             ))}
@@ -595,7 +608,14 @@ const pvpHeroMutant = pvpHeroMutantId ? resolveMutantLite(pvpHeroMutantId, ctx.m
               <div class:list={['box-drop-cell', { multi: o.mutants.length + o.rewards.length > 1 }]}>
                 <div class="box-drop-cell-items">
                   {o.mutants.map((m) => (
-                    <span class="box-drop-cell-item">
+                    <button
+                      type="button"
+                      class="box-drop-cell-item box-drop-cell-item-clickable"
+                      data-open-mutant={m.id}
+                      data-open-mutant-star={tierToStar(m.tier)}
+                      data-open-mutant-skin={m.skin ?? undefined}
+                      title={tr('announcements.open').replace('{name}', ctx.mutantName(m.id) ?? m.name)}
+                    >
                       <span class="box-drop-cell-img">
                         <img src={textureUrl(boxMutantIcon(m))} alt="" loading="lazy" decoding="async" />
                       </span>
@@ -604,7 +624,7 @@ const pvpHeroMutant = pvpHeroMutantId ? resolveMutantLite(pvpHeroMutantId, ctx.m
                         <img class="box-drop-tier" src={textureUrl(TIER_ICON[m.tier])} alt={m.tier} loading="lazy" decoding="async" />
                       )}
                       {m.skin && <span class="box-drop-skin">{tr('announcements.box.skin').replace('{name}', localizeSkinRef(m.skin, locale))}</span>}
-                    </span>
+                    </button>
                   ))}
                   {o.rewards.map((reward) => {
                     const tex = getRewardTexturePath(reward)
@@ -785,7 +805,7 @@ const pvpHeroMutant = pvpHeroMutantId ? resolveMutantLite(pvpHeroMutantId, ctx.m
           const packSingle = pack.length === 1 && packRewardItems.length === 0 ? pack[0] : null
           const packSheetItems = !packSingle && packTotal > 0
             ? [
-                ...pack.map((m) => ({ kind: 'mutant' as const, id: m.id, star: m.star, name: m.name, image: m.image })),
+                ...pack.map((m) => ({ kind: 'mutant' as const, id: m.id, star: m.star, skin: m.skin, name: m.name, image: m.image })),
                 ...packRewardItems,
               ]
             : []
@@ -795,6 +815,7 @@ const pvpHeroMutant = pvpHeroMutantId ? resolveMutantLite(pvpHeroMutantId, ctx.m
               class:list={['forecast-tile', { 'forecast-tile-board': isBoard, 'forecast-tile-clickable': clickable }]}
               data-open-mutant={target?.type === 'mutant' ? target.id : (packSingle?.id ?? undefined)}
               data-open-mutant-star={target?.type === 'mutant' && target.star ? target.star : (packSingle?.star ?? undefined)}
+              data-open-mutant-skin={target?.type === 'mutant' ? undefined : (packSingle?.skin ?? undefined)}
               data-open-box={target?.type === 'box' ? target.id : undefined}
               data-open-pack={packSheetItems.length > 0 ? JSON.stringify(packSheetItems) : undefined}
               data-pack-title={packSheetItems.length > 0 ? offerName : undefined}
@@ -1528,6 +1549,24 @@ const pvpHeroMutant = pvpHeroMutantId ? resolveMutantLite(pvpHeroMutantId, ctx.m
     height: 20px;
     object-fit: contain;
   }
+  /* Гарантированный мутант в дроп-листе бокса открывает свою модалку
+     (data-open-mutant) - найдено 2026-12-10, юзер поймал на "Зимней
+     таинственной коробке" (скин-дропы). Сброс <button> - верстка та же, что у
+     .box-drop-chip (inline-flex пилюля), просто элемент теперь кнопка. Без
+     значка-лупы (в отличие от крупных hero-тайлов) - чип всего 20px, лупа
+     перекрыла бы иконку; ховер-подсветка - тот же приём, что у pack-row. */
+  .box-drop-chip-clickable {
+    /* padding/border/background/border-radius уже заданы .box-drop-chip
+       выше (тот же элемент несёт оба класса) - button нужно поправить
+       только то, что браузер даёт кнопкам иначе, чем span: шрифт и курсор. */
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 0.15s, border-color 0.15s;
+  }
+  .box-drop-chip-clickable:hover {
+    background: rgba(96, 165, 250, 0.14);
+    border-color: rgba(96, 165, 250, 0.35);
+  }
   .exchange-card {
     display: flex;
     flex-direction: column;
@@ -1710,6 +1749,21 @@ const pvpHeroMutant = pvpHeroMutantId ? resolveMutantLite(pvpHeroMutantId, ctx.m
     color: #cbd5f5;
     line-height: 1.15;
     word-break: break-word;
+  }
+  /* Та же клик-модалка, что у .box-drop-chip-clickable выше, но для
+     мутанта в пуле (не гарантированный дроп) - разметка та же, элемент
+     .box-drop-cell-item теперь тоже <button>. */
+  .box-drop-cell-item-clickable {
+    font: inherit;
+    border: none;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.15s;
+  }
+  .box-drop-cell-item-clickable:hover {
+    background: rgba(96, 165, 250, 0.12);
   }
   .box-drop-tier {
     width: 14px;
