@@ -10778,9 +10778,18 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BD_10",
-          "Specimen_AB_08",
-          "Specimen_CB_07"
+          {
+            "id": "Specimen_BD_10",
+            "star": "bronze"
+          },
+          {
+            "id": "Specimen_AB_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_07",
+            "star": "gold"
+          }
         ],
         "packRewards": []
       },
@@ -10799,46 +10808,126 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FA_02",
-          "Specimen_FB_02",
-          "Specimen_FE_02",
-          "Specimen_FF_02",
-          "Specimen_FA_03",
-          "Specimen_FB_03",
-          "Specimen_FE_03",
-          "Specimen_FF_03",
-          "Specimen_FB_04",
-          "Specimen_FD_04",
-          "Specimen_FE_04",
-          "Specimen_FF_04",
-          "Specimen_FA_05",
-          "Specimen_FB_05",
-          "Specimen_FD_05",
-          "Specimen_FE_05",
-          "Specimen_FF_05",
-          "Specimen_FB_06",
-          "Specimen_FD_06",
-          "Specimen_FE_06",
-          "Specimen_FF_06",
-          "Specimen_FA_07",
-          "Specimen_FB_07",
-          "Specimen_FC_07",
-          "Specimen_FE_07",
-          "Specimen_FA_08",
-          "Specimen_FB_08",
-          "Specimen_FC_08",
-          "Specimen_FD_08",
-          "Specimen_FE_08",
-          "Specimen_FF_08",
-          "Specimen_FA_09",
-          "Specimen_FB_09",
-          "Specimen_FD_09",
-          "Specimen_FE_09",
-          "Specimen_FF_09",
-          "Specimen_FA_10",
-          "Specimen_FC_10",
-          "Specimen_FE_10",
-          "Specimen_FF_10"
+          {
+            "id": "Specimen_FA_02"
+          },
+          {
+            "id": "Specimen_FB_02"
+          },
+          {
+            "id": "Specimen_FE_02"
+          },
+          {
+            "id": "Specimen_FF_02"
+          },
+          {
+            "id": "Specimen_FA_03"
+          },
+          {
+            "id": "Specimen_FB_03"
+          },
+          {
+            "id": "Specimen_FE_03"
+          },
+          {
+            "id": "Specimen_FF_03"
+          },
+          {
+            "id": "Specimen_FB_04"
+          },
+          {
+            "id": "Specimen_FD_04"
+          },
+          {
+            "id": "Specimen_FE_04"
+          },
+          {
+            "id": "Specimen_FF_04"
+          },
+          {
+            "id": "Specimen_FA_05"
+          },
+          {
+            "id": "Specimen_FB_05"
+          },
+          {
+            "id": "Specimen_FD_05"
+          },
+          {
+            "id": "Specimen_FE_05"
+          },
+          {
+            "id": "Specimen_FF_05"
+          },
+          {
+            "id": "Specimen_FB_06"
+          },
+          {
+            "id": "Specimen_FD_06"
+          },
+          {
+            "id": "Specimen_FE_06"
+          },
+          {
+            "id": "Specimen_FF_06"
+          },
+          {
+            "id": "Specimen_FA_07"
+          },
+          {
+            "id": "Specimen_FB_07"
+          },
+          {
+            "id": "Specimen_FC_07"
+          },
+          {
+            "id": "Specimen_FE_07"
+          },
+          {
+            "id": "Specimen_FA_08"
+          },
+          {
+            "id": "Specimen_FB_08"
+          },
+          {
+            "id": "Specimen_FC_08"
+          },
+          {
+            "id": "Specimen_FD_08"
+          },
+          {
+            "id": "Specimen_FE_08"
+          },
+          {
+            "id": "Specimen_FF_08"
+          },
+          {
+            "id": "Specimen_FA_09"
+          },
+          {
+            "id": "Specimen_FB_09"
+          },
+          {
+            "id": "Specimen_FD_09"
+          },
+          {
+            "id": "Specimen_FE_09"
+          },
+          {
+            "id": "Specimen_FF_09"
+          },
+          {
+            "id": "Specimen_FA_10"
+          },
+          {
+            "id": "Specimen_FC_10"
+          },
+          {
+            "id": "Specimen_FE_10"
+          },
+          {
+            "id": "Specimen_FF_10"
+          }
         ],
         "packRewards": []
       },
@@ -10857,7 +10946,10 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_EE_02"
+          {
+            "id": "Specimen_EE_02",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -10899,7 +10991,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FC_03"
+          {
+            "id": "Specimen_FC_03"
+          }
         ],
         "packRewards": []
       },
@@ -10918,7 +11012,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CB_13"
+          {
+            "id": "Specimen_CB_13"
+          }
         ],
         "packRewards": [
           {
@@ -10948,7 +11044,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CB_13"
+          {
+            "id": "Specimen_CB_13"
+          }
         ],
         "packRewards": [
           {
@@ -10978,7 +11076,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CB_13"
+          {
+            "id": "Specimen_CB_13"
+          }
         ],
         "packRewards": [
           {
@@ -11041,7 +11141,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CC_09"
+          {
+            "id": "Specimen_CC_09"
+          }
         ],
         "packRewards": []
       },
@@ -11060,46 +11162,166 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_DD_09",
-          "Specimen_DB_09",
-          "Specimen_FB_09",
-          "Specimen_DF_09",
-          "Specimen_EA_09",
-          "Specimen_BD_09",
-          "Specimen_DC_09",
-          "Specimen_DE_09",
-          "Specimen_DB_08",
-          "Specimen_FD_08",
-          "Specimen_DD_08",
-          "Specimen_BD_08",
-          "Specimen_AD_08",
-          "Specimen_ED_08",
-          "Specimen_DE_07",
-          "Specimen_DD_07",
-          "Specimen_BE_06",
-          "Specimen_DD_05",
-          "Specimen_DE_05",
-          "Specimen_AD_05",
-          "Specimen_DA_05",
-          "Specimen_DC_05",
-          "Specimen_CF_05",
-          "Specimen_AC_05",
-          "Specimen_DC_04",
-          "Specimen_DE_04",
-          "Specimen_DF_04",
-          "Specimen_DA_04",
-          "Specimen_DD_04",
-          "Specimen_BB_04",
-          "Specimen_DE_03",
-          "Specimen_DB_03",
-          "Specimen_DF_03",
-          "Specimen_DD_03",
-          "Specimen_DC_02",
-          "Specimen_DA_02",
-          "Specimen_DD_02",
-          "Specimen_DF_02",
-          "Specimen_DB_02",
-          "Specimen_DE_02"
+          {
+            "id": "Specimen_DD_09",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DB_09",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_FB_09",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DF_09",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_EA_09",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_BD_09",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DC_09",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DE_09",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DB_08",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_FD_08",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DD_08",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_BD_08",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_AD_08",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_ED_08",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DE_07",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DD_07",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_BE_06",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DD_05",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DE_05",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_AD_05",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DA_05",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DC_05",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_CF_05",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_AC_05",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DC_04",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DE_04",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DF_04",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DA_04",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DD_04",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_BB_04",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DE_03",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DB_03",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DF_03",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DD_03",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DC_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_02",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DD_02",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DF_02",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DB_02",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DE_02",
+            "star": "gold"
+          }
         ],
         "packRewards": []
       },
@@ -11118,7 +11340,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_EE_06"
+          {
+            "id": "Specimen_EE_06"
+          }
         ],
         "packRewards": []
       },
@@ -11137,7 +11361,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": "week",
         "packMutants": [
-          "Specimen_DD_13"
+          {
+            "id": "Specimen_DD_13"
+          }
         ],
         "packRewards": []
       },
@@ -11156,7 +11382,10 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_EE_05"
+          {
+            "id": "Specimen_EE_05",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -11198,7 +11427,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AE_06"
+          {
+            "id": "Specimen_AE_06"
+          }
         ],
         "packRewards": []
       },
@@ -11217,7 +11448,10 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FA_07"
+          {
+            "id": "Specimen_FA_07",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -11433,7 +11667,10 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AA_04"
+          {
+            "id": "Specimen_AA_04",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -11503,7 +11740,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_DD_06"
+          {
+            "id": "Specimen_DD_06"
+          }
         ],
         "packRewards": []
       },
@@ -11522,7 +11761,10 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_EC_02"
+          {
+            "id": "Specimen_EC_02",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -11541,23 +11783,71 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_DF_99",
-          "Specimen_EF_08",
-          "Specimen_E_03",
-          "Specimen_DB_07",
-          "Specimen_CC_06",
-          "Specimen_DE_03",
-          "Specimen_AD_03",
-          "Specimen_AF_02",
-          "Specimen_DB_02",
-          "Specimen_CC_03",
-          "Specimen_AF_04",
-          "Specimen_CD_04",
-          "Specimen_ED_04",
-          "Specimen_CA_04",
-          "Specimen_FC_06",
-          "Specimen_DA_07",
-          "Specimen_FA_10"
+          {
+            "id": "Specimen_DF_99"
+          },
+          {
+            "id": "Specimen_EF_08"
+          },
+          {
+            "id": "Specimen_E_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CC_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CC_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_04"
+          },
+          {
+            "id": "Specimen_CA_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FC_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_10",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -11576,7 +11866,10 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AB_04"
+          {
+            "id": "Specimen_AB_04",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -11641,7 +11934,10 @@
         "exactDateSource": "kartel",
         "featuredMutant": "week",
         "packMutants": [
-          "Specimen_CD_13"
+          {
+            "id": "Specimen_CD_13",
+            "star": "gold"
+          }
         ],
         "packRewards": []
       },
@@ -11660,7 +11956,10 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_ED_07"
+          {
+            "id": "Specimen_ED_07",
+            "star": "gold"
+          }
         ],
         "packRewards": []
       },
@@ -11679,7 +11978,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AA_11"
+          {
+            "id": "Specimen_AA_11"
+          }
         ],
         "packRewards": [
           {
@@ -11709,7 +12010,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AA_02"
+          {
+            "id": "Specimen_AA_02"
+          }
         ],
         "packRewards": [
           {
@@ -11739,7 +12042,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_A_14"
+          {
+            "id": "Specimen_A_14"
+          }
         ],
         "packRewards": [
           {
@@ -11769,7 +12074,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AA_14"
+          {
+            "id": "Specimen_AA_14"
+          }
         ],
         "packRewards": [
           {
@@ -11799,7 +12106,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AA_99"
+          {
+            "id": "Specimen_AA_99"
+          }
         ],
         "packRewards": [
           {
@@ -11829,12 +12138,35 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FB_11",
-          "Specimen_EA_06",
-          "Specimen_DD_05",
-          "Specimen_CE_08",
-          "Specimen_AE_06",
-          "Specimen_DA_11"
+          {
+            "id": "Specimen_FB_11",
+            "star": "gold",
+            "skin": "cyberweek"
+          },
+          {
+            "id": "Specimen_EA_06",
+            "star": "gold",
+            "skin": "thanksgiving"
+          },
+          {
+            "id": "Specimen_DD_05",
+            "star": "gold",
+            "skin": "cybernetics"
+          },
+          {
+            "id": "Specimen_CE_08",
+            "star": "gold",
+            "skin": "cybernetics"
+          },
+          {
+            "id": "Specimen_AE_06",
+            "star": "gold",
+            "skin": "cyberweek"
+          },
+          {
+            "id": "Specimen_DA_11",
+            "star": "gold"
+          }
         ],
         "packRewards": [
           {
@@ -11879,9 +12211,18 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AA_12",
-          "Specimen_AA_04",
-          "Specimen_AF_13"
+          {
+            "id": "Specimen_AA_12",
+            "star": "bronze"
+          },
+          {
+            "id": "Specimen_AA_04",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_AF_13",
+            "star": "platinum"
+          }
         ],
         "packRewards": []
       },
@@ -11900,9 +12241,18 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BA_11",
-          "Specimen_AD_08",
-          "Specimen_EC_08"
+          {
+            "id": "Specimen_BA_11",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_08",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -11921,9 +12271,18 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AC_05",
-          "Specimen_DA_11",
-          "Specimen_AD_12"
+          {
+            "id": "Specimen_AC_05",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DA_11",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_12",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -11942,7 +12301,10 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AF_08"
+          {
+            "id": "Specimen_AF_08",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -12050,7 +12412,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CF_03"
+          {
+            "id": "Specimen_CF_03"
+          }
         ],
         "packRewards": []
       },
@@ -12069,8 +12433,12 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FB_13",
-          "Specimen_EA_13"
+          {
+            "id": "Specimen_FB_13"
+          },
+          {
+            "id": "Specimen_EA_13"
+          }
         ],
         "packRewards": [
           {
@@ -12095,8 +12463,12 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_ED_99",
-          "Specimen_DD_12"
+          {
+            "id": "Specimen_ED_99"
+          },
+          {
+            "id": "Specimen_DD_12"
+          }
         ],
         "packRewards": [
           {
@@ -12121,8 +12493,12 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BB_13",
-          "Specimen_DF_99"
+          {
+            "id": "Specimen_BB_13"
+          },
+          {
+            "id": "Specimen_DF_99"
+          }
         ],
         "packRewards": [
           {
@@ -12147,8 +12523,12 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FA_99",
-          "Specimen_EB_99"
+          {
+            "id": "Specimen_FA_99"
+          },
+          {
+            "id": "Specimen_EB_99"
+          }
         ],
         "packRewards": [
           {
@@ -12173,8 +12553,12 @@
         "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CE_99",
-          "Specimen_EA_99"
+          {
+            "id": "Specimen_CE_99"
+          },
+          {
+            "id": "Specimen_EA_99"
+          }
         ],
         "packRewards": [
           {
@@ -12199,7 +12583,10 @@
         "exactDateSource": "kartel",
         "featuredMutant": "month",
         "packMutants": [
-          "Specimen_CB_15"
+          {
+            "id": "Specimen_CB_15",
+            "star": "gold"
+          }
         ],
         "packRewards": []
       },
@@ -12218,7 +12605,9 @@
         "exactDateSource": "kartel",
         "featuredMutant": "month",
         "packMutants": [
-          "Specimen_CB_15"
+          {
+            "id": "Specimen_CB_15"
+          }
         ],
         "packRewards": []
       }
@@ -12417,7 +12806,7 @@
       },
       {
         "id": "262|Daily_news_exchange_office_block_11_2026",
-        "name": "Daily News Exchange Office Block 11 2026",
+        "name": "Скоро: обновление зала обмена",
         "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_exchange_office_2026_11-ru.jpg",
         "price": null,
         "ribbon": null,
@@ -12447,7 +12836,7 @@
       {
         "id": "262|Shop_bundle_orbs_shield_5_26",
         "name": "Щит пакет",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_bundle_orbs_shield_5-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_bundle_orbs_shield_5-en.jpg",
         "price": {
           "amount": 600,
           "type": "hardcurrency"
@@ -13071,7 +13460,9 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_DB_09"
+          {
+            "id": "Specimen_DB_09"
+          }
         ],
         "packRewards": []
       },
@@ -13360,7 +13751,9 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AD_07"
+          {
+            "id": "Specimen_AD_07"
+          }
         ],
         "packRewards": []
       },
@@ -13428,7 +13821,9 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BA_04"
+          {
+            "id": "Specimen_BA_04"
+          }
         ],
         "packRewards": []
       },
@@ -13497,14 +13892,17 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_EB_04"
+          {
+            "id": "Specimen_EB_04",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
       {
         "id": "263|Specimen_EB_14_Gold",
         "name": "Золотой Ботаник",
-        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/specimen_df_14_gold.png",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/specimen_eb_14_gold.png",
         "price": {
           "amount": 3200,
           "type": "hardcurrency"
@@ -13517,14 +13915,17 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_EB_14"
+          {
+            "id": "Specimen_EB_14",
+            "star": "gold"
+          }
         ],
         "packRewards": []
       },
       {
         "id": "263|Specimen_EB_14_rc",
         "name": "Ботаник",
-        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/specimen_df_14.png",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/specimen_eb_14.png",
         "price": {
           "amount": 9.99,
           "type": "usd"
@@ -13537,7 +13938,9 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_EB_14"
+          {
+            "id": "Specimen_EB_14"
+          }
         ],
         "packRewards": []
       },
@@ -13674,42 +14077,114 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AD_02",
-          "Specimen_AE_02",
-          "Specimen_AF_02",
-          "Specimen_AA_03",
-          "Specimen_AB_03",
-          "Specimen_AC_03",
-          "Specimen_AD_03",
-          "Specimen_AE_03",
-          "Specimen_AF_03",
-          "Specimen_AA_04",
-          "Specimen_AB_04",
-          "Specimen_AD_04",
-          "Specimen_AF_04",
-          "Specimen_AA_05",
-          "Specimen_AC_05",
-          "Specimen_AD_05",
-          "Specimen_AA_06",
-          "Specimen_AB_06",
-          "Specimen_AD_06",
-          "Specimen_AE_06",
-          "Specimen_AA_07",
-          "Specimen_AD_07",
-          "Specimen_AE_07",
-          "Specimen_AA_08",
-          "Specimen_AB_08",
-          "Specimen_AC_08",
-          "Specimen_AD_08",
-          "Specimen_AF_08",
-          "Specimen_AA_09",
-          "Specimen_AC_09",
-          "Specimen_AD_09",
-          "Specimen_AE_09",
-          "Specimen_AA_10",
-          "Specimen_AB_10",
-          "Specimen_AD_10",
-          "Specimen_AF_10"
+          {
+            "id": "Specimen_AD_02"
+          },
+          {
+            "id": "Specimen_AE_02"
+          },
+          {
+            "id": "Specimen_AF_02"
+          },
+          {
+            "id": "Specimen_AA_03"
+          },
+          {
+            "id": "Specimen_AB_03"
+          },
+          {
+            "id": "Specimen_AC_03"
+          },
+          {
+            "id": "Specimen_AD_03"
+          },
+          {
+            "id": "Specimen_AE_03"
+          },
+          {
+            "id": "Specimen_AF_03"
+          },
+          {
+            "id": "Specimen_AA_04"
+          },
+          {
+            "id": "Specimen_AB_04"
+          },
+          {
+            "id": "Specimen_AD_04"
+          },
+          {
+            "id": "Specimen_AF_04"
+          },
+          {
+            "id": "Specimen_AA_05"
+          },
+          {
+            "id": "Specimen_AC_05"
+          },
+          {
+            "id": "Specimen_AD_05"
+          },
+          {
+            "id": "Specimen_AA_06"
+          },
+          {
+            "id": "Specimen_AB_06"
+          },
+          {
+            "id": "Specimen_AD_06"
+          },
+          {
+            "id": "Specimen_AE_06"
+          },
+          {
+            "id": "Specimen_AA_07"
+          },
+          {
+            "id": "Specimen_AD_07"
+          },
+          {
+            "id": "Specimen_AE_07"
+          },
+          {
+            "id": "Specimen_AA_08"
+          },
+          {
+            "id": "Specimen_AB_08"
+          },
+          {
+            "id": "Specimen_AC_08"
+          },
+          {
+            "id": "Specimen_AD_08"
+          },
+          {
+            "id": "Specimen_AF_08"
+          },
+          {
+            "id": "Specimen_AA_09"
+          },
+          {
+            "id": "Specimen_AC_09"
+          },
+          {
+            "id": "Specimen_AD_09"
+          },
+          {
+            "id": "Specimen_AE_09"
+          },
+          {
+            "id": "Specimen_AA_10"
+          },
+          {
+            "id": "Specimen_AB_10"
+          },
+          {
+            "id": "Specimen_AD_10"
+          },
+          {
+            "id": "Specimen_AF_10"
+          }
         ],
         "packRewards": []
       },
@@ -13729,49 +14204,135 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_EA_02",
-          "Specimen_EB_02",
-          "Specimen_EC_02",
-          "Specimen_ED_02",
-          "Specimen_EE_02",
-          "Specimen_EA_03",
-          "Specimen_EC_03",
-          "Specimen_ED_03",
-          "Specimen_EE_03",
-          "Specimen_EF_03",
-          "Specimen_E_03",
-          "Specimen_EA_04",
-          "Specimen_EB_04",
-          "Specimen_EE_04",
-          "Specimen_EF_04",
-          "Specimen_EA_05",
-          "Specimen_EB_05",
-          "Specimen_EC_05",
-          "Specimen_ED_05",
-          "Specimen_EE_05",
-          "Specimen_EF_05",
-          "Specimen_EA_06",
-          "Specimen_ED_06",
-          "Specimen_EE_06",
-          "Specimen_EF_06",
-          "Specimen_EA_07",
-          "Specimen_EB_07",
-          "Specimen_EC_07",
-          "Specimen_ED_07",
-          "Specimen_EE_07",
-          "Specimen_EF_07",
-          "Specimen_ED_08",
-          "Specimen_EE_08",
-          "Specimen_EA_09",
-          "Specimen_EC_09",
-          "Specimen_ED_09",
-          "Specimen_EE_09",
-          "Specimen_EF_09",
-          "Specimen_EB_10",
-          "Specimen_EC_10",
-          "Specimen_ED_10",
-          "Specimen_EE_10",
-          "Specimen_EF_10"
+          {
+            "id": "Specimen_EA_02"
+          },
+          {
+            "id": "Specimen_EB_02"
+          },
+          {
+            "id": "Specimen_EC_02"
+          },
+          {
+            "id": "Specimen_ED_02"
+          },
+          {
+            "id": "Specimen_EE_02"
+          },
+          {
+            "id": "Specimen_EA_03"
+          },
+          {
+            "id": "Specimen_EC_03"
+          },
+          {
+            "id": "Specimen_ED_03"
+          },
+          {
+            "id": "Specimen_EE_03"
+          },
+          {
+            "id": "Specimen_EF_03"
+          },
+          {
+            "id": "Specimen_E_03"
+          },
+          {
+            "id": "Specimen_EA_04"
+          },
+          {
+            "id": "Specimen_EB_04"
+          },
+          {
+            "id": "Specimen_EE_04"
+          },
+          {
+            "id": "Specimen_EF_04"
+          },
+          {
+            "id": "Specimen_EA_05"
+          },
+          {
+            "id": "Specimen_EB_05"
+          },
+          {
+            "id": "Specimen_EC_05"
+          },
+          {
+            "id": "Specimen_ED_05"
+          },
+          {
+            "id": "Specimen_EE_05"
+          },
+          {
+            "id": "Specimen_EF_05"
+          },
+          {
+            "id": "Specimen_EA_06"
+          },
+          {
+            "id": "Specimen_ED_06"
+          },
+          {
+            "id": "Specimen_EE_06"
+          },
+          {
+            "id": "Specimen_EF_06"
+          },
+          {
+            "id": "Specimen_EA_07"
+          },
+          {
+            "id": "Specimen_EB_07"
+          },
+          {
+            "id": "Specimen_EC_07"
+          },
+          {
+            "id": "Specimen_ED_07"
+          },
+          {
+            "id": "Specimen_EE_07"
+          },
+          {
+            "id": "Specimen_EF_07"
+          },
+          {
+            "id": "Specimen_ED_08"
+          },
+          {
+            "id": "Specimen_EE_08"
+          },
+          {
+            "id": "Specimen_EA_09"
+          },
+          {
+            "id": "Specimen_EC_09"
+          },
+          {
+            "id": "Specimen_ED_09"
+          },
+          {
+            "id": "Specimen_EE_09"
+          },
+          {
+            "id": "Specimen_EF_09"
+          },
+          {
+            "id": "Specimen_EB_10"
+          },
+          {
+            "id": "Specimen_EC_10"
+          },
+          {
+            "id": "Specimen_ED_10"
+          },
+          {
+            "id": "Specimen_EE_10"
+          },
+          {
+            "id": "Specimen_EF_10"
+          }
         ],
         "packRewards": []
       },
@@ -13791,48 +14352,132 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_DA_02",
-          "Specimen_DB_02",
-          "Specimen_DC_02",
-          "Specimen_DD_02",
-          "Specimen_DE_02",
-          "Specimen_DF_02",
-          "Specimen_DB_03",
-          "Specimen_DD_03",
-          "Specimen_DE_03",
-          "Specimen_DF_03",
-          "Specimen_DA_04",
-          "Specimen_DC_04",
-          "Specimen_DD_04",
-          "Specimen_DE_04",
-          "Specimen_DF_04",
-          "Specimen_DA_05",
-          "Specimen_DC_05",
-          "Specimen_DD_05",
-          "Specimen_DE_05",
-          "Specimen_DF_05",
-          "Specimen_DA_06",
-          "Specimen_DB_06",
-          "Specimen_DC_06",
-          "Specimen_DD_06",
-          "Specimen_DA_07",
-          "Specimen_DD_07",
-          "Specimen_DE_07",
-          "Specimen_DF_07",
-          "Specimen_DB_08",
-          "Specimen_DC_08",
-          "Specimen_DD_08",
-          "Specimen_DE_08",
-          "Specimen_DB_09",
-          "Specimen_DC_09",
-          "Specimen_DD_09",
-          "Specimen_DE_09",
-          "Specimen_DF_09",
-          "Specimen_DA_10",
-          "Specimen_DB_10",
-          "Specimen_DC_10",
-          "Specimen_DD_10",
-          "Specimen_DF_10"
+          {
+            "id": "Specimen_DA_02"
+          },
+          {
+            "id": "Specimen_DB_02"
+          },
+          {
+            "id": "Specimen_DC_02"
+          },
+          {
+            "id": "Specimen_DD_02"
+          },
+          {
+            "id": "Specimen_DE_02"
+          },
+          {
+            "id": "Specimen_DF_02"
+          },
+          {
+            "id": "Specimen_DB_03"
+          },
+          {
+            "id": "Specimen_DD_03"
+          },
+          {
+            "id": "Specimen_DE_03"
+          },
+          {
+            "id": "Specimen_DF_03"
+          },
+          {
+            "id": "Specimen_DA_04"
+          },
+          {
+            "id": "Specimen_DC_04"
+          },
+          {
+            "id": "Specimen_DD_04"
+          },
+          {
+            "id": "Specimen_DE_04"
+          },
+          {
+            "id": "Specimen_DF_04"
+          },
+          {
+            "id": "Specimen_DA_05"
+          },
+          {
+            "id": "Specimen_DC_05"
+          },
+          {
+            "id": "Specimen_DD_05"
+          },
+          {
+            "id": "Specimen_DE_05"
+          },
+          {
+            "id": "Specimen_DF_05"
+          },
+          {
+            "id": "Specimen_DA_06"
+          },
+          {
+            "id": "Specimen_DB_06"
+          },
+          {
+            "id": "Specimen_DC_06"
+          },
+          {
+            "id": "Specimen_DD_06"
+          },
+          {
+            "id": "Specimen_DA_07"
+          },
+          {
+            "id": "Specimen_DD_07"
+          },
+          {
+            "id": "Specimen_DE_07"
+          },
+          {
+            "id": "Specimen_DF_07"
+          },
+          {
+            "id": "Specimen_DB_08"
+          },
+          {
+            "id": "Specimen_DC_08"
+          },
+          {
+            "id": "Specimen_DD_08"
+          },
+          {
+            "id": "Specimen_DE_08"
+          },
+          {
+            "id": "Specimen_DB_09"
+          },
+          {
+            "id": "Specimen_DC_09"
+          },
+          {
+            "id": "Specimen_DD_09"
+          },
+          {
+            "id": "Specimen_DE_09"
+          },
+          {
+            "id": "Specimen_DF_09"
+          },
+          {
+            "id": "Specimen_DA_10"
+          },
+          {
+            "id": "Specimen_DB_10"
+          },
+          {
+            "id": "Specimen_DC_10"
+          },
+          {
+            "id": "Specimen_DD_10"
+          },
+          {
+            "id": "Specimen_DF_10"
+          }
         ],
         "packRewards": []
       },
@@ -13852,41 +14497,113 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CC_02",
-          "Specimen_CD_02",
-          "Specimen_CE_02",
-          "Specimen_CF_02",
-          "Specimen_CA_03",
-          "Specimen_CB_03",
-          "Specimen_CC_03",
-          "Specimen_CD_03",
-          "Specimen_CE_03",
-          "Specimen_CF_03",
-          "Specimen_CA_04",
-          "Specimen_CB_04",
-          "Specimen_CD_04",
-          "Specimen_CE_04",
-          "Specimen_CF_04",
-          "Specimen_CA_05",
-          "Specimen_CC_05",
-          "Specimen_CF_05",
-          "Specimen_CA_06",
-          "Specimen_CC_06",
-          "Specimen_CD_06",
-          "Specimen_CE_06",
-          "Specimen_CA_07",
-          "Specimen_CA_08",
-          "Specimen_CB_08",
-          "Specimen_CC_08",
-          "Specimen_CD_08",
-          "Specimen_CE_08",
-          "Specimen_CF_08",
-          "Specimen_CB_09",
-          "Specimen_CC_09",
-          "Specimen_CD_09",
-          "Specimen_CE_09",
-          "Specimen_CF_09",
-          "Specimen_CC_10"
+          {
+            "id": "Specimen_CC_02"
+          },
+          {
+            "id": "Specimen_CD_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_02"
+          },
+          {
+            "id": "Specimen_CA_03"
+          },
+          {
+            "id": "Specimen_CB_03"
+          },
+          {
+            "id": "Specimen_CC_03"
+          },
+          {
+            "id": "Specimen_CD_03"
+          },
+          {
+            "id": "Specimen_CE_03"
+          },
+          {
+            "id": "Specimen_CF_03"
+          },
+          {
+            "id": "Specimen_CA_04"
+          },
+          {
+            "id": "Specimen_CB_04"
+          },
+          {
+            "id": "Specimen_CD_04"
+          },
+          {
+            "id": "Specimen_CE_04"
+          },
+          {
+            "id": "Specimen_CF_04"
+          },
+          {
+            "id": "Specimen_CA_05"
+          },
+          {
+            "id": "Specimen_CC_05"
+          },
+          {
+            "id": "Specimen_CF_05"
+          },
+          {
+            "id": "Specimen_CA_06"
+          },
+          {
+            "id": "Specimen_CC_06"
+          },
+          {
+            "id": "Specimen_CD_06"
+          },
+          {
+            "id": "Specimen_CE_06"
+          },
+          {
+            "id": "Specimen_CA_07"
+          },
+          {
+            "id": "Specimen_CA_08"
+          },
+          {
+            "id": "Specimen_CB_08"
+          },
+          {
+            "id": "Specimen_CC_08"
+          },
+          {
+            "id": "Specimen_CD_08"
+          },
+          {
+            "id": "Specimen_CE_08"
+          },
+          {
+            "id": "Specimen_CF_08"
+          },
+          {
+            "id": "Specimen_CB_09"
+          },
+          {
+            "id": "Specimen_CC_09"
+          },
+          {
+            "id": "Specimen_CD_09"
+          },
+          {
+            "id": "Specimen_CE_09"
+          },
+          {
+            "id": "Specimen_CF_09"
+          },
+          {
+            "id": "Specimen_CC_10"
+          }
         ],
         "packRewards": []
       },
@@ -13906,51 +14623,141 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BB_02",
-          "Specimen_BD_02",
-          "Specimen_BE_02",
-          "Specimen_BF_02",
-          "Specimen_BA_03",
-          "Specimen_BB_03",
-          "Specimen_BC_03",
-          "Specimen_BD_03",
-          "Specimen_BE_03",
-          "Specimen_BF_03",
-          "Specimen_BA_04",
-          "Specimen_BB_04",
-          "Specimen_BD_04",
-          "Specimen_BA_05",
-          "Specimen_BB_05",
-          "Specimen_BC_05",
-          "Specimen_BD_05",
-          "Specimen_BE_05",
-          "Specimen_BF_05",
-          "Specimen_BA_06",
-          "Specimen_BB_06",
-          "Specimen_BC_06",
-          "Specimen_BD_06",
-          "Specimen_BE_06",
-          "Specimen_BF_06",
-          "Specimen_BA_07",
-          "Specimen_BB_07",
-          "Specimen_BC_07",
-          "Specimen_BE_07",
-          "Specimen_BF_07",
-          "Specimen_BA_08",
-          "Specimen_BB_08",
-          "Specimen_BC_08",
-          "Specimen_BD_08",
-          "Specimen_BE_08",
-          "Specimen_BF_08",
-          "Specimen_BA_09",
-          "Specimen_BB_09",
-          "Specimen_BC_09",
-          "Specimen_BD_09",
-          "Specimen_BE_09",
-          "Specimen_BA_10",
-          "Specimen_BB_10",
-          "Specimen_BD_10",
-          "Specimen_BE_10"
+          {
+            "id": "Specimen_BB_02"
+          },
+          {
+            "id": "Specimen_BD_02"
+          },
+          {
+            "id": "Specimen_BE_02"
+          },
+          {
+            "id": "Specimen_BF_02"
+          },
+          {
+            "id": "Specimen_BA_03"
+          },
+          {
+            "id": "Specimen_BB_03"
+          },
+          {
+            "id": "Specimen_BC_03"
+          },
+          {
+            "id": "Specimen_BD_03"
+          },
+          {
+            "id": "Specimen_BE_03"
+          },
+          {
+            "id": "Specimen_BF_03"
+          },
+          {
+            "id": "Specimen_BA_04"
+          },
+          {
+            "id": "Specimen_BB_04"
+          },
+          {
+            "id": "Specimen_BD_04"
+          },
+          {
+            "id": "Specimen_BA_05"
+          },
+          {
+            "id": "Specimen_BB_05"
+          },
+          {
+            "id": "Specimen_BC_05"
+          },
+          {
+            "id": "Specimen_BD_05"
+          },
+          {
+            "id": "Specimen_BE_05"
+          },
+          {
+            "id": "Specimen_BF_05"
+          },
+          {
+            "id": "Specimen_BA_06"
+          },
+          {
+            "id": "Specimen_BB_06"
+          },
+          {
+            "id": "Specimen_BC_06"
+          },
+          {
+            "id": "Specimen_BD_06"
+          },
+          {
+            "id": "Specimen_BE_06"
+          },
+          {
+            "id": "Specimen_BF_06"
+          },
+          {
+            "id": "Specimen_BA_07"
+          },
+          {
+            "id": "Specimen_BB_07"
+          },
+          {
+            "id": "Specimen_BC_07"
+          },
+          {
+            "id": "Specimen_BE_07"
+          },
+          {
+            "id": "Specimen_BF_07"
+          },
+          {
+            "id": "Specimen_BA_08"
+          },
+          {
+            "id": "Specimen_BB_08"
+          },
+          {
+            "id": "Specimen_BC_08"
+          },
+          {
+            "id": "Specimen_BD_08"
+          },
+          {
+            "id": "Specimen_BE_08"
+          },
+          {
+            "id": "Specimen_BF_08"
+          },
+          {
+            "id": "Specimen_BA_09"
+          },
+          {
+            "id": "Specimen_BB_09"
+          },
+          {
+            "id": "Specimen_BC_09"
+          },
+          {
+            "id": "Specimen_BD_09"
+          },
+          {
+            "id": "Specimen_BE_09"
+          },
+          {
+            "id": "Specimen_BA_10"
+          },
+          {
+            "id": "Specimen_BB_10"
+          },
+          {
+            "id": "Specimen_BD_10"
+          },
+          {
+            "id": "Specimen_BE_10"
+          }
         ],
         "packRewards": []
       },
@@ -13970,7 +14777,9 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_DD_05"
+          {
+            "id": "Specimen_DD_05"
+          }
         ],
         "packRewards": []
       },
@@ -13990,7 +14799,10 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_DE_03"
+          {
+            "id": "Specimen_DE_03",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -14082,7 +14894,9 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BE_02"
+          {
+            "id": "Specimen_BE_02"
+          }
         ],
         "packRewards": []
       },
@@ -14102,7 +14916,10 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BE_02"
+          {
+            "id": "Specimen_BE_02",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -14156,7 +14973,10 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_DF_13"
+          {
+            "id": "Specimen_DF_13",
+            "star": "gold"
+          }
         ],
         "packRewards": []
       },
@@ -14176,7 +14996,10 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AA_09"
+          {
+            "id": "Specimen_AA_09",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -14196,12 +15019,35 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AD_10",
-          "Specimen_FE_13",
-          "Specimen_BA_09",
-          "Specimen_DA_05",
-          "Specimen_DA_04",
-          "Specimen_A_05"
+          {
+            "id": "Specimen_AD_10",
+            "star": "gold",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_FE_13",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_BA_09",
+            "star": "gold",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_DA_05",
+            "star": "gold",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_DA_04",
+            "star": "gold",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_A_05",
+            "star": "gold",
+            "skin": "winter"
+          }
         ],
         "packRewards": [
           {
@@ -14247,9 +15093,17 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AD_12",
-          "Specimen_DC_08",
-          "Specimen_DB_06"
+          {
+            "id": "Specimen_AD_12",
+            "star": "bronze"
+          },
+          {
+            "id": "Specimen_DC_08"
+          },
+          {
+            "id": "Specimen_DB_06",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -14269,7 +15123,9 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_DB_06"
+          {
+            "id": "Specimen_DB_06"
+          }
         ],
         "packRewards": []
       },
@@ -14313,7 +15169,10 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FF_04"
+          {
+            "id": "Specimen_FF_04",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -14367,7 +15226,9 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_DF_07"
+          {
+            "id": "Specimen_DF_07"
+          }
         ],
         "packRewards": []
       },
@@ -14556,7 +15417,9 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FE_04"
+          {
+            "id": "Specimen_FE_04"
+          }
         ],
         "packRewards": []
       },
@@ -14576,7 +15439,10 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CF_08"
+          {
+            "id": "Specimen_CF_08",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -14630,7 +15496,9 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FD_05"
+          {
+            "id": "Specimen_FD_05"
+          }
         ],
         "packRewards": []
       },
@@ -14650,31 +15518,102 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AF_99",
-          "Specimen_BB_05",
-          "Specimen_BF_05",
-          "Specimen_CD_05",
-          "Specimen_DC_04",
-          "Specimen_DE_05",
-          "Specimen_AA_06",
-          "Specimen_CD_06",
-          "Specimen_DA_06",
-          "Specimen_AE_07",
-          "Specimen_AF_07",
-          "Specimen_CA_07",
-          "Specimen_CC_07",
-          "Specimen_CD_07",
-          "Specimen_FF_07",
-          "Specimen_CF_08",
-          "Specimen_EE_08",
-          "Specimen_FE_08",
-          "Specimen_BA_09",
-          "Specimen_FE_09",
-          "Specimen_AD_10",
-          "Specimen_BD_10",
-          "Specimen_BE_10",
-          "Specimen_CA_10",
-          "Specimen_FF_10"
+          {
+            "id": "Specimen_AF_99",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BB_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BF_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_05"
+          },
+          {
+            "id": "Specimen_DC_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CC_07"
+          },
+          {
+            "id": "Specimen_CD_07"
+          },
+          {
+            "id": "Specimen_FF_07"
+          },
+          {
+            "id": "Specimen_CF_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FF_10",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -14694,7 +15633,10 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FC_13"
+          {
+            "id": "Specimen_FC_13",
+            "star": "gold"
+          }
         ],
         "packRewards": []
       },
@@ -14714,7 +15656,10 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BE_05"
+          {
+            "id": "Specimen_BE_05",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -14734,7 +15679,9 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BE_11"
+          {
+            "id": "Specimen_BE_11"
+          }
         ],
         "packRewards": [
           {
@@ -14760,7 +15707,9 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_ED_99"
+          {
+            "id": "Specimen_ED_99"
+          }
         ],
         "packRewards": [
           {
@@ -14791,7 +15740,9 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AB_12"
+          {
+            "id": "Specimen_AB_12"
+          }
         ],
         "packRewards": [
           {
@@ -14822,7 +15773,9 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FF_13"
+          {
+            "id": "Specimen_FF_13"
+          }
         ],
         "packRewards": [
           {
@@ -14853,7 +15806,9 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AC_14"
+          {
+            "id": "Specimen_AC_14"
+          }
         ],
         "packRewards": [
           {
@@ -14908,7 +15863,10 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CC_06"
+          {
+            "id": "Specimen_CC_06",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -14928,9 +15886,18 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CE_11",
-          "Specimen_EF_10",
-          "Specimen_FF_06"
+          {
+            "id": "Specimen_CE_11",
+            "star": "bronze"
+          },
+          {
+            "id": "Specimen_EF_10",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_FF_06",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -14950,7 +15917,9 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_DB_08"
+          {
+            "id": "Specimen_DB_08"
+          }
         ],
         "packRewards": []
       },
@@ -14968,40 +15937,139 @@
         "exactDateEnd": null,
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AA_09",
-          "Specimen_AB_09",
-          "Specimen_AC_09",
-          "Specimen_AD_09",
-          "Specimen_AE_09",
-          "Specimen_AF_09",
-          "Specimen_BA_09",
-          "Specimen_BB_09",
-          "Specimen_BC_09",
-          "Specimen_BD_09",
-          "Specimen_BE_09",
-          "Specimen_BF_09",
-          "Specimen_CA_09",
-          "Specimen_CB_09",
-          "Specimen_CC_09",
-          "Specimen_CD_09",
-          "Specimen_CE_09",
-          "Specimen_CF_09",
-          "Specimen_DB_09",
-          "Specimen_DC_09",
-          "Specimen_DD_09",
-          "Specimen_DE_09",
-          "Specimen_DF_09",
-          "Specimen_EA_09",
-          "Specimen_EB_09",
-          "Specimen_EC_09",
-          "Specimen_ED_09",
-          "Specimen_EE_09",
-          "Specimen_EF_09",
-          "Specimen_FA_09",
-          "Specimen_FB_09",
-          "Specimen_FD_09",
-          "Specimen_FE_09",
-          "Specimen_FF_09"
+          {
+            "id": "Specimen_AA_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AB_09"
+          },
+          {
+            "id": "Specimen_AC_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BB_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BF_09"
+          },
+          {
+            "id": "Specimen_CA_09"
+          },
+          {
+            "id": "Specimen_CB_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CC_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DD_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EB_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FB_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FD_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FF_09",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -15019,39 +16087,133 @@
         "exactDateEnd": null,
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AA_05",
-          "Specimen_AC_05",
-          "Specimen_AD_05",
-          "Specimen_AF_05",
-          "Specimen_BA_05",
-          "Specimen_BB_05",
-          "Specimen_BC_05",
-          "Specimen_BD_05",
-          "Specimen_BE_05",
-          "Specimen_BF_05",
-          "Specimen_CA_05",
-          "Specimen_CB_05",
-          "Specimen_CC_05",
-          "Specimen_CD_05",
-          "Specimen_CF_05",
-          "Specimen_DA_05",
-          "Specimen_DB_05",
-          "Specimen_DC_05",
-          "Specimen_DD_05",
-          "Specimen_DE_05",
-          "Specimen_DF_05",
-          "Specimen_EA_05",
-          "Specimen_EB_05",
-          "Specimen_EC_05",
-          "Specimen_EE_05",
-          "Specimen_EF_05",
-          "Specimen_FA_05",
-          "Specimen_FB_05",
-          "Specimen_FC_05",
-          "Specimen_FD_05",
-          "Specimen_FE_05",
-          "Specimen_FF_05",
-          "Specimen_ED_06"
+          {
+            "id": "Specimen_AA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AC_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_05"
+          },
+          {
+            "id": "Specimen_BA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BB_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BF_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_05"
+          },
+          {
+            "id": "Specimen_CC_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_05"
+          },
+          {
+            "id": "Specimen_CF_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_05"
+          },
+          {
+            "id": "Specimen_DC_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DD_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EB_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FB_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FC_05"
+          },
+          {
+            "id": "Specimen_FD_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FF_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_06",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -15069,40 +16231,136 @@
         "exactDateEnd": null,
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AA_07",
-          "Specimen_AB_07",
-          "Specimen_AD_07",
-          "Specimen_AE_07",
-          "Specimen_AF_07",
-          "Specimen_BA_07",
-          "Specimen_BB_07",
-          "Specimen_BC_07",
-          "Specimen_BE_07",
-          "Specimen_BF_07",
-          "Specimen_CA_07",
-          "Specimen_CB_07",
-          "Specimen_CC_07",
-          "Specimen_CD_07",
-          "Specimen_CE_07",
-          "Specimen_CF_07",
-          "Specimen_DA_07",
-          "Specimen_DB_07",
-          "Specimen_DC_07",
-          "Specimen_DD_07",
-          "Specimen_DE_07",
-          "Specimen_DF_07",
-          "Specimen_EA_07",
-          "Specimen_EB_07",
-          "Specimen_EC_07",
-          "Specimen_EE_07",
-          "Specimen_EF_07",
-          "Specimen_FA_07",
-          "Specimen_FB_07",
-          "Specimen_FC_07",
-          "Specimen_FD_07",
-          "Specimen_FE_07",
-          "Specimen_FF_07",
-          "Specimen_ED_08"
+          {
+            "id": "Specimen_AA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AB_07"
+          },
+          {
+            "id": "Specimen_AD_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BB_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BF_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CC_07"
+          },
+          {
+            "id": "Specimen_CD_07"
+          },
+          {
+            "id": "Specimen_CE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_07"
+          },
+          {
+            "id": "Specimen_DA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_07"
+          },
+          {
+            "id": "Specimen_DD_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EB_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FB_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FC_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FD_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FF_07"
+          },
+          {
+            "id": "Specimen_ED_08",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -15120,42 +16378,147 @@
         "exactDateEnd": null,
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AA_08",
-          "Specimen_AB_08",
-          "Specimen_AC_08",
-          "Specimen_AD_08",
-          "Specimen_AE_08",
-          "Specimen_AF_08",
-          "Specimen_BA_08",
-          "Specimen_BB_08",
-          "Specimen_BC_08",
-          "Specimen_BD_08",
-          "Specimen_BE_08",
-          "Specimen_BF_08",
-          "Specimen_CA_08",
-          "Specimen_CB_08",
-          "Specimen_CC_08",
-          "Specimen_CD_08",
-          "Specimen_CE_08",
-          "Specimen_CF_08",
-          "Specimen_DA_08",
-          "Specimen_DB_08",
-          "Specimen_DC_08",
-          "Specimen_DD_08",
-          "Specimen_DE_08",
-          "Specimen_DF_08",
-          "Specimen_EA_08",
-          "Specimen_EB_08",
-          "Specimen_EC_08",
-          "Specimen_ED_08",
-          "Specimen_EE_08",
-          "Specimen_EF_08",
-          "Specimen_FA_08",
-          "Specimen_FB_08",
-          "Specimen_FC_08",
-          "Specimen_FD_08",
-          "Specimen_FE_08",
-          "Specimen_FF_08"
+          {
+            "id": "Specimen_AA_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AB_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BB_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BF_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_08"
+          },
+          {
+            "id": "Specimen_EB_08"
+          },
+          {
+            "id": "Specimen_EC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_08"
+          },
+          {
+            "id": "Specimen_FA_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FB_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FF_08",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -15173,39 +16536,133 @@
         "exactDateEnd": null,
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AA_06",
-          "Specimen_AB_06",
-          "Specimen_AD_06",
-          "Specimen_AE_06",
-          "Specimen_AF_06",
-          "Specimen_BA_06",
-          "Specimen_BB_06",
-          "Specimen_BD_06",
-          "Specimen_BE_06",
-          "Specimen_BF_06",
-          "Specimen_DA_06",
-          "Specimen_DB_06",
-          "Specimen_DD_06",
-          "Specimen_DE_06",
-          "Specimen_DF_06",
-          "Specimen_EA_06",
-          "Specimen_EE_06",
-          "Specimen_EF_06",
-          "Specimen_FB_06",
-          "Specimen_FD_06",
-          "Specimen_FE_06",
-          "Specimen_FF_06",
-          "Specimen_AC_06",
-          "Specimen_BC_06",
-          "Specimen_CA_06",
-          "Specimen_CB_06",
-          "Specimen_CC_06",
-          "Specimen_CD_06",
-          "Specimen_CE_06",
-          "Specimen_CF_06",
-          "Specimen_DC_06",
-          "Specimen_FC_06",
-          "Specimen_ED_07"
+          {
+            "id": "Specimen_AA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AB_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AE_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_06"
+          },
+          {
+            "id": "Specimen_BA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BB_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BF_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_06"
+          },
+          {
+            "id": "Specimen_DF_06"
+          },
+          {
+            "id": "Specimen_EA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FB_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FF_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AC_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_06"
+          },
+          {
+            "id": "Specimen_CC_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_06"
+          },
+          {
+            "id": "Specimen_DC_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FC_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_07",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -15223,40 +16680,139 @@
         "exactDateEnd": null,
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AA_10",
-          "Specimen_AB_10",
-          "Specimen_AC_10",
-          "Specimen_AD_10",
-          "Specimen_AE_10",
-          "Specimen_AF_10",
-          "Specimen_BA_10",
-          "Specimen_BB_10",
-          "Specimen_BC_10",
-          "Specimen_BD_10",
-          "Specimen_BE_10",
-          "Specimen_CA_10",
-          "Specimen_CB_10",
-          "Specimen_CC_10",
-          "Specimen_CD_10",
-          "Specimen_CE_10",
-          "Specimen_CF_10",
-          "Specimen_DA_10",
-          "Specimen_DB_10",
-          "Specimen_DC_10",
-          "Specimen_DD_10",
-          "Specimen_DE_10",
-          "Specimen_DF_10",
-          "Specimen_EA_10",
-          "Specimen_EB_10",
-          "Specimen_EC_10",
-          "Specimen_ED_10",
-          "Specimen_EE_10",
-          "Specimen_EF_10",
-          "Specimen_FA_10",
-          "Specimen_FB_10",
-          "Specimen_FC_10",
-          "Specimen_FE_10",
-          "Specimen_FF_10"
+          {
+            "id": "Specimen_AA_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AB_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AC_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AE_10"
+          },
+          {
+            "id": "Specimen_AF_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BB_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CC_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_10"
+          },
+          {
+            "id": "Specimen_CF_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DD_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_10"
+          },
+          {
+            "id": "Specimen_EB_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FB_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FC_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FF_10",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       }
@@ -15412,7 +16968,7 @@
       },
       {
         "id": "263|Daily_news_tech_V2",
-        "name": "Daily News Tech V2",
+        "name": "Скоро: скидка техцентра",
         "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_tech_v2-ru.jpg",
         "price": null,
         "ribbon": null,
@@ -15717,7 +17273,7 @@
       {
         "id": "263|Shop_Luckybox_Hyperheavy",
         "name": "Огромный таинственный контейнер",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_mystery_hyperheavy-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_mystery_hyperheavy-en.jpg",
         "price": {
           "amount": 1000,
           "type": "hardcurrency"
@@ -15763,7 +17319,7 @@
       {
         "id": "263|Shop_Pack_Azure",
         "name": "Лазурный пакет",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_bundle_orbs_basic_06-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pack_azure-ru.jpg",
         "price": {
           "amount": 3470,
           "type": "hardcurrency"
@@ -15778,7 +17334,7 @@
       },
       {
         "id": "263|Daily_news_challenge_hall_block_8_2026",
-        "name": "Daily News Challenge Hall Block 8 2026",
+        "name": "Скоро: обновление зала испытаний",
         "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_challenge_hall_2026_08-ru.jpg",
         "price": null,
         "ribbon": null,
@@ -15947,7 +17503,9 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AF_03"
+          {
+            "id": "Specimen_AF_03"
+          }
         ],
         "packRewards": []
       },
@@ -15967,7 +17525,9 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FA_09"
+          {
+            "id": "Specimen_FA_09"
+          }
         ],
         "packRewards": []
       },
@@ -15987,7 +17547,10 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_DA_07"
+          {
+            "id": "Specimen_DA_07",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -16007,7 +17570,10 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_DE_08"
+          {
+            "id": "Specimen_DE_08",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -16027,9 +17593,18 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AB_12",
-          "Specimen_DB_09",
-          "Specimen_AA_11"
+          {
+            "id": "Specimen_AB_12",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DB_09",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_AA_11",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -16097,7 +17672,10 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_EA_13"
+          {
+            "id": "Specimen_EA_13",
+            "star": "gold"
+          }
         ],
         "packRewards": []
       },
@@ -16117,7 +17695,10 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CB_08"
+          {
+            "id": "Specimen_CB_08",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -16137,7 +17718,9 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FA_04"
+          {
+            "id": "Specimen_FA_04"
+          }
         ],
         "packRewards": [
           {
@@ -16163,7 +17746,9 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FC_11"
+          {
+            "id": "Specimen_FC_11"
+          }
         ],
         "packRewards": [
           {
@@ -16194,7 +17779,9 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BA_12"
+          {
+            "id": "Specimen_BA_12"
+          }
         ],
         "packRewards": [
           {
@@ -16225,7 +17812,9 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CA_09"
+          {
+            "id": "Specimen_CA_09"
+          }
         ],
         "packRewards": [
           {
@@ -16256,7 +17845,9 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FB_14"
+          {
+            "id": "Specimen_FB_14"
+          }
         ],
         "packRewards": [
           {
@@ -16287,7 +17878,10 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FB_05"
+          {
+            "id": "Specimen_FB_05",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -16365,7 +17959,9 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BE_03"
+          {
+            "id": "Specimen_BE_03"
+          }
         ],
         "packRewards": []
       },
@@ -16385,7 +17981,9 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BF_08"
+          {
+            "id": "Specimen_BF_08"
+          }
         ],
         "packRewards": []
       },
@@ -16429,7 +18027,9 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BF_06"
+          {
+            "id": "Specimen_BF_06"
+          }
         ],
         "packRewards": []
       },
@@ -16473,7 +18073,9 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FE_08"
+          {
+            "id": "Specimen_FE_08"
+          }
         ],
         "packRewards": []
       },
@@ -16493,9 +18095,18 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_FC_10",
-          "Specimen_BF_12",
-          "Specimen_DF_10"
+          {
+            "id": "Specimen_FC_10",
+            "star": "bronze"
+          },
+          {
+            "id": "Specimen_BF_12",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_DF_10",
+            "star": "gold"
+          }
         ],
         "packRewards": []
       },
@@ -16539,84 +18150,318 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AE_02",
-          "Specimen_BE_02",
-          "Specimen_CE_02",
-          "Specimen_DE_02",
-          "Specimen_EA_02",
-          "Specimen_EB_02",
-          "Specimen_EC_02",
-          "Specimen_ED_02",
-          "Specimen_EE_02",
-          "Specimen_FE_02",
-          "Specimen_AE_03",
-          "Specimen_BE_03",
-          "Specimen_CE_03",
-          "Specimen_DE_03",
-          "Specimen_EA_03",
-          "Specimen_EC_03",
-          "Specimen_ED_03",
-          "Specimen_EE_03",
-          "Specimen_EF_03",
-          "Specimen_FE_03",
-          "Specimen_E_03",
-          "Specimen_CE_04",
-          "Specimen_DE_04",
-          "Specimen_EA_04",
-          "Specimen_EB_04",
-          "Specimen_EE_04",
-          "Specimen_EF_04",
-          "Specimen_FE_04",
-          "Specimen_BE_05",
-          "Specimen_DE_05",
-          "Specimen_EA_05",
-          "Specimen_EB_05",
-          "Specimen_EC_05",
-          "Specimen_ED_05",
-          "Specimen_EE_05",
-          "Specimen_EF_05",
-          "Specimen_FE_05",
-          "Specimen_AE_06",
-          "Specimen_BE_06",
-          "Specimen_CE_06",
-          "Specimen_EA_06",
-          "Specimen_ED_06",
-          "Specimen_EE_06",
-          "Specimen_EF_06",
-          "Specimen_FE_06",
-          "Specimen_AE_07",
-          "Specimen_BE_07",
-          "Specimen_DE_07",
-          "Specimen_EA_07",
-          "Specimen_EB_07",
-          "Specimen_EC_07",
-          "Specimen_ED_07",
-          "Specimen_EE_07",
-          "Specimen_EF_07",
-          "Specimen_FE_07",
-          "Specimen_BE_08",
-          "Specimen_CE_08",
-          "Specimen_DE_08",
-          "Specimen_ED_08",
-          "Specimen_EE_08",
-          "Specimen_FE_08",
-          "Specimen_AE_09",
-          "Specimen_BE_09",
-          "Specimen_CE_09",
-          "Specimen_DE_09",
-          "Specimen_EA_09",
-          "Specimen_EC_09",
-          "Specimen_ED_09",
-          "Specimen_EE_09",
-          "Specimen_EF_09",
-          "Specimen_FE_09",
-          "Specimen_BE_10",
-          "Specimen_EB_10",
-          "Specimen_EC_10",
-          "Specimen_ED_10",
-          "Specimen_EE_10",
-          "Specimen_EF_10",
-          "Specimen_FE_10"
+          {
+            "id": "Specimen_AE_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EB_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AE_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_E_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EB_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EB_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AE_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EB_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EB_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EE_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_10",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -16636,68 +18481,254 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BB_02",
-          "Specimen_BF_02",
-          "Specimen_DB_02",
-          "Specimen_EB_02",
-          "Specimen_AB_03",
-          "Specimen_BA_03",
-          "Specimen_BB_03",
-          "Specimen_BC_03",
-          "Specimen_BD_03",
-          "Specimen_BE_03",
-          "Specimen_CB_03",
-          "Specimen_DB_03",
-          "Specimen_FB_03",
-          "Specimen_AB_04",
-          "Specimen_BA_04",
-          "Specimen_BB_04",
-          "Specimen_BD_04",
-          "Specimen_CB_04",
-          "Specimen_EB_04",
-          "Specimen_FB_04",
-          "Specimen_BA_05",
-          "Specimen_BB_05",
-          "Specimen_BC_05",
-          "Specimen_BD_05",
-          "Specimen_BE_05",
-          "Specimen_BF_05",
-          "Specimen_EB_05",
-          "Specimen_FB_05",
-          "Specimen_AB_06",
-          "Specimen_BA_06",
-          "Specimen_BB_06",
-          "Specimen_BC_06",
-          "Specimen_BD_06",
-          "Specimen_BE_06",
-          "Specimen_BF_06",
-          "Specimen_DB_06",
-          "Specimen_FB_06",
-          "Specimen_BA_07",
-          "Specimen_BB_07",
-          "Specimen_BC_07",
-          "Specimen_BE_07",
-          "Specimen_BF_07",
-          "Specimen_EB_07",
-          "Specimen_FB_07",
-          "Specimen_AB_08",
-          "Specimen_BA_08",
-          "Specimen_BB_08",
-          "Specimen_BC_08",
-          "Specimen_BD_08",
-          "Specimen_BE_08",
-          "Specimen_BF_08",
-          "Specimen_CB_08",
-          "Specimen_DB_08",
-          "Specimen_FB_08",
-          "Specimen_BA_09",
-          "Specimen_BB_09",
-          "Specimen_BC_09",
-          "Specimen_BD_09",
-          "Specimen_BE_09",
-          "Specimen_CB_09",
-          "Specimen_DB_09",
-          "Specimen_FB_09"
+          {
+            "id": "Specimen_BB_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BF_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EB_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AB_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BB_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FB_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AB_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BB_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EB_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FB_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BB_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BF_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EB_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FB_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AB_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BB_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BF_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FB_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BB_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BF_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EB_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FB_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AB_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BB_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BF_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FB_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BB_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FB_09",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -16717,53 +18748,194 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CF_02",
-          "Specimen_DF_02",
-          "Specimen_FA_02",
-          "Specimen_FE_02",
-          "Specimen_FF_02",
-          "Specimen_AF_03",
-          "Specimen_CF_03",
-          "Specimen_DF_03",
-          "Specimen_FA_03",
-          "Specimen_FE_03",
-          "Specimen_FF_03",
-          "Specimen_AF_04",
-          "Specimen_CF_04",
-          "Specimen_DF_04",
-          "Specimen_EF_04",
-          "Specimen_FD_04",
-          "Specimen_FE_04",
-          "Specimen_FF_04",
-          "Specimen_CF_05",
-          "Specimen_DF_05",
-          "Specimen_EF_05",
-          "Specimen_FA_05",
-          "Specimen_FD_05",
-          "Specimen_FF_05",
-          "Specimen_EF_06",
-          "Specimen_FD_06",
-          "Specimen_FE_06",
-          "Specimen_FF_06",
-          "Specimen_DF_07",
-          "Specimen_EF_07",
-          "Specimen_FA_07",
-          "Specimen_FC_07",
-          "Specimen_FE_07",
-          "Specimen_AF_08",
-          "Specimen_CF_08",
-          "Specimen_FA_08",
-          "Specimen_FC_08",
-          "Specimen_FD_08",
-          "Specimen_FE_08",
-          "Specimen_FF_08",
-          "Specimen_CF_09",
-          "Specimen_DF_09",
-          "Specimen_EF_09",
-          "Specimen_FA_09",
-          "Specimen_FD_09",
-          "Specimen_FE_09",
-          "Specimen_FF_09"
+          {
+            "id": "Specimen_CF_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FF_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FF_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FD_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FF_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FD_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FF_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FF_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FC_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FF_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EF_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FD_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FF_09",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -16783,77 +18955,290 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AE_02",
-          "Specimen_AF_02",
-          "Specimen_EA_02",
-          "Specimen_FA_02",
-          "Specimen_AA_03",
-          "Specimen_AB_03",
-          "Specimen_AC_03",
-          "Specimen_AE_03",
-          "Specimen_AF_03",
-          "Specimen_BA_03",
-          "Specimen_CA_03",
-          "Specimen_EA_03",
-          "Specimen_FA_03",
-          "Specimen_AA_04",
-          "Specimen_AB_04",
-          "Specimen_AF_04",
-          "Specimen_BA_04",
-          "Specimen_CA_04",
-          "Specimen_EA_04",
-          "Specimen_AA_05",
-          "Specimen_AC_05",
-          "Specimen_BA_05",
-          "Specimen_CA_05",
-          "Specimen_EA_05",
-          "Specimen_FA_05",
-          "Specimen_A_05",
-          "Specimen_AA_06",
-          "Specimen_AB_06",
-          "Specimen_AE_06",
-          "Specimen_BA_06",
-          "Specimen_CA_06",
-          "Specimen_EA_06",
-          "Specimen_AA_07",
-          "Specimen_AE_07",
-          "Specimen_BA_07",
-          "Specimen_CA_07",
-          "Specimen_EA_07",
-          "Specimen_FA_07",
-          "Specimen_AA_08",
-          "Specimen_AB_08",
-          "Specimen_AC_08",
-          "Specimen_AF_08",
-          "Specimen_BA_08",
-          "Specimen_CA_08",
-          "Specimen_FA_08",
-          "Specimen_AA_09",
-          "Specimen_AC_09",
-          "Specimen_AE_09",
-          "Specimen_BA_09",
-          "Specimen_EA_09",
-          "Specimen_FA_09",
-          "Specimen_AA_10",
-          "Specimen_AB_10",
-          "Specimen_AF_10",
-          "Specimen_BA_10",
-          "Specimen_FA_10",
-          "Specimen_AD_02",
-          "Specimen_AD_03",
-          "Specimen_AD_04",
-          "Specimen_AD_05",
-          "Specimen_AD_06",
-          "Specimen_AD_07",
-          "Specimen_AD_08",
-          "Specimen_AD_09",
-          "Specimen_AD_10",
-          "Specimen_DA_02",
-          "Specimen_DA_04",
-          "Specimen_DA_05",
-          "Specimen_DA_06",
-          "Specimen_DA_07",
-          "Specimen_DA_10"
+          {
+            "id": "Specimen_AE_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AA_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AB_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AC_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AE_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AA_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AB_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AC_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_A_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AB_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AE_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AA_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AB_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AA_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AC_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EA_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AA_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AB_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AF_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BA_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FA_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_10",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -16873,85 +19258,322 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_AD_02",
-          "Specimen_BD_02",
-          "Specimen_CD_02",
-          "Specimen_DA_02",
-          "Specimen_DB_02",
-          "Specimen_DC_02",
-          "Specimen_DD_02",
-          "Specimen_DE_02",
-          "Specimen_DF_02",
-          "Specimen_ED_02",
-          "Specimen_AD_03",
-          "Specimen_BD_03",
-          "Specimen_CD_03",
-          "Specimen_DB_03",
-          "Specimen_DD_03",
-          "Specimen_DE_03",
-          "Specimen_DF_03",
-          "Specimen_ED_03",
-          "Specimen_AD_04",
-          "Specimen_BD_04",
-          "Specimen_CD_04",
-          "Specimen_DA_04",
-          "Specimen_DC_04",
-          "Specimen_DD_04",
-          "Specimen_DE_04",
-          "Specimen_DF_04",
-          "Specimen_FD_04",
-          "Specimen_AD_05",
-          "Specimen_BD_05",
-          "Specimen_DA_05",
-          "Specimen_DC_05",
-          "Specimen_DD_05",
-          "Specimen_DE_05",
-          "Specimen_DF_05",
-          "Specimen_ED_05",
-          "Specimen_FD_05",
-          "Specimen_AD_06",
-          "Specimen_BD_06",
-          "Specimen_CD_06",
-          "Specimen_DA_06",
-          "Specimen_DB_06",
-          "Specimen_DC_06",
-          "Specimen_DD_06",
-          "Specimen_ED_06",
-          "Specimen_FD_06",
-          "Specimen_AD_07",
-          "Specimen_DA_07",
-          "Specimen_DD_07",
-          "Specimen_DE_07",
-          "Specimen_DF_07",
-          "Specimen_ED_07",
-          "Specimen_AD_08",
-          "Specimen_BD_08",
-          "Specimen_CD_08",
-          "Specimen_DB_08",
-          "Specimen_DC_08",
-          "Specimen_DD_08",
-          "Specimen_DE_08",
-          "Specimen_ED_08",
-          "Specimen_FD_08",
-          "Specimen_AD_09",
-          "Specimen_BD_09",
-          "Specimen_CD_09",
-          "Specimen_DB_09",
-          "Specimen_DC_09",
-          "Specimen_DD_09",
-          "Specimen_DE_09",
-          "Specimen_DF_09",
-          "Specimen_ED_09",
-          "Specimen_FD_09",
-          "Specimen_AD_10",
-          "Specimen_BD_10",
-          "Specimen_CD_10",
-          "Specimen_DA_10",
-          "Specimen_DB_10",
-          "Specimen_DC_10",
-          "Specimen_DD_10",
-          "Specimen_DF_10",
-          "Specimen_ED_10"
+          {
+            "id": "Specimen_AD_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DD_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DD_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DD_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FD_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DD_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FD_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DD_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DD_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FD_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AD_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BD_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DA_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DB_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DD_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DF_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_ED_10",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -16971,70 +19593,262 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CC_02",
-          "Specimen_CD_02",
-          "Specimen_CE_02",
-          "Specimen_CF_02",
-          "Specimen_DC_02",
-          "Specimen_EC_02",
-          "Specimen_AC_03",
-          "Specimen_BC_03",
-          "Specimen_CA_03",
-          "Specimen_CB_03",
-          "Specimen_CC_03",
-          "Specimen_CD_03",
-          "Specimen_CE_03",
-          "Specimen_CF_03",
-          "Specimen_EC_03",
-          "Specimen_CA_04",
-          "Specimen_CB_04",
-          "Specimen_CD_04",
-          "Specimen_CE_04",
-          "Specimen_CF_04",
-          "Specimen_DC_04",
-          "Specimen_AC_05",
-          "Specimen_BC_05",
-          "Specimen_CA_05",
-          "Specimen_CC_05",
-          "Specimen_CF_05",
-          "Specimen_DC_05",
-          "Specimen_EC_05",
-          "Specimen_BC_06",
-          "Specimen_CA_06",
-          "Specimen_CC_06",
-          "Specimen_CD_06",
-          "Specimen_CE_06",
-          "Specimen_DC_06",
-          "Specimen_BC_07",
-          "Specimen_CA_07",
-          "Specimen_EC_07",
-          "Specimen_FC_07",
-          "Specimen_AC_08",
-          "Specimen_BC_08",
-          "Specimen_CA_08",
-          "Specimen_CB_08",
-          "Specimen_CC_08",
-          "Specimen_CD_08",
-          "Specimen_CE_08",
-          "Specimen_CF_08",
-          "Specimen_DC_08",
-          "Specimen_FC_08",
-          "Specimen_AC_09",
-          "Specimen_BC_09",
-          "Specimen_CB_09",
-          "Specimen_CC_09",
-          "Specimen_CD_09",
-          "Specimen_CE_09",
-          "Specimen_CF_09",
-          "Specimen_DC_09",
-          "Specimen_EC_09",
-          "Specimen_CB_10",
-          "Specimen_CC_10",
-          "Specimen_CD_10",
-          "Specimen_CF_10",
-          "Specimen_DC_10",
-          "Specimen_EC_10",
-          "Specimen_FC_10"
+          {
+            "id": "Specimen_CC_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_02",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AC_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CC_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_03",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_04",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AC_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CC_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_05",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CC_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_06",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FC_07",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CA_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FC_08",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_AC_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_BC_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CC_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CE_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_09",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CB_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CC_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CD_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_CF_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_DC_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_EC_10",
+            "star": "silver"
+          },
+          {
+            "id": "Specimen_FC_10",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -17054,7 +19868,10 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_CC_05"
+          {
+            "id": "Specimen_CC_05",
+            "star": "silver"
+          }
         ],
         "packRewards": []
       },
@@ -17074,7 +19891,10 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_DD_13"
+          {
+            "id": "Specimen_DD_13",
+            "star": "gold"
+          }
         ],
         "packRewards": []
       },
@@ -17094,7 +19914,10 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BA_07"
+          {
+            "id": "Specimen_BA_07",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       },
@@ -17182,7 +20005,9 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_EA_05"
+          {
+            "id": "Specimen_EA_05"
+          }
         ],
         "packRewards": []
       },
@@ -17202,9 +20027,17 @@
         "exactDateSource": "inherit",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_ED_11",
-          "Specimen_C_05",
-          "Specimen_FE_08"
+          {
+            "id": "Specimen_ED_11",
+            "star": "gold"
+          },
+          {
+            "id": "Specimen_C_05"
+          },
+          {
+            "id": "Specimen_FE_08",
+            "star": "gold"
+          }
         ],
         "packRewards": []
       },
@@ -17224,7 +20057,10 @@
         "exactDateSource": "ladder",
         "featuredMutant": null,
         "packMutants": [
-          "Specimen_BD_08"
+          {
+            "id": "Specimen_BD_08",
+            "star": "bronze"
+          }
         ],
         "packRewards": []
       }
@@ -17494,8 +20330,8 @@
       },
       {
         "id": "264|daily_news_jackpot_madness_weekend_25jt",
-        "name": "Daily News Jackpot Madness Weekend 25jt",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_jackpot_madness_weekend_25jt-ru.jpg",
+        "name": "Скоро: уикенд джекпота рулетки",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_jackpot_madness_weekend_25jt-en.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
@@ -17665,7 +20501,7 @@
       },
       {
         "id": "264|Daily_news_exchange_office_block_12_2026",
-        "name": "Daily News Exchange Office Block 12 2026",
+        "name": "Скоро: обновление зала обмена",
         "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_exchange_office_2026_11-ru.jpg",
         "price": null,
         "ribbon": null,
