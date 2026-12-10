@@ -7,7 +7,22 @@ import BingoMutantModal from '@/components/bingo/BingoMutantModal.svelte';
 import eventQuestsData from '@/data/guides/event-quests.json';
 import { isEmptyQuestItem } from '@/lib/event-quest-announcements';
 import AnnouncementCard from '@/components/announcements/AnnouncementCard.astro';
-import { categoryLabel, buildAnnouncementContext, boxHasSkin, type Announcement } from '@/lib/announcements-render';
+import {
+  categoryLabel,
+  buildAnnouncementContext,
+  boxHasSkin,
+  exactDateLabelIn,
+  resolvePackMutants,
+  resolveForecastTarget,
+  formatPrice,
+  ribbonLabel,
+  ribbonClass,
+  type Announcement,
+} from '@/lib/announcements-render';
+import { collectAdventBoxes, adventBoxDay } from '@/lib/announcement-schema';
+import { selectTodayShopItems, mskDateKey } from '@/lib/today-shop-items';
+import { getRewardTexturePath, getRewardLabel } from '@/lib/bingo-textures';
+import { textureUrl } from '@/lib/texture-cdn';
 import { t, localeFromAstro } from '@/lib/i18n';
 import { getLocalizedMutantNames } from '@/lib/mutant-names-i18n';
 
@@ -51,10 +66,145 @@ const announcements = ((announcementsData as Announcement[]) ?? [])
   .slice()
   .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 
+// Адвент-календарь - коробки Advent*_Box_NN внутри общей карточки "Прогноз
+// магазина" неудобно смотреть (десятки несвязанных офферов, награды видно
+// только по клику). Сами коробки ОСТАЮТСЯ в общей ленте как есть (юзер явно
+// попросил не убирать 2026-12-10) - это чистая дополнительная витрина, без
+// скрытия данных. "advent" - виртуальная категория только для фильтр-пилюли
+// этой витрины (юзер попросил 2026-12-10 сделать её частью фильтрации, не
+// просто фиксированным блоком) - в announcement-schema.ts::CATEGORIES её нет
+// и не должно быть: ни один a.category в announcements.json никогда не равен
+// 'advent', это не категория детектора, а UI-группировка существующих items.
+const rawAdventBoxes = collectAdventBoxes(announcements);
+// Дни БЕЗ подтверждённого live-окна от kartel делят один и тот же
+// приблизительный exactDateStart (конец известного окна спринта) - если дата
+// повторяется у нескольких коробок, это не "коробка реально 25 декабря", а
+// "календарь ещё не знает её настоящий день". Показываем дату только когда
+// она у коробки уникальна (т.е. реально её собственная, не общий фолбэк).
+const adventDateCounts = new Map<string, number>();
+for (const b of rawAdventBoxes) {
+  if (b.exactDateStart) adventDateCounts.set(b.exactDateStart, (adventDateCounts.get(b.exactDateStart) ?? 0) + 1);
+}
+const adventBoxes = rawAdventBoxes.map((box) => {
+  const dateConfirmed = !!box.exactDateStart && adventDateCounts.get(box.exactDateStart) === 1;
+  // Награды бывают и ресурсами (packRewards), и мутантами (packMutants) -
+  // найдено 2026-12-10: день 13/25 несли мутанта и рендерились пустыми,
+  // потому что витрина резолвила только packRewards. resolvePackMutants - тот
+  // же резолвер, что у pack-sheet обычных тайлов прогноза.
+  const mutantRewards = resolvePackMutants(box.packMutants, ctx.mutantsById).map((m) => ({
+    kind: 'mutant' as const,
+    id: m.id,
+    star: m.star,
+    skin: m.skin,
+    label: m.name,
+    image: textureUrl(m.image),
+  }));
+  const plainRewards = (box.packRewards ?? []).map((r) => {
+    const tex = getRewardTexturePath(r);
+    return {
+      kind: 'reward' as const,
+      id: null,
+      star: null,
+      label: getRewardLabel(r, locale, ctx.mutantNames),
+      image: tex ? textureUrl(tex) : null,
+    };
+  });
+  return {
+    id: box.id,
+    day: adventBoxDay(box),
+    image: box.image,
+    dateLabel: dateConfirmed ? exactDateLabelIn(box, locale) : null,
+    rewards: [...mutantRewards, ...plainRewards],
+  };
+});
+
+// "Сегодня" - витрина того же охвата, что ежедневный Telegram-дайджест
+// (scripts/build-daily-digest.ts, сейчас уходит в тестовый чат "Админка"), но
+// БЕЗ текстовых вердиктов (юзер 2026-12-10: формат вердиктов ещё не одобрен
+// для паблика) и как часть фильтр-пилюль страницы, не разовая рассылка.
+//
+// Страница пререндерится и пересобирается только в окне часового cron'а
+// 10-15 МСК (см. announcements-hourly.yml) - "сегодня", посчитанное на
+// билде, было бы верным с утра и устаревшим (вчерашним) примерно до 10 утра
+// следующего дня у зрителя. Поэтому здесь считаем НЕСКОЛЬКО кандидатных дней
+// (билд-день ± запас) и помечаем каждую карточку/тайл её собственным МСК-днём
+// (data-today-key) - реальный выбор "какой день показать" делает клиентский
+// скрипт ниже по РЕАЛЬНОЙ дате зрителя, не билда.
+const buildNow = new Date();
+const TODAY_CANDIDATE_OFFSETS = [-1, 0, 1, 2];
+const todayCandidateKeys = TODAY_CANDIDATE_OFFSETS.map((offset) =>
+  mskDateKey(new Date(buildNow.getTime() + offset * 86_400_000)),
+);
+// Охват дайджеста (build-daily-digest.ts::DIGEST_CATEGORIES) - "опубликовано
+// в этот МСК-день" (a.date), те же категории. exchange/pvp/evoDiscount/
+// madnessDiscount не несут точного окна активности (exactDateLabel у них не
+// бывает, см. announcement-schema.ts) - у box оно есть, но ротация объявляется
+// один раз и затем живёт неделями, поэтому "опубликовано сегодня" - то же
+// самое, что хочет дайджест ("что НОВОГО сегодня"), не "активно прямо сейчас".
+const TODAY_DIGEST_CATEGORIES = new Set(['exchange', 'pvp', 'evoDiscount', 'madnessDiscount', 'box']);
+const todayDigestAnnouncements = announcements
+  .filter((a) => TODAY_DIGEST_CATEGORIES.has(a.category))
+  .map((a) => ({ a, todayKey: mskDateKey(new Date(a.date)) }))
+  .filter(({ todayKey }) => todayCandidateKeys.includes(todayKey));
+// selectTodayShopItems сам смотрит ВСЕ записи shopForecast/dailyNews и
+// дедупит - вызываем на каждый кандидатный день отдельно, у каждого вызова
+// свои офферы (специфичные для ЭТОГО дня), пересечений между днями не бывает.
+const todayShopOffers = todayCandidateKeys.flatMap((key) =>
+  selectTodayShopItems(announcements, key).map((offer) => ({ offer, todayKey: key })),
+);
+const todayShopTiles = todayShopOffers.map(({ offer, todayKey }) => {
+  const target = resolveForecastTarget(offer.id, ctx.mutantsById, ctx.findBox);
+  const namedBox = target?.type === 'box' ? ctx.findBox(target.id) : null;
+  const name =
+    target?.type === 'mutant'
+      ? [ctx.mutantName(target.id), target.star ? `(${tr(`pvp.star.${target.star}`)})` : '']
+          .filter(Boolean)
+          .join(' ')
+      : namedBox
+        ? ctx.boxName(namedBox)
+        : ctx.offerName(offer.id, offer.name);
+  const mutantRewards = resolvePackMutants(offer.packMutants, ctx.mutantsById).map((m) => ({
+    kind: 'mutant' as const,
+    id: m.id,
+    star: m.star,
+    skin: m.skin,
+    label: m.name,
+    image: textureUrl(m.image),
+  }));
+  const plainRewards = !target
+    ? (offer.packRewards ?? []).map((r) => {
+        const tex = getRewardTexturePath(r);
+        return {
+          kind: 'reward' as const,
+          id: null,
+          star: null,
+          label: getRewardLabel(r, locale, ctx.mutantNames),
+          image: tex ? textureUrl(tex) : null,
+        };
+      })
+    : [];
+  return {
+    todayKey,
+    id: offer.id,
+    image: offer.image,
+    name,
+    price: formatPrice(offer.price, locale),
+    ribbon: ribbonLabel(offer.ribbon, locale),
+    ribbonCls: offer.ribbon ? ribbonClass(offer.ribbon) : null,
+    target,
+    rewards: target ? [] : [...mutantRewards, ...plainRewards],
+  };
+});
+
 // Порядок вкладок - по частоте/важности, не по алфавиту; "Все" всегда первая.
+// dailyNews/shopForecast (юзер 2026-12-10) - самые частопроверяемые вкладки,
+// держим их первыми из ВСЕХ, включая категории без явного места в
+// CATEGORY_ORDER ниже (pvp/evoDiscount/madnessDiscount/eventQuests - см.
+// PINNED_FIRST сортировку).
+const PINNED_FIRST = ['dailyNews', 'shopForecast'];
 const CATEGORY_ORDER = [
-  'dailyNews',
-  'shopForecast',
+  'today',
+  'advent',
   'mutant',
   'skin',
   'exchange',
@@ -67,9 +217,23 @@ const CATEGORY_ORDER = [
   'bingo',
   'rebalance',
 ];
-const presentCategories = [...new Set(announcements.map((a) => a.category).filter((c): c is string => !!c))].sort(
-  (a, b) => CATEGORY_ORDER.indexOf(a) - CATEGORY_ORDER.indexOf(b),
-);
+const VIRTUAL_CATEGORY_LABEL: Record<string, string> = {
+  advent: tr('announcements.advent.pill'),
+  today: tr('announcements.today.pill'),
+};
+const hasTodaySection = todayShopTiles.length > 0 || todayDigestAnnouncements.length > 0;
+const presentCategories = [
+  ...new Set([
+    ...(hasTodaySection ? ['today'] : []),
+    ...(adventBoxes.length > 0 ? ['advent'] : []),
+    ...announcements.map((a) => a.category).filter((c): c is string => !!c),
+  ]),
+].sort((a, b) => {
+  const pa = PINNED_FIRST.indexOf(a);
+  const pb = PINNED_FIRST.indexOf(b);
+  if (pa !== -1 || pb !== -1) return pa === -1 ? 1 : pb === -1 ? -1 : pa - pb;
+  return CATEGORY_ORDER.indexOf(a) - CATEGORY_ORDER.indexOf(b);
+});
 ---
 
 <BaseLayout
@@ -80,24 +244,126 @@ const presentCategories = [...new Set(announcements.map((a) => a.category).filte
     <h1>{tr('announcements.heading')}</h1>
     <p class="intro">{tr('announcements.intro')}</p>
 
-    {announcements.length === 0 ? (
-      <div class="empty">{tr('announcements.empty')}</div>
-    ) : (
-      <>
-        {presentCategories.length > 1 && (
-          <div class="filter-bar" role="tablist">
-            <button type="button" class="filter-pill is-active" data-filter="all">{tr('announcements.filterAll')}</button>
-            {presentCategories.map((c) => (
-              <button type="button" class="filter-pill" data-filter={c}>{categoryLabel(c, locale)}</button>
+    {presentCategories.length > 1 && (
+      <div class="filter-bar" role="tablist">
+        <button type="button" class="filter-pill is-active" data-filter="all">{tr('announcements.filterAll')}</button>
+        {presentCategories.map((c) => (
+          <button type="button" class="filter-pill" data-filter={c}>{VIRTUAL_CATEGORY_LABEL[c] ?? categoryLabel(c, locale)}</button>
+        ))}
+      </div>
+    )}
+
+    {hasTodaySection && (
+      <section class="today-section" data-category="today" data-exclude-from-all="true" aria-label={tr('announcements.today.heading')}>
+        <h2 class="today-heading">{tr('announcements.today.heading')}</h2>
+        {todayShopTiles.length > 0 && (
+          <div class="today-shop-grid">
+            {todayShopTiles.map((offer) => (
+              <div
+                class:list={['today-shop-tile', { 'today-shop-tile-clickable': !!offer.target }]}
+                data-today-key={offer.todayKey}
+                data-open-mutant={offer.target?.type === 'mutant' ? offer.target.id : undefined}
+                data-open-mutant-star={offer.target?.type === 'mutant' && offer.target.star ? offer.target.star : undefined}
+                data-open-box={offer.target?.type === 'box' ? offer.target.id : undefined}
+                title={offer.target ? tr('announcements.open').replace('{name}', offer.name) : undefined}
+              >
+                <div class="today-shop-tile-media">
+                  {offer.image && <img src={offer.image} alt={offer.name} loading="lazy" decoding="async" />}
+                  {offer.ribbon && <span class:list={['today-shop-ribbon', offer.ribbonCls]}>{offer.ribbon}</span>}
+                </div>
+                <div class="today-shop-tile-info">
+                  <span class="today-shop-tile-name">{offer.name}</span>
+                  {offer.price && <span class="today-shop-tile-price">{offer.price}</span>}
+                  {offer.rewards.length > 0 && (
+                    <div class="today-shop-tile-rewards">
+                      {offer.rewards.map((r) => (
+                        r.kind === 'mutant' ? (
+                          <button
+                            type="button"
+                            class="advent-reward advent-reward-clickable"
+                            data-open-mutant={r.id}
+                            data-open-mutant-star={r.star ?? undefined}
+                            data-open-mutant-skin={r.skin ?? undefined}
+                            title={tr('announcements.open').replace('{name}', r.label)}
+                          >
+                            {r.image && <img src={r.image} alt="" loading="lazy" decoding="async" />}
+                            <span>{r.label}</span>
+                          </button>
+                        ) : (
+                          <span class="advent-reward">
+                            {r.image && <img src={r.image} alt="" loading="lazy" decoding="async" />}
+                            <span>{r.label}</span>
+                          </span>
+                        )
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </div>
             ))}
           </div>
         )}
-        <div class="feed">
-          {announcements.map((a) => (
-            <AnnouncementCard a={a} ctx={ctx} mode="feed" locale={locale} />
+        {todayDigestAnnouncements.length > 0 && (
+          <div class="today-digest-list">
+            {todayDigestAnnouncements.map(({ a, todayKey }) => (
+              <div class="today-digest-item" data-today-key={todayKey}>
+                <AnnouncementCard a={a} ctx={ctx} mode="feed" locale={locale} />
+              </div>
+            ))}
+          </div>
+        )}
+      </section>
+    )}
+
+    {adventBoxes.length > 0 && (
+      <section class="advent-section" data-category="advent" data-exclude-from-all="true" aria-label={tr('announcements.advent.heading')}>
+        <h2 class="advent-heading">{tr('announcements.advent.heading')}</h2>
+        <div class="advent-grid">
+          {adventBoxes.map((box) => (
+            <div class="advent-tile">
+              <div class="advent-tile-media">
+                {box.image && <img class="advent-tile-img" src={box.image} alt="" loading="lazy" decoding="async" />}
+                {box.day && <span class="advent-day-badge">{box.day}</span>}
+              </div>
+              <div class="advent-tile-body">
+                {box.dateLabel && <span class="advent-tile-date">{box.dateLabel}</span>}
+                <div class="advent-tile-rewards">
+                  {box.rewards.map((r) => (
+                    r.kind === 'mutant' ? (
+                      <button
+                        type="button"
+                        class="advent-reward advent-reward-clickable"
+                        data-open-mutant={r.id}
+                        data-open-mutant-star={r.star ?? undefined}
+                        data-open-mutant-skin={r.skin ?? undefined}
+                        title={tr('announcements.open').replace('{name}', r.label)}
+                      >
+                        {r.image && <img src={r.image} alt="" loading="lazy" decoding="async" />}
+                        <span>{r.label}</span>
+                      </button>
+                    ) : (
+                      <span class="advent-reward">
+                        {r.image && <img src={r.image} alt="" loading="lazy" decoding="async" />}
+                        <span>{r.label}</span>
+                      </span>
+                    )
+                  ))}
+                </div>
+              </div>
+            </div>
           ))}
         </div>
-      </>
+      </section>
+    )}
+
+    {announcements.length === 0 ? (
+      <div class="empty">{tr('announcements.empty')}</div>
+    ) : (
+      <div class="feed">
+        {announcements.map((a) => (
+          <AnnouncementCard a={a} ctx={ctx} mode="feed" locale={locale} />
+        ))}
+      </div>
     )}
   </main>
 
@@ -116,19 +382,68 @@ const presentCategories = [...new Set(announcements.map((a) => a.category).filte
 </BaseLayout>
 
 <script>
+  // "Сегодня" пререндерится на билд-время (см. комментарий в фронтматтере про
+  // окно cron'а 10-15 МСК) - карточки/тайлы помечены СВОИМ МСК-днём
+  // (data-today-key) на несколько дней вокруг билда, а реальный выбор "какой
+  // день показать" делаем здесь, по настоящей дате БРАУЗЕРА зрителя. Если ни
+  // один тайл/карточка не совпали с сегодняшним днём (не должно случаться на
+  // практике, но перестраховка) - убираем секцию и её пилюлю целиком, а не
+  // показываем пустой блок.
+  const todaySection = document.querySelector<HTMLElement>('.today-section');
+  if (todaySection) {
+    const MSK_OFFSET_MS = 3 * 60 * 60 * 1000;
+    const todayKey = new Date(Date.now() + MSK_OFFSET_MS).toISOString().slice(0, 10);
+    let anyVisible = false;
+    todaySection.querySelectorAll<HTMLElement>('[data-today-key]').forEach((el) => {
+      const match = el.dataset.todayKey === todayKey;
+      el.style.display = match ? '' : 'none';
+      if (match) anyVisible = true;
+    });
+    todaySection.querySelectorAll<HTMLElement>('.today-shop-grid, .today-digest-list').forEach((group) => {
+      const hasVisible = Array.from(group.children).some((ch) => (ch as HTMLElement).style.display !== 'none');
+      group.style.display = hasVisible ? '' : 'none';
+    });
+    if (!anyVisible) {
+      todaySection.remove();
+      document.querySelector<HTMLButtonElement>('.filter-pill[data-filter="today"]')?.remove();
+    }
+  }
+
   const bar = document.querySelector<HTMLDivElement>('.filter-bar');
   if (bar) {
     const pills = Array.from(bar.querySelectorAll<HTMLButtonElement>('.filter-pill'));
-    const cards = Array.from(document.querySelectorAll<HTMLElement>('.card'));
+    // '.feed > .card', НЕ голое '.card' - "Сегодня" дублирует box/exchange/pvp
+    // карточки внутри своей секции (.today-digest-item), и те тоже несут
+    // класс .card (корень AnnouncementCard) со СВОЕЙ категорией ("box" и
+    // т.п.) - голый селектор поймал бы и их, и при выборе пилюли "Сегодня"
+    // (data-category!=="box") они гасли бы, хотя их СЕКЦИЯ уже видна по своей
+    // пилюле. Прямые потомки .feed - это и есть настоящая категорийная лента,
+    // только её трогаем per-category; "Сегодня"/"Адвент" переключаются целиком
+    // своей секцией (.today-section/.advent-section), не по вложенным карточкам.
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('.feed > .card, .advent-section, .today-section'));
+    // "Сегодня"/"Адвент" - витрины, в которые заходят ЦЕЛЕНАПРАВЛЕННО через
+    // свою пилюлю (юзер 2026-12-10: не должны захламлять "Все") -
+    // data-exclude-from-all на секции отключает их из общего "Все", они
+    // показываются только когда filter совпадает с их собственной категорией.
+    const applyFilter = (filter: string) => {
+      cards.forEach((card) => {
+        const matches = card.dataset.category === filter;
+        const includedInAll = filter === 'all' && card.dataset.excludeFromAll !== 'true';
+        card.style.display = matches || includedInAll ? '' : 'none';
+      });
+    };
     bar.addEventListener('click', (e) => {
       const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('.filter-pill');
       if (!btn) return;
       const filter = btn.dataset.filter ?? 'all';
       pills.forEach((p) => p.classList.toggle('is-active', p === btn));
-      cards.forEach((card) => {
-        card.style.display = filter === 'all' || card.dataset.category === filter ? '' : 'none';
-      });
+      applyFilter(filter);
     });
+    // Начальное состояние ленты - тоже "Все" (пилюля "Все" is-active по
+    // умолчанию в разметке), но до этого вызова секции с
+    // data-exclude-from-all показывались бы наравне с остальным (обычный
+    // блок без инлайн-стиля) - применяем те же правила сразу при загрузке.
+    applyFilter('all');
   }
 
   document.querySelectorAll<HTMLElement>('[data-open-mutant]').forEach((el) => {
@@ -176,7 +491,7 @@ const presentCategories = [...new Set(announcements.map((a) => a.category).filte
       // 2026-11-25, адвент-боксы: пакет из одних звёзд/сфер/жетонов, без
       // мутантов) - своей модалки нет, строка просто информационная.
       let items: (
-        | { kind: 'mutant'; id: string; star: string | null; name: string; image: string }
+        | { kind: 'mutant'; id: string; star: string | null; skin: string | null; name: string; image: string }
         | { kind: 'reward'; name: string; image: string | null }
       )[] = [];
       try {
@@ -197,7 +512,7 @@ const presentCategories = [...new Set(announcements.map((a) => a.category).filte
             closePack();
             window.dispatchEvent(
               new CustomEvent('archivist:open-mutant', {
-                detail: { specimenId: it.id, star: it.star ?? undefined },
+                detail: { specimenId: it.id, star: it.star ?? undefined, skin: it.skin ?? undefined },
               }),
             );
           });
@@ -364,5 +679,266 @@ const presentCategories = [...new Set(announcements.map((a) => a.category).filte
     display: flex;
     flex-direction: column;
     gap: 1.25rem;
+  }
+
+  /* "Сегодня" - та же визуальная логика, что адвент-секция ниже (своя секция
+     НАД лентой, прячется/виднеется фильтр-пилюлями наравне с .card). */
+  .today-section {
+    margin-bottom: 1.25rem;
+    padding: 1rem 1.1rem 1.2rem;
+    background: rgba(30, 41, 59, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+  }
+  .today-heading {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #fceabb;
+    margin: 0 0 0.8rem;
+  }
+  .today-shop-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 0.7rem;
+    margin-bottom: 0.8rem;
+  }
+  .today-shop-tile {
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.04);
+    min-width: 0;
+  }
+  .today-shop-tile-clickable {
+    cursor: pointer;
+    transition: background-color 0.15s;
+  }
+  .today-shop-tile-clickable:hover {
+    background: rgba(255, 255, 255, 0.09);
+  }
+  .today-shop-tile-media {
+    position: relative;
+    min-width: 0;
+  }
+  .today-shop-tile-media img {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: rgba(0, 0, 0, 0.35);
+    display: block;
+  }
+  /* Те же классы-ленты, что ribbonClass() отдаёт карточкам прогноза
+     (AnnouncementCard.astro), но стили продублированы - Astro скоупит CSS
+     по компонентам, общий css-класс сам по себе сюда не "перетекает". */
+  .today-shop-ribbon {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    max-width: calc(100% - 8px);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 0.6rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+    color: #fff;
+    padding: 0.1rem 0.4rem;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+  }
+  .ribbon-legendary { background: linear-gradient(135deg, #a855f7, #6d28d9); }
+  .ribbon-limited { background: linear-gradient(135deg, #f87171, #b91c1c); }
+  .ribbon-new { background: linear-gradient(135deg, #4ade80, #15803d); }
+  .ribbon-heroic { background: linear-gradient(135deg, #fb923c, #c2410c); }
+  .ribbon-exclusive { background: linear-gradient(135deg, #f472b6, #be185d); }
+  .ribbon-seasonal { background: linear-gradient(135deg, #38bdf8, #0369a1); }
+  .ribbon-discount { background: linear-gradient(135deg, #60a5fa, #1d4ed8); }
+  .today-shop-tile-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.25rem;
+    padding: 0.4rem 0.5rem 0.5rem;
+  }
+  .today-shop-tile-name {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #f1f5f9;
+    line-height: 1.25;
+  }
+  .today-shop-tile-price {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: #fbbf24;
+  }
+  .today-shop-tile-rewards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem;
+    margin-top: 0.15rem;
+  }
+  .today-digest-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  /* Адвент-календарь - отдельная витрина, визуально в духе .forecast-card
+     (AnnouncementCard.astro), но своя секция НАД лентой; прячется/виднеется
+     фильтр-пилюлями наравне с .card (см. скрипт выше, data-category="advent"). */
+  .advent-section {
+    margin-bottom: 1.25rem;
+    padding: 1rem 1.1rem 1.2rem;
+    background: rgba(30, 41, 59, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+  }
+  .advent-heading {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #fceabb;
+    margin: 0 0 0.8rem;
+  }
+  /* 130px, не 160 - на узком телефоне (~360px) 160 давало неровные 2 колонки
+     с большим пустым хвостом справа, 130 ложится в 2-3 ровных колонки
+     (фидбек юзера 2026-12-10: "подумать за мобильный дизайн"). */
+  .advent-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 0.6rem;
+  }
+  .advent-tile {
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.04);
+    min-width: 0;
+  }
+  .advent-tile-media {
+    position: relative;
+    min-width: 0;
+  }
+  .advent-tile-img {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    background: rgba(0, 0, 0, 0.35);
+    display: block;
+  }
+  /* Номер дня - главный визуальный якорь тайла (классическая метафора
+     "календаря с дверцами"), а не диапазон дат: пока kartel не подтвердил
+     живое окно, у десятка коробок подряд был ОДИН И ТОТ ЖЕ текст даты
+     ("≈ 25 декабря") - выглядело как баг. Номер дня известен всегда и сразу
+     (из itemId), дата - только когда реально своя (см. dateConfirmed). Тот же
+     угол/стиль бейджа, что .forecast-ribbon у остальных тайлов прогноза. */
+  .advent-day-badge {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 0.3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: #052e12;
+    background: linear-gradient(135deg, #86efac, #16a34a);
+    border-radius: 999px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+  }
+  .advent-tile-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.3rem;
+    padding: 0.4rem 0.5rem 0.5rem;
+  }
+  .advent-tile-date {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #cbd5e1;
+  }
+  .advent-tile-rewards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem;
+  }
+  .advent-reward {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #f1f5f9;
+    line-height: 1.2;
+  }
+  /* Награда-мутант кликабельна (открывает его модалку, data-open-mutant) -
+     сброс стилей <button>, чтобы выглядела как обычная строка награды, плюс
+     явный ховер-отклик - на тач-устройствах курсора нет, но подсветка хотя бы
+     на десктопе подтверждает кликабельность. */
+  .advent-reward-clickable {
+    position: relative;
+    font: inherit;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 0.15rem 0.25rem;
+    margin: -0.15rem -0.25rem;
+    padding-right: 1.1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.15s;
+  }
+  /* Значок-лупа - тот же общий признак кликабельности, что у остальных
+     интерактивных тайлов страницы (hero-art/forecast-tile/exchange-item),
+     юзер 2026-12-10 попросил не делать исключение для наград-мутантов.
+     Размер - как у компактного .exchange-item[data-open-mutant]::after
+     (16px/9px), не у крупных hero-тайлов (22px/12px) - ряд тут мельче. */
+  .advent-reward-clickable::after {
+    content: '';
+    position: absolute;
+    bottom: 1px;
+    right: 1px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: rgba(15, 23, 42, 0.75);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e2e8f0' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cline x1='16.5' y1='16.5' x2='21' y2='21'/%3E%3C/svg%3E");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 9px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    pointer-events: none;
+  }
+  .advent-reward-clickable:hover {
+    background: rgba(96, 165, 250, 0.14);
+  }
+  .advent-reward img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.25);
+    flex-shrink: 0;
+  }
+  /* <480px - ещё у́же колонка, текст наград в два слова уже не помещается
+     рядом с иконкой без переноса вкривь; переходим на компактные 2 колонки
+     с чуть крупнее отступами, читается стабильнее, чем auto-fill вразнобой. */
+  @media (max-width: 480px) {
+    .advent-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.5rem;
+    }
   }
 </style>

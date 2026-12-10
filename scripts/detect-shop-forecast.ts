@@ -38,7 +38,24 @@ import {
   type FilterDateRange,
 } from './kartel-filter-dates'
 import { shadowCompare } from './date-resolver'
-import type { DateSource } from '../src/lib/announcement-schema'
+import type { DateSource, PackMutantEntry } from '../src/lib/announcement-schema'
+
+const STAR_NUM_TO_NAME: Record<string, 'bronze' | 'silver' | 'gold' | 'platinum'> = {
+  '1': 'bronze',
+  '2': 'silver',
+  '3': 'gold',
+  '4': 'platinum',
+}
+const STAR_NAME_SET = new Set(['bronze', 'silver', 'gold', 'platinum'])
+import manualPictureOverridesRaw from './manual-picture-overrides.json'
+
+// Ключ - itemId без учёта регистра (см. manual-picture-overrides.json - там
+// задокументирован сам баг и прецедент "Ботаник"/DF_14).
+const MANUAL_PICTURE_OVERRIDES: Record<string, string> = Object.fromEntries(
+  Object.entries(manualPictureOverridesRaw as Record<string, string>)
+    .filter(([k]) => !k.startsWith('_'))
+    .map(([k, v]) => [k.toLowerCase(), v]),
+)
 
 const SHOPITEMS_URL = 'https://s-beta.kobojo.com/mutants/gameconfig/shopitems.xml'
 const LOC_RU_URL = 'https://s-beta.kobojo.com/mutants/gameconfig/localisation_ru.txt'
@@ -156,7 +173,7 @@ interface ForecastItem {
   // Мутанты ВНУТРИ пакета (<ArticleItems> в shopitems.xml). Без этого пакеты
   // вроде "Пакет «Спираксия»" (bank_e_14_*) выглядели некликабельными: сам
   // itemId мутанта не содержит, а мутант внутри есть (юзер поймал 2026-09-16).
-  packMutants: string[]
+  packMutants: PackMutantEntry[]
   // НЕ-мутантские ресурсы пакета - см. комментарий у packRewards в
   // announcement-schema.ts (находка 2026-11-25, адвент-боксы).
   packRewards: { name: string; type: 'entity' | 'hardcurrency' | 'softcurrency'; amount: number }[]
@@ -262,7 +279,10 @@ export async function fetchShopForecast(sprintOverride?: number): Promise<ShopFo
   ): Promise<{ item: ForecastItem; exactRange: FilterDateRange | null } | null> {
     const itemId = itemXml.match(/itemId="([^"]+)"/)?.[1]
     const hidden = itemXml.match(/hidden="([^"]+)"/)?.[1]
-    const picture = itemXml.match(/picture="([^"]+)"/)?.[1]
+    // Ручной оверрайд перед запасным - известные случаи, когда picture в
+    // самом XML указывает на чужого мутанта (см. manual-picture-overrides.json).
+    const rawPicture = itemXml.match(/picture="([^"]+)"/)?.[1]
+    const picture = (itemId && MANUAL_PICTURE_OVERRIDES[itemId.toLowerCase()]) || rawPicture
     const caption = itemXml.match(/caption="([^"]+)"/)?.[1]
     if (!itemId || hidden === 'true') return null
     const costMatch = itemXml.match(/<Cost amount="(\d+)" type="(hardcurrency|softcurrency)"\s*\/>/)
@@ -281,14 +301,41 @@ export async function fetchShopForecast(sprintOverride?: number): Promise<ShopFo
       // amount - атрибут самого ArticleItem ИЛИ Tag key="amount" (оба
       // варианта встречаются, тот же нюанс, что в build-boxes.ts).
       const tagAmount = m[2]?.match(/key="amount" value="(\d+)"/)?.[1]
+      // Tag key="stars" (1-4) - тир пакетного мутанта (см. packMutants ниже).
+      // Tag key="skin" несёт ДВА разных смысла вперемешку (живьём проверено
+      // 2026-12-10): если его значение буквально совпадает с тиром
+      // (bronze/silver/gold/platinum - "обычный" без косметики), это НЕ
+      // настоящий скин, а дубль того же тира; настоящий косметический скин -
+      // любое другое значение (winter/halloween/xmas26/...).
+      const starsNum = m[2]?.match(/key="stars" value="(\d+)"/)?.[1]
+      const skinTagValue = m[2]?.match(/key="skin" value="([^"]+)"/)?.[1]
+      const star = starsNum ? STAR_NUM_TO_NAME[starsNum] : undefined
+      const skin = skinTagValue && !STAR_NAME_SET.has(skinTagValue) ? skinTagValue : undefined
       return {
         typeId: attrs.match(/typeId="([^"]*)"/)?.[1] ?? '',
         amount: Number(attrs.match(/amount="(\d+)"/)?.[1] ?? tagAmount ?? '1'),
+        star,
+        skin,
       }
     })
-    const packMutants = [
-      ...new Set(articleItems.filter((a) => /^specimen_/i.test(a.typeId)).map((a) => a.typeId)),
-    ]
+    // НАЙДЕНО 2026-12-10 (юзер поймал на адвент-боксах "Бензиновая оса"/
+    // "Хоракс"): раньше packMutants нёс только голый typeId, без тира/скина -
+    // модалка открывалась БЕЗ явной звезды и сама подставляла лучшую
+    // доступную (обычно платину), хотя реальная награда внутри пакета часто
+    // base-тира. Теперь несём тир/скин явно, ПРИ ИХ НАЛИЧИИ - когда у
+    // ArticleItem вообще нет Tag'ов (голый <ArticleItem typeId="..." />, как
+    // у Advent26_Box_NN), это и означает "обычный мутант без тира/скина",
+    // поля просто отсутствуют (resolvePackMutants трактует это как 'normal').
+    const packMutants = (() => {
+      const seen = new Set<string>()
+      const out: PackMutantEntry[] = []
+      for (const a of articleItems) {
+        if (!/^specimen_/i.test(a.typeId) || seen.has(a.typeId.toLowerCase())) continue
+        seen.add(a.typeId.toLowerCase())
+        out.push({ id: a.typeId, star: a.star, skin: a.skin })
+      }
+      return out
+    })()
     // Та же классификация валюты/сущности, что toMutantOrReward в
     // build-boxes.ts (не импортируем - тот файл про другой детектор категории
     // 'box', здесь только похожая форма данных на выходе).

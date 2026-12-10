@@ -1,0 +1,5 @@
+{
+  "_comment": "Ручные правки picture-атрибута shopitems.xml - для офферов, где Kobojo явно скопировала чужую картинку в новый ShopItem (itemId/ArticleItems указывают на правильного мутанта, picture - нет). Ключ - itemId ShopItem'а (без учёта регистра), значение - исправленный picture (как для resolveThumbnailUrl). Найдено 2026-12-10: Specimen_EB_14_Gold/_rc (оффер «Ботаник») несли picture=specimen_df_14(_gold) - чужую картинку дракона DF_14, у которого в том же XML есть свой отдельный ShopItem с тем же (для него верным) picture. Как только Kobojo поправит XML сама, запись можно удалить - лишняя не ломает sync, просто перестанет перекрывать уже верное значение.",
+  "Specimen_EB_14_Gold": "specimen_eb_14_gold",
+  "Specimen_EB_14_rc": "specimen_eb_14"
+}

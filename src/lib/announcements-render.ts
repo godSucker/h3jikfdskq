@@ -41,6 +41,7 @@ import {
   CATEGORIES,
   type AnnouncementItem,
   type Announcement,
+  type PackMutantEntry,
 } from '@/lib/announcement-schema'
 
 export type { AnnouncementItem, Announcement }
@@ -209,13 +210,23 @@ export function boxHasSkin(box: BoxEntry): boolean {
   return box.groups.some((g) => g.mutants.some((m) => !!m.skin))
 }
 
+const TIER_RU_TO_STAR: Record<string, 'bronze' | 'silver' | 'gold' | 'platinum'> = {
+  бронза: 'bronze',
+  серебро: 'silver',
+  золото: 'gold',
+  платина: 'platinum',
+}
+
 export function boxMutantIcon(m: BoxMutantRef): string {
-  const variant = (
-    m.tier && ['бронза', 'серебро', 'золото', 'платина'].includes(m.tier)
-      ? { бронза: 'bronze', серебро: 'silver', золото: 'gold', платина: 'platinum' }[m.tier]
-      : 'normal'
-  ) as 'normal' | 'bronze' | 'silver' | 'gold' | 'platinum'
+  const variant = (m.tier && TIER_RU_TO_STAR[m.tier]) || 'normal'
   return getMutantTexturePath(m.id, m.skin ?? '_any', variant)
+}
+
+// Для data-open-mutant-star - модалка мутанта ждёт английское имя звезды
+// (bronze/silver/...), BoxMutantRef.tier несёт русское (откуда его читает
+// boxMutantIcon выше для подбора текстуры).
+export function tierToStar(tier: string | null): string | undefined {
+  return tier ? TIER_RU_TO_STAR[tier] : undefined
 }
 
 export interface BoxReward {
@@ -616,35 +627,49 @@ export function resolveForecastTarget(
 // несколько -> открывается лист состава (см. announcements.astro).
 export interface PackMutantRef {
   id: string
-  star: string | null
+  // ВСЕГДА конкретное значение ('normal', если тира нет вовсе), никогда
+  // null/undefined - найдено 2026-12-10 (юзер поймал на адвент-боксах
+  // "Бензиновая оса"/"Хоракс"): без явной звезды модалка сама подставляла
+  // лучшую доступную (обычно платину), хотя реальная награда пакета -
+  // обычно base-тир. Явное 'normal' заставляет модалку открыть именно его.
+  star: string
+  skin: string | null
   name: string
   image: string
 }
 
 export function resolvePackMutants(
-  ids: string[] | null | undefined,
+  entries: PackMutantEntry[] | null | undefined,
   mutantsById: Map<string, MutantRaw>,
 ): PackMutantRef[] {
   const out: PackMutantRef[] = []
   const seen = new Set<string>()
-  for (const raw of ids ?? []) {
-    const target = resolveForecastTarget(raw, mutantsById, () => undefined)
+  for (const raw of entries ?? []) {
+    // Старая форма (голый id-string - записи детектора ДО 2026-12-10) не
+    // несёт тир/скин отдельно - резолвим как раньше, суффиксом в самом id
+    // (resolveForecastTarget), если он вообще был.
+    const isLegacy = typeof raw === 'string'
+    const rawId = isLegacy ? raw : raw.id
+    const target = resolveForecastTarget(rawId, mutantsById, () => undefined)
     if (!target || target.type !== 'mutant') continue
-    const key = `${target.id}|${target.star ?? ''}`
+    const star = (isLegacy ? target.star : (raw.star ?? target.star)) ?? 'normal'
+    const skin = isLegacy ? null : (raw.skin ?? null)
+    const key = `${target.id}|${star}|${skin ?? ''}`
     if (seen.has(key)) continue
     seen.add(key)
     const m = mutantsById.get(target.id)
     if (!m) continue
-    const tier = target.star
-      ? ({ bronze: 'бронза', silver: 'серебро', gold: 'золото', platinum: 'платина' }[
-          target.star
-        ] ?? null)
-      : null
+    const tier =
+      star === 'normal'
+        ? null
+        : ({ bronze: 'бронза', silver: 'серебро', gold: 'золото', platinum: 'платина' }[star] ??
+          null)
     out.push({
       id: target.id,
-      star: target.star,
+      star,
+      skin,
       name: m.name,
-      image: boxMutantIcon({ id: target.id, name: m.name, tier, skin: null }),
+      image: boxMutantIcon({ id: target.id, name: m.name, tier, skin }),
     })
   }
   return out
