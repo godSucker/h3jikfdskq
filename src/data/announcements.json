@@ -12791,7 +12791,7 @@
       {
         "id": "262|Shop_Luckybox_Hyperspeed",
         "name": "Контейнер с мутантом-Молниеносный",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_mystery_hyperspeed-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_mysterybox_mystic_2018-ru.jpg",
         "price": {
           "amount": 1000,
           "type": "hardcurrency"
@@ -12820,7 +12820,7 @@
       {
         "id": "262|Shop_pack_daily_5m_credit_70",
         "name": "Предложение кредитов",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_mysterybox_mystic_2018-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_credits_50m-ru.jpg",
         "price": {
           "amount": 800,
           "type": "hardcurrency"
@@ -20331,7 +20331,7 @@
       {
         "id": "264|daily_news_jackpot_madness_weekend_25jt",
         "name": "Скоро: уикенд джекпота рулетки",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_jackpot_madness_weekend_25jt-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
@@ -20344,7 +20344,7 @@
       {
         "id": "264|Shop_pack_daily_3_gold_71",
         "name": "Звездное предложение",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_promo_3_gold_stars-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
         "price": {
           "amount": 500,
           "type": "hardcurrency"
@@ -20422,7 +20422,7 @@
       {
         "id": "264|Shop_LuckyBox_Zoo_Elite",
         "name": "элитный контейнер «зооморфа»",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_mystery_elite_zoo-ru.jpg",
         "price": {
           "amount": 700,
           "type": "hardcurrency"
@@ -20438,7 +20438,7 @@
       {
         "id": "264|Shop_LuckyBox_Necro_Elite",
         "name": "элитный контейнер «Мертвяк»",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_mystery_elite_necro-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_mystery_elite_necro-ru.jpg",
         "price": {
           "amount": 700,
           "type": "hardcurrency"
