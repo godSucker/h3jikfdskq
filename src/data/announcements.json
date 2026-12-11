@@ -12807,7 +12807,7 @@
       {
         "id": "262|Daily_news_exchange_office_block_11_2026",
         "name": "Скоро: обновление зала обмена",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_exchange_office_2026_11-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_exchange_office_2026_11-en.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
@@ -17319,7 +17319,7 @@
       {
         "id": "263|Shop_Pack_Azure",
         "name": "Лазурный пакет",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pack_azure-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_bundle_orbs_basic_06-ru.jpg",
         "price": {
           "amount": 3470,
           "type": "hardcurrency"
@@ -20331,7 +20331,7 @@
       {
         "id": "264|daily_news_jackpot_madness_weekend_25jt",
         "name": "Скоро: уикенд джекпота рулетки",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_jackpot_madness_weekend_25jt-ru.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
@@ -20344,7 +20344,7 @@
       {
         "id": "264|Shop_pack_daily_3_gold_71",
         "name": "Звездное предложение",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_promo_3_gold_stars-ru.jpg",
         "price": {
           "amount": 500,
           "type": "hardcurrency"
