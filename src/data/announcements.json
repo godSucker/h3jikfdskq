@@ -17303,7 +17303,7 @@
       {
         "id": "263|Shop_Pack_daily_10_challenge_47",
         "name": "Предложение жетонов испытаний",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_bundle_orbs_basic_06-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_10_challenge_token-ru.jpg",
         "price": {
           "amount": 4.99,
           "type": "usd"
@@ -17319,7 +17319,7 @@
       {
         "id": "263|Shop_Pack_Azure",
         "name": "Лазурный пакет",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pack_azure-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_bundle_orbs_basic_06-ru.jpg",
         "price": {
           "amount": 3470,
           "type": "hardcurrency"
@@ -20331,7 +20331,7 @@
       {
         "id": "264|daily_news_jackpot_madness_weekend_25jt",
         "name": "Скоро: уикенд джекпота рулетки",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_jackpot_madness_weekend_25jt-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
