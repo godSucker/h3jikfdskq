@@ -12791,7 +12791,7 @@
       {
         "id": "262|Shop_Luckybox_Hyperspeed",
         "name": "Контейнер с мутантом-Молниеносный",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_mystery_hyperspeed-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_mystery_hyperspeed-en.jpg",
         "price": {
           "amount": 1000,
           "type": "hardcurrency"
@@ -12820,7 +12820,7 @@
       {
         "id": "262|Shop_pack_daily_5m_credit_70",
         "name": "Предложение кредитов",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_credits_50m-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_credits_50m-ru.jpg",
         "price": {
           "amount": 800,
           "type": "hardcurrency"
@@ -17303,7 +17303,7 @@
       {
         "id": "263|Shop_Pack_daily_10_challenge_47",
         "name": "Предложение жетонов испытаний",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_10_challenge_token-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_10_challenge_token-en.jpg",
         "price": {
           "amount": 4.99,
           "type": "usd"
@@ -17319,7 +17319,7 @@
       {
         "id": "263|Shop_Pack_Azure",
         "name": "Лазурный пакет",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pack_azure-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pack_azure-ru.jpg",
         "price": {
           "amount": 3470,
           "type": "hardcurrency"
@@ -20331,7 +20331,7 @@
       {
         "id": "264|daily_news_jackpot_madness_weekend_25jt",
         "name": "Скоро: уикенд джекпота рулетки",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_jackpot_madness_weekend_25jt-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_jackpot_madness_weekend_25jt-ru.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
