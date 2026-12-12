@@ -55,6 +55,13 @@ const KNOWN_UNLOCALIZED_BANNERS: { pattern: RegExp; label: string }[] = [
     pattern: /^daily_news_jackpot_madness_weekend_\w+$/i,
     label: 'Скоро: уикенд джекпота рулетки',
   },
+  // Юзер 2026-12-12 поймал баннер живьём в игре ("CHRISTMAS PVP EVENT! Mutants
+  // Global Tournament PVP", news_pvp_xmas26-en.jpg) - на сайте висел сырым
+  // "Daily News Xmas26 Pvp", конкуренты успели опубликовать раньше нас именно
+  // по этому баннеру (не датамайнинг клиента - баннер был в dailypopup.xml
+  // всё это время, просто без читаемого имени). "Сезон PvP" - официальный
+  // RU-термин из localisation_ru.txt (ключ `tournament`), не выдумка.
+  { pattern: /^daily_news_xmas26_pvp$/i, label: 'Скоро: рождественский сезон PvP' },
 ]
 
 // Вынесено из resolveName() ниже - нужно И там (itemId из shopitems.xml
