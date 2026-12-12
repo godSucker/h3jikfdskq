@@ -21,6 +21,7 @@ import { shouldShowAmount } from '@/lib/event-quest-text'
 import {
   resolveDungeon,
   resolveReward,
+  mutantIcon,
   type DungeonRaw,
   type MutantRaw,
   type MaterialEntry,
@@ -340,6 +341,14 @@ export interface AnnouncementRenderContext {
   // Имена на языке страницы по id - для мест, где в announcements.json лежит
   // русское имя, записанное детектором (обменники, тайлы прогноза, боксы).
   mutantName: (id: string) => string | null
+  // НАЙДЕНО 2026-12-12: обменники (detectExchange) кладут `image` в данные
+  // ОДИН раз при первом обнаружении записи - для мутанта, у которого на тот
+  // момент ещё не было текстуры (specimen_ee_14/Астеро, синканного позже),
+  // image навсегда остаётся null, хотя текстура уже есть. mutantName() для
+  // имени уже решает это живым лукапом по mutantsById - mutantImage() делает
+  // то же для картинки (maxStar-текстура ТЕКУЩЕГО состояния mutantsById.json,
+  // не то, что было записано при детекте).
+  mutantImage: (id: string) => string | null
   materialName: (id: string) => string | null
   boxName: (box: BoxEntry) => string
   // Имя оффера прогноза по сырому itemId из shopitems.xml: пакеты и бандлы не
@@ -537,6 +546,11 @@ function buildContext(locale: Locale): AnnouncementRenderContext {
   )
   return {
     mutantName: (id: string) => mutantsById.get(id.toLowerCase())?.name ?? null,
+    mutantImage: (id: string) => {
+      const m = mutantsById.get(id.toLowerCase())
+      if (!m) return null
+      return mutantIcon(m) || null
+    },
     localizedMutantName: (ruName: string) => localizedByRu.get(ruName) ?? ruName,
     mutantNames: names,
     materialName: (id: string) => materialsById.get(id)?.name ?? null,
