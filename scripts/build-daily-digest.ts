@@ -37,6 +37,7 @@ import fs from 'node:fs/promises'
 import path from 'node:path'
 import { runMain } from './lib/run-main'
 import { selectTodayShopItems, shopOfferSpecimenId } from '../src/lib/today-shop-items'
+import type { PackMutantEntry } from '../src/lib/announcement-schema'
 import {
   buildPanelData,
   normalizeMutant,
@@ -66,8 +67,10 @@ interface AnnouncementItemLike {
   specimenId?: string | null
   pvpRewardTiers?: { tier: number; items: { amount: number; id: string }[] }[]
   // Специмены ВНУТРИ пака (shopitems.xml ArticleItem, см. detect-shop-forecast.ts) -
-  // оригинальный регистр (Specimen_BA_09), не lowercase.
-  packMutants?: string[]
+  // оригинальный регистр (Specimen_BA_09), не lowercase. С 2026-12-10 запись
+  // бывает объектом {id, star?, skin?} (announcement-schema.ts::PackMutantEntry),
+  // не только голой строкой - см. packMutantId() ниже.
+  packMutants?: PackMutantEntry[]
   // Не-мутантские награды пака/адвент-бокса (ресурсы/сферы) - см. detect-shop-forecast.ts.
   packRewards?: { name: string; type: string; amount: number }[]
   // Цена оффера - нужна для вердикта прямой покупки мутанта (см. mutantVerdict):
@@ -410,11 +413,15 @@ async function renderPackMutantCard(specimenId: string): Promise<Buffer | null> 
 // Дедуп по специмену на весь todayShop-пост: один и тот же мут в двух паках в
 // один день - редкость, но карточку всё равно шлём один раз. Без рендера -
 // чтобы --dry-run мог показать, кого бы отрендерил, не дёргая CDN/Satori.
+function packMutantId(entry: PackMutantEntry): string {
+  return typeof entry === 'string' ? entry : entry.id
+}
+
 function collectPackMutantSpecimens(todayShop: AnnouncementLike): string[] {
   const seen = new Set<string>()
   for (const x of todayShop.items) {
     for (const rawSid of x.packMutants ?? []) {
-      const sid = rawSid.toLowerCase()
+      const sid = packMutantId(rawSid).toLowerCase()
       if (seen.has(sid)) continue
       if (tierBucket(mutantsById.get(sid)?.tier) === '4none') continue
       seen.add(sid)
@@ -506,11 +513,11 @@ function captionLineFor(a: AnnouncementLike): string {
       // контейнер «Ранение»") нечитаем и бесполезен (слабые мутанты всё равно
       // "не берём"); и ставить тот же вердикт, что и прямым офферам.
       const mutantParts = (x.packMutants ?? [])
-        .filter((sid) => tierBucket(mutantsById.get(sid.toLowerCase())?.tier) !== '4none')
-        .map((sid) => {
-          const id = sid.toLowerCase()
+        .filter((e) => tierBucket(mutantsById.get(packMutantId(e).toLowerCase())?.tier) !== '4none')
+        .map((e) => {
+          const id = packMutantId(e).toLowerCase()
           const m = mutantsById.get(id)
-          const label = escapeHtml(m?.name ?? sid)
+          const label = escapeHtml(m?.name ?? packMutantId(e))
           const bits = [m?.tier ? `тир ${m.tier}` : null, mutantVerdict(id)]
             .filter((b): b is string => !!b)
             .map(escapeHtml)
