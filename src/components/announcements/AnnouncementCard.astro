@@ -691,10 +691,16 @@ const pvpHeroMutant = pvpHeroMutantId ? resolveMutantLite(pvpHeroMutantId, ctx.m
                 data-open-mutant-star={gi.star ?? undefined}
                 data-open-mutant-skin={gi.skin ?? undefined}
               >
-                {(skinHeadImage(gi.id.split('|')[2], gi.skin) ?? gi.image) && (
+                {(skinHeadImage(gi.id.split('|')[2], gi.skin) ??
+                  gi.image ??
+                  ctx.mutantImage(gi.id.split('|')[2] ?? '')) && (
                   <img
                     class="exchange-item-img"
-                    src={textureUrl((skinHeadImage(gi.id.split('|')[2], gi.skin) ?? gi.image)!)}
+                    src={textureUrl(
+                      (skinHeadImage(gi.id.split('|')[2], gi.skin) ??
+                        gi.image ??
+                        ctx.mutantImage(gi.id.split('|')[2] ?? ''))!,
+                    )}
                     alt=""
                     loading="lazy"
                     decoding="async"
