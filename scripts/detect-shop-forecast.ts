@@ -37,7 +37,7 @@ import {
   isYearTaggedEventFilter,
   type FilterDateRange,
 } from './kartel-filter-dates'
-import { shadowCompare } from './date-resolver'
+import { resolveFilterDate } from './date-resolver'
 import type { DateSource, PackMutantEntry } from '../src/lib/announcement-schema'
 
 const STAR_NUM_TO_NAME: Record<string, 'bronze' | 'silver' | 'gold' | 'platinum'> = {
@@ -351,30 +351,23 @@ export async function fetchShopForecast(sprintOverride?: number): Promise<ShopFo
         return { name: a.typeId, type: 'entity', amount: a.amount }
       })
     const filterTag = itemXml.match(/<Filter>([^<]*)<\/Filter>/)?.[1]
-    const rawExactRange = pickFilterDateRange(filterDates, filterTag)
     const lowerBound =
       filterTag && isYearTaggedEventFilter(filterTag, year2) ? earlyWindowStart : sprintWindowStart
-    const exactRange =
-      rawExactRange &&
-      new Date(rawExactRange.start).getTime() >= lowerBound &&
-      new Date(rawExactRange.start).getTime() < sprintWindowEnd
-        ? rawExactRange
-        : null
+    // date-resolver.ts вышел из теневого режима (0 расхождений за время
+    // наблюдения) - resolveFilterDate() выбирает лучшее окно среди ВСЕХ
+    // занесений этого имени фильтра под нужный спринт, а не одно "ближайшее
+    // к сейчас", как старый pickFilterDateRange.
+    const exactRange = resolveFilterDate(liveSnap, filterTag, {
+      kind: 'sprint',
+      startMs: lowerBound,
+      endMs: sprintWindowEnd,
+    })
     // Запасной уровень между kartel и лестницей/наследованием. НЕ для офферов
     // из пула dailyoffer: их день считает проверенная лестница, ручная дата
     // перебила бы её.
     const isDailyOffer = /<Path\s+cat="special"\s+subCat="dailyoffer"/.test(itemXml)
     const manual =
       !exactRange && !isDailyOffer ? pickManualFilterDate(manualDates, filterTag) : null
-    // Этап 4, теневой режим: date-resolver.ts считает дату рядом, только
-    // логирует расхождение. В данные по-прежнему идёт exactRange выше.
-    shadowCompare(
-      `shopForecast ${target}`,
-      liveSnap,
-      filterTag,
-      { kind: 'sprint', startMs: sprintWindowStart, endMs: sprintWindowEnd },
-      exactRange,
-    )
     return {
       exactRange,
       item: {

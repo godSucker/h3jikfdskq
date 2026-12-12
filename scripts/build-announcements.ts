@@ -25,9 +25,8 @@ import {
   pickFilterDateRange,
   hasLiveFilterData,
   getLiveSnapshot,
-  type FilterDateRange,
 } from './kartel-filter-dates'
-import { shadowCompare, shadowReport } from './date-resolver'
+import { resolveFilterDate } from './date-resolver'
 import { hasLivePromoData } from './kartel-promo-percents'
 import { runMain } from './lib/run-main'
 import { formatExactRangeRu, formatDateRu, currentSprint } from '../src/lib/sprint-calendar'
@@ -364,41 +363,21 @@ async function buildDungeonFilterMap(): Promise<Map<string, string>> {
 // дата должна быть близко к "сейчас": не более 30 дней в прошлом (отсекает
 // протухшие даты типа "5 августа" для сентябрьского релиза), будущее не
 // ограничиваем - рейды планируются на недели вперёд (подтверждено вживую
-// на 44 дня).
-const STALE_PAST_DAYS = 30
-
-function isFreshRange(range: FilterDateRange): boolean {
-  const startMs = new Date(range.start).getTime()
-  if (Number.isNaN(startMs) || startMs < Date.now() - STALE_PAST_DAYS * 86_400_000) return false
-  // НАЙДЕНО 2026-09-08: hexcity_2 резолвился в "10-23 августа" (уже 16 дней
-  // как закончилось на момент прогона 8 сентября) - 30-дневный барьер по
-  // startMs его пропускал (29 < 30), детектор объявил бы уже завершившийся
-  // рейд как "новый". Если у окна есть конец и он в прошлом больше чем на
-  // 3 дня (грейс-период для боксов - у них короткие 1-3-дневные продажи,
-  // датировать их сразу после завершения ещё осмысленно) - считаем протухшим.
-  if (range.end) {
-    const endMs = new Date(range.end).getTime()
-    if (!Number.isNaN(endMs) && endMs < Date.now() - 3 * 86_400_000) return false
-  }
-  return true
-}
-
+// на 44 дня). Логика самого порога (30 дней в прошлом, грейс-период 3 дня
+// для уже закончившихся окон, включая находку с hexcity_2) теперь живёт в
+// date-resolver.ts::fits() под DateExpectation kind='fresh' - resolveFilterDate()
+// вышел из теневого режима (этап 4 завершён 2026-12-12, 0 расхождений за всё
+// время наблюдения) и выбирает среди ВСЕХ окон этого имени фильтра (а не
+// одного "ближайшего к сейчас", как раньше pickFilterDateRange) лучшее под
+// требование потребителя - см. резолвер для деталей, зачем это лучше.
 async function exactDateFor(
   filterName: string | undefined,
 ): Promise<{ label: string; start: string; end: string | null } | null> {
   if (!filterName) return null
-  const dates = await loadFilterDates()
-  const range = pickFilterDateRange(dates, filterName)
-  const accepted = range && isFreshRange(range) ? range : null
-  // Этап 4, теневой режим (см. date-resolver.ts) - только лог расхождений,
-  // возвращается по-прежнему accepted.
-  shadowCompare(
-    'exactDateFor',
-    await getLiveSnapshot(),
-    filterName,
-    { kind: 'fresh', nowMs: Date.now() },
-    accepted,
-  )
+  const accepted = resolveFilterDate(await getLiveSnapshot(), filterName, {
+    kind: 'fresh',
+    nowMs: Date.now(),
+  })
   if (!accepted) return null
   return {
     label: formatExactRangeRu(
@@ -2123,17 +2102,6 @@ async function main() {
     if (dateChanges.length > 0) console.log(`[JOURNALS] date-changes: +${dateChanges.length}`)
   } catch (e) {
     console.warn('[JOURNALS] date-changes не записан:', e instanceof Error ? e.message : e)
-  }
-
-  // Этап 4: отчёт теневого резолвера дат (date-resolver.ts). Только печать -
-  // данные выше уже записаны старым путём.
-  try {
-    const report = shadowReport()
-    console.log(report)
-    if (process.env.GITHUB_STEP_SUMMARY)
-      await fs.appendFile(process.env.GITHUB_STEP_SUMMARY, report + '\n', 'utf-8')
-  } catch {
-    // отчёт не имеет права ломать прогон
   }
 
   // Бот-скриншотер в АДМИН-чат (TELEGRAM_CHAT_ID, не публичный канал) -
