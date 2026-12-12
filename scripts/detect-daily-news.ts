@@ -21,14 +21,12 @@ import {
 } from '../src/lib/sprint-calendar'
 import { parseOfferRibbon, parseRealPriceUSD, type OfferRibbon } from './shop-offer-tags'
 import {
-  loadFilterDates,
-  pickFilterDateRange,
   getLiveSnapshot,
   loadManualFilterDates,
   pickManualFilterDate,
   isYearTaggedEventFilter,
 } from './kartel-filter-dates'
-import { shadowCompare } from './date-resolver'
+import { resolveFilterDate } from './date-resolver'
 import { loadPromoPercents } from './kartel-promo-percents'
 import { getSprintDayMap, fetchShopForecast } from './detect-shop-forecast'
 import { fetchGameXml } from './game-xml-cache'
@@ -299,7 +297,6 @@ export async function fetchDailyNewsForecast(
     if (filter) rawItems.push({ filter, category, imageRaw, entity })
   }
 
-  const filterDates = await loadFilterDates()
   const manualDates = await loadManualFilterDates()
   const liveSnap = await getLiveSnapshot()
   const promoPercents = await loadPromoPercents()
@@ -342,27 +339,21 @@ export async function fetchDailyNewsForecast(
   for (const it of rawItems) {
     const image = it.imageRaw ? await resolveOfferBanner(it.imageRaw) : null
     const shopInfo = it.entity ? shopIndex.get(it.entity.toLowerCase()) : undefined
-    const rawExactRange = pickFilterDateRange(filterDates, it.filter)
     const lowerBound = isYearTaggedEventFilter(it.filter, year2)
       ? earlyWindowStart
       : sprintWindowStart
-    const exactRange =
-      rawExactRange &&
-      new Date(rawExactRange.start).getTime() >= lowerBound &&
-      new Date(rawExactRange.start).getTime() < sprintWindowEnd
-        ? rawExactRange
-        : null
+    // date-resolver.ts вышел из теневого режима (0 расхождений за время
+    // наблюдения) - resolveFilterDate() выбирает лучшее окно среди ВСЕХ
+    // занесений этого имени фильтра под нужный спринт, а не одно "ближайшее
+    // к сейчас", как старый pickFilterDateRange.
+    const exactRange = resolveFilterDate(liveSnap, it.filter, {
+      kind: 'sprint',
+      startMs: lowerBound,
+      endMs: sprintWindowEnd,
+    })
     // Запасной уровень: ручная дата, пока kartel не отдал настоящее окно.
     const manual = !exactRange ? pickManualFilterDate(manualDates, it.filter) : null
     if (manual) manualIdx.add(items.length)
-    // Этап 4, теневой режим (см. date-resolver.ts) - только лог расхождений.
-    shadowCompare(
-      `dailyNews ${target}`,
-      liveSnap,
-      it.filter,
-      { kind: 'sprint', startMs: sprintWindowStart, endMs: sprintWindowEnd },
-      exactRange,
-    )
     const inheritedMs =
       !exactRange && it.entity ? (dayMap?.get(it.entity.toLowerCase()) ?? null) : null
     items.push({

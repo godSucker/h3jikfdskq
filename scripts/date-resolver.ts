@@ -1,13 +1,15 @@
-// Единый резолвер точных дат (этап 4 аудита Opus 5.5), пока в ТЕНЕВОМ режиме.
+// Единый резолвер точных дат (этап 4 аудита Opus 5.5). В БОЕВОМ режиме с
+// 2026-12-12 - используется напрямую в exactDateFor (build-announcements.ts)
+// и в detectShopForecast/detectDailyNews вместо старого pickFilterDateRange.
 //
-// Сейчас каждый потребитель берёт у kartel-снимка ОДНО окно фильтра - то, что
-// fetch-filters.py::pick_current выбрал "ближе всего к сейчас", - и отбраковывает
+// Раньше каждый потребитель брал у kartel-снимка ОДНО окно фильтра - то, что
+// fetch-filters.py::pick_current выбрал "ближе всего к сейчас", - и отбраковывал
 // его своим окном: прогноз (shopForecast/dailyNews) - спринт +-3 дня, рейды/
 // боксы/залы (exactDateFor) - "не старше 30 дней и не кончилось >3 дней назад".
 // Игра переиспользует имена фильтров, и у одного имени бывает несколько окон
 // (kartel отдаёт их все). pick_current выбирает, не зная, какое окно нужно
 // потребителю: подходящее окно (например, будущее, внутри нужного спринта)
-// теряется, неподходящее отбраковывается - отсюда класс "чужая дата" (три
+// терялось, неподходящее отбраковывалось - отсюда класс "чужая дата" (три
 // волны регрессий, LuckyBox_Research_IX и т.п.).
 //
 // resolveFilterDate() - тот же принцип выбора, что pick_current (активное сейчас,
@@ -15,11 +17,9 @@
 // ожидание потребителя. Все окна переиспользуемых имён берутся из
 // `occurrences` снимка (fetch-filters.py).
 //
-// ТЕНЕВОЙ РЕЖИМ: потребители по-прежнему используют старый результат, а
-// resolveFilterDate() считается рядом, и каждое расхождение копится и печатается
-// в конце прогона build-announcements.ts (и в summary CI). Переключение -
-// после того, как по логам будет видно, что расхождения - только ожидаемые
-// (резолвер нашёл дату там, где старый путь её терял).
+// До переключения резолвер отработал в теневом режиме (shadowCompare,
+// удалён вместе с переключением - история в git) - 0 расхождений из 466
+// сравнений на последнем прогоне перед включением.
 import type { FilterDateRange, LiveSnapshot } from './kartel-filter-dates'
 
 const DAY_MS = 86_400_000
@@ -68,66 +68,4 @@ export function resolveFilterDate(
     const [b1, b2] = score(best)
     return a1 < b1 || (a1 === b1 && a2 < b2) ? r : best
   })
-}
-
-// ---- теневой режим ----
-
-export interface ShadowDiff {
-  context: string
-  filter: string
-  current: FilterDateRange | null
-  resolved: FilterDateRange | null
-}
-
-const diffs: ShadowDiff[] = []
-let compared = 0
-
-const sameRange = (a: FilterDateRange | null, b: FilterDateRange | null) =>
-  (!a && !b) ||
-  (!!a &&
-    !!b &&
-    Date.parse(a.start) === Date.parse(b.start) &&
-    (a.end ? Date.parse(a.end) : null) === (b.end ? Date.parse(b.end) : null))
-
-// Никогда не бросает и ни на что не влияет - только копит расхождения.
-export function shadowCompare(
-  context: string,
-  snapshot: Pick<LiveSnapshot, 'filters' | 'occurrences'>,
-  name: string | null | undefined,
-  exp: DateExpectation,
-  current: FilterDateRange | null,
-): void {
-  try {
-    if (!name) return
-    compared++
-    const resolved = resolveFilterDate(snapshot, name, exp)
-    if (!sameRange(current, resolved)) diffs.push({ context, filter: name, current, resolved })
-  } catch {
-    // теневой режим не имеет права ломать прогон
-  }
-}
-
-export function shadowReport(): string {
-  const fmt = (r: FilterDateRange | null) =>
-    r ? `${r.start.slice(0, 10)}..${r.end?.slice(0, 10) ?? '?'}` : 'нет'
-  const lines = [
-    `### Резолвер дат (теневой режим): расхождений ${diffs.length} из ${compared} сравнений`,
-  ]
-  const gained = diffs.filter((d) => !d.current && d.resolved).length
-  const lost = diffs.filter((d) => d.current && !d.resolved).length
-  const changed = diffs.length - gained - lost
-  if (diffs.length) {
-    lines.push(
-      `нашёл дату, которую старый путь терял: ${gained}; выбрал другое окно: ${changed}; потерял дату: ${lost}`,
-    )
-    lines.push('| где | фильтр | сейчас | резолвер |', '|---|---|---|---|')
-    for (const d of diffs.slice(0, 60))
-      lines.push(`| ${d.context} | ${d.filter} | ${fmt(d.current)} | ${fmt(d.resolved)} |`)
-    if (diffs.length > 60) lines.push(`… и ещё ${diffs.length - 60}`)
-  }
-  return lines.join('\n')
-}
-
-export function shadowStats(): { compared: number; diffs: ShadowDiff[] } {
-  return { compared, diffs: [...diffs] }
 }

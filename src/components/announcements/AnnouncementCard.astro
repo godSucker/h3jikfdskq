@@ -307,10 +307,10 @@ const pvpHeroMutant = pvpHeroMutantId ? resolveMutantLite(pvpHeroMutantId, ctx.m
   data-announcement-id={a.id}
   data-exclude-from-all={a.category === 'bingo' ? 'true' : undefined}
 >
+  {/* Цепочка ивентовых заданий. Вид повторяет карточку цепочки на /guides
+      (таб квестов): номер этапа, условие, награды. Этапы и награды берутся
+      при рендере из event-quests.json, в announcements.json - только ссылка. */}
   {kind === 'quests' && questChain ? (
-    <!-- Цепочка ивентовых заданий. Вид повторяет карточку цепочки на /guides
-         (таб квестов): номер этапа, условие, награды. Этапы и награды берутся
-         при рендере из event-quests.json, в announcements.json - только ссылка. -->
     <div class="quest-card">
       <div class="quest-head">
         {questChain.icon && <img class="quest-icon" src={textureUrl(questChain.icon)} alt="" loading="lazy" decoding="async" />}
@@ -542,9 +542,9 @@ const pvpHeroMutant = pvpHeroMutantId ? resolveMutantLite(pvpHeroMutantId, ctx.m
       </div>
     </div>
   ) : kind === 'box' && it && box && boxOutcomes ? (
-    <!-- Некликабельна намеренно (фидбек юзера 2026-09-16) - в отличие от
-         тайла прогноза (где видно только название+цена), тут и так весь
-         дроп-лист уже развёрнут на карточке, модалка была бы дублем. -->
+    /* Некликабельна намеренно (фидбек юзера 2026-09-16) - в отличие от
+       тайла прогноза (где видно только название+цена), тут и так весь
+       дроп-лист уже развёрнут на карточке, модалка была бы дублем. */
     <div class="box-drop">
       <div class="box-drop-head">
         {box.icon && <img class="box-drop-icon" src={textureUrl(box.icon)} alt="" loading="lazy" decoding="async" />}
