@@ -16932,7 +16932,7 @@
       {
         "id": "263|Daily_news_xmas26_pvp",
         "name": "Скоро: рождественский сезон PvP",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pvp_xmas26-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pvp_xmas26-ru.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
@@ -16960,7 +16960,7 @@
       {
         "id": "263|Daily_News_Specimen_EB_14_release",
         "name": "Золотой Ботаник",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_release_shop_eb_14-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_release_shop_eb_14-en.jpg",
         "price": {
           "amount": 3200,
           "type": "hardcurrency"
