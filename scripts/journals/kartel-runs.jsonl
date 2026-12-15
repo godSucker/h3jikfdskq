@@ -479,3 +479,4 @@
 {"ts":"2026-12-15T07:01:59.276Z","fetch":"success","status":"full","requested":4555,"returned":296,"failed":[],"horizonDays":2.1,"promoActive":9}
 {"ts":"2026-12-15T08:02:28.409Z","fetch":"success","status":"full","requested":4555,"returned":296,"failed":[],"horizonDays":2.1,"promoActive":9}
 {"ts":"2026-12-15T09:03:19.594Z","fetch":"success","status":"full","requested":4555,"returned":296,"failed":[],"horizonDays":2,"promoActive":9}
+{"ts":"2026-12-15T10:11:54.573Z","fetch":"success","status":"full","requested":4555,"returned":296,"failed":[],"horizonDays":2,"promoActive":9}
