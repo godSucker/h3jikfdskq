@@ -16932,7 +16932,7 @@
       {
         "id": "263|Daily_news_xmas26_pvp",
         "name": "Скоро: рождественский сезон PvP",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pvp_xmas26-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pvp_xmas26-ru.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
@@ -16960,7 +16960,7 @@
       {
         "id": "263|Daily_News_Specimen_EB_14_release",
         "name": "Золотой Ботаник",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_release_shop_eb_14-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_release_shop_eb_14-en.jpg",
         "price": {
           "amount": 3200,
           "type": "hardcurrency"
@@ -20579,5 +20579,69 @@
     ],
     "link": "/announcements",
     "sprintKey": "264"
+  },
+  {
+    "id": "pvp-1797318182313-0",
+    "date": "2026-12-15T07:02:13.383Z",
+    "category": "pvp",
+    "title": "Сезон PvP 356",
+    "items": [
+      {
+        "id": "pvp-356",
+        "name": "Сезон PvP 356",
+        "pvpSeason": 356,
+        "exactDateLabel": "29 декабря",
+        "exactDateStart": "2026-12-15T07:02:03.367626+00:00",
+        "exactDateEnd": "2026-12-29T06:59:57.254252+00:00",
+        "pvpRewardTiers": [
+          {
+            "tier": 1,
+            "items": [
+              {
+                "amount": 5,
+                "id": "Material_Jackpot_Token"
+              }
+            ]
+          },
+          {
+            "tier": 2,
+            "items": [
+              {
+                "amount": 5,
+                "id": "Material_Event_Token"
+              }
+            ]
+          },
+          {
+            "tier": 3,
+            "items": [
+              {
+                "amount": 1,
+                "id": "Material_Gacha_Token"
+              }
+            ]
+          },
+          {
+            "tier": 4,
+            "items": [
+              {
+                "amount": 1000,
+                "id": "hardcurrency"
+              }
+            ]
+          },
+          {
+            "tier": 5,
+            "items": [
+              {
+                "amount": 1,
+                "id": "Specimen_BD_11"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "link": "/guides#pvp-seasons"
   }
 ]

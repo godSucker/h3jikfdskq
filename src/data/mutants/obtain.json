@@ -14901,6 +14901,10 @@
     {
       "type": "pvp",
       "where": "PVP: Сезон 355"
+    },
+    {
+      "type": "pvp",
+      "where": "PVP: Сезон 356"
     }
   ],
   "specimen_bd_12": [
