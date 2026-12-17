@@ -14993,7 +14993,9 @@
     },
     "bingo": [
       "research_3",
-      "legend"
+      "legend",
+      "2026_events",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -15650,7 +15652,8 @@
     "bingo": [
       "2025_events",
       "research_3",
-      "event_xmas2025"
+      "event_xmas2025",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -15879,7 +15882,8 @@
     "bingo": [
       "research_3",
       "event_xmas2018",
-      "event_xmas2019"
+      "event_xmas2019",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -23627,7 +23631,9 @@
       "special": 1
     },
     "bingo": [
-      "research_5"
+      "research_5",
+      "2026_events",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -24999,7 +25005,8 @@
       "event_xmas2017",
       "event_xmas2018",
       "event_xmas2019",
-      "event_xmas2020"
+      "event_xmas2020",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -27366,7 +27373,8 @@
       "event_xmas2017",
       "event_xmas2019",
       "event_xmas2020",
-      "event_xmas2024"
+      "event_xmas2024",
+      "xmas2026"
     ],
     "chance": 0,
     "bank": 42,
@@ -33614,7 +33622,8 @@
       "research_8",
       "event_xmas2016",
       "event_xmas2017",
-      "event_xmas2021"
+      "event_xmas2021",
+      "xmas2026"
     ],
     "chance": 0,
     "bank": 42,
@@ -34536,7 +34545,8 @@
     "bingo": [
       "research_8",
       "event_xmas2019",
-      "event_xmas2025"
+      "event_xmas2025",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -35834,7 +35844,8 @@
       "2025_skins",
       "2025_events",
       "research_8",
-      "event_xmas2025"
+      "event_xmas2025",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -36174,7 +36185,9 @@
       "special": 1
     },
     "bingo": [
-      "research_8"
+      "research_8",
+      "2026_events",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -36410,7 +36423,8 @@
       "event_2022",
       "event_xmas2022",
       "event_xmas2023",
-      "event_xmas2025"
+      "event_xmas2025",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -38546,7 +38560,8 @@
     "bingo": [
       "research_9",
       "event_xmas2023",
-      "event_xmas2025"
+      "event_xmas2025",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -39758,7 +39773,8 @@
       "research_9",
       "event_2019",
       "event_xmas2019",
-      "event_xmas2025"
+      "event_xmas2025",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -40994,7 +41010,8 @@
       "event_xmas2017",
       "event_xmas2018",
       "event_xmas2019",
-      "event_xmas2021"
+      "event_xmas2021",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -42986,7 +43003,8 @@
       "event_xmas2021",
       "event_xmas2022",
       "event_xmas2024",
-      "event_xmas2025"
+      "event_xmas2025",
+      "xmas2026"
     ],
     "chance": 0,
     "bank": 42,
@@ -43103,7 +43121,8 @@
       "2025_skins",
       "2025_events",
       "research_10",
-      "event_xmas2025"
+      "event_xmas2025",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -43623,7 +43642,8 @@
     "bingo": [
       "research_10",
       "event_xmas2024",
-      "event_xmas2025"
+      "event_xmas2025",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -45025,7 +45045,9 @@
     },
     "bingo": [
       "research_10",
-      "2026_skins"
+      "2026_skins",
+      "2026_events",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -45913,7 +45935,8 @@
       "event_xmas2020",
       "event_xmas2022",
       "event_xmas2023",
-      "event_xmas2024"
+      "event_xmas2024",
+      "xmas2026"
     ],
     "chance": 0,
     "bank": 42,
@@ -48827,7 +48850,9 @@
       "special": 1
     },
     "bingo": [
-      "research_11"
+      "research_11",
+      "2026_events",
+      "xmas2026"
     ],
     "chance": 20,
     "bank": 42,
@@ -48919,7 +48944,8 @@
       "event_xmas2022",
       "event_xmas2023",
       "event_xmas2024",
-      "event_xmas2025"
+      "event_xmas2025",
+      "xmas2026"
     ],
     "chance": 0,
     "bank": 42,
@@ -52815,7 +52841,8 @@
       "event_xmas2022",
       "event_xmas2023",
       "event_xmas2024",
-      "event_xmas2025"
+      "event_xmas2025",
+      "xmas2026"
     ],
     "chance": 0,
     "bank": 42,
@@ -58094,7 +58121,8 @@
     "bingo": [
       "event_2024",
       "event_xmas2024",
-      "event_xmas2025"
+      "event_xmas2025",
+      "xmas2026"
     ],
     "chance": 0,
     "bank": 42,
@@ -58720,7 +58748,8 @@
     "bingo": [
       "2025_mutants",
       "2025_events",
-      "event_xmas2025"
+      "event_xmas2025",
+      "xmas2026"
     ],
     "chance": 0,
     "bank": 84,

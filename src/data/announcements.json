@@ -16916,7 +16916,7 @@
       {
         "id": "263|Shop_stars_road_xmas26",
         "name": "Звездное предложение",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_winter_stars-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_winter_stars-en.jpg",
         "price": {
           "amount": 250,
           "type": "hardcurrency"
@@ -16932,7 +16932,7 @@
       {
         "id": "263|Daily_news_xmas26_pvp",
         "name": "Скоро: рождественский сезон PvP",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pvp_xmas26-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pvp_xmas26-ru.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
@@ -20038,6 +20038,544 @@
           }
         ],
         "packRewards": []
+      },
+      {
+        "id": "264|bundle_bank_xmas26_mutants_t5",
+        "name": "Праздничное предложение «Новичок»",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/bank_xmas26_mutants_t5.png",
+        "price": {
+          "amount": 4.99,
+          "type": "usd"
+        },
+        "ribbon": "new",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_CF_07"
+          }
+        ],
+        "packRewards": [
+          {
+            "name": "gold",
+            "type": "hardcurrency",
+            "amount": 600
+          },
+          {
+            "name": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 50
+          }
+        ]
+      },
+      {
+        "id": "264|bundle_bank_xmas26_mutants_t4",
+        "name": "Праздничное предложение «Новичок»",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/bank_xmas26_mutants_t4.png",
+        "price": {
+          "amount": 9.99,
+          "type": "usd"
+        },
+        "ribbon": "new",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_AB_09"
+          }
+        ],
+        "packRewards": [
+          {
+            "name": "gold",
+            "type": "hardcurrency",
+            "amount": 1300
+          },
+          {
+            "name": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "id": "264|bundle_bank_xmas26_mutants_t3",
+        "name": "Праздничное предложение «Ветеран»",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/bank_xmas26_mutants_t3.png",
+        "price": {
+          "amount": 24.99,
+          "type": "usd"
+        },
+        "ribbon": "new",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_CC_11"
+          }
+        ],
+        "packRewards": [
+          {
+            "name": "gold",
+            "type": "hardcurrency",
+            "amount": 3400
+          },
+          {
+            "name": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 250
+          }
+        ]
+      },
+      {
+        "id": "264|bundle_bank_xmas26_mutants_t2",
+        "name": "Праздничное предложение «Ветеран»",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/bank_xmas26_mutants_t2.png",
+        "price": {
+          "amount": 49.99,
+          "type": "usd"
+        },
+        "ribbon": "new",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_FA_13"
+          }
+        ],
+        "packRewards": [
+          {
+            "name": "gold",
+            "type": "hardcurrency",
+            "amount": 7000
+          },
+          {
+            "name": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 500
+          }
+        ]
+      },
+      {
+        "id": "264|bundle_bank_xmas26_mutants_t1",
+        "name": "Праздничное предложение «Престиж»",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/bank_xmas26_mutants_t1.png",
+        "price": {
+          "amount": 99.99,
+          "type": "usd"
+        },
+        "ribbon": "new",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_FF_14"
+          }
+        ],
+        "packRewards": [
+          {
+            "name": "gold",
+            "type": "hardcurrency",
+            "amount": 17000
+          },
+          {
+            "name": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 1000
+          }
+        ]
+      },
+      {
+        "id": "264|bundle_bank_xmas26_special_t5",
+        "name": "Специальное предложение «Новичок»",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/bank_xmas26_special_t5.png",
+        "price": {
+          "amount": 4.99,
+          "type": "usd"
+        },
+        "ribbon": "new",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_DF_13"
+          }
+        ],
+        "packRewards": [
+          {
+            "name": "gold",
+            "type": "hardcurrency",
+            "amount": 600
+          }
+        ]
+      },
+      {
+        "id": "264|bundle_bank_xmas26_special_t4",
+        "name": "Специальное предложение",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/bank_xmas26_special_t4.png",
+        "price": {
+          "amount": 9.99,
+          "type": "usd"
+        },
+        "ribbon": "new",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_ED_99"
+          }
+        ],
+        "packRewards": [
+          {
+            "name": "gold",
+            "type": "hardcurrency",
+            "amount": 1200
+          }
+        ]
+      },
+      {
+        "id": "264|bundle_bank_xmas26_special_t3",
+        "name": "Специальное предложение",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/bank_xmas26_special_t3.png",
+        "price": {
+          "amount": 24.99,
+          "type": "usd"
+        },
+        "ribbon": "new",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_FE_12"
+          }
+        ],
+        "packRewards": [
+          {
+            "name": "gold",
+            "type": "hardcurrency",
+            "amount": 3300
+          }
+        ]
+      },
+      {
+        "id": "264|bundle_bank_xmas26_special_t2",
+        "name": "Специальное предложение «Ветеран»",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/bank_xmas26_special_t2.png",
+        "price": {
+          "amount": 49.99,
+          "type": "usd"
+        },
+        "ribbon": "new",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_AE_10"
+          }
+        ],
+        "packRewards": [
+          {
+            "name": "gold",
+            "type": "hardcurrency",
+            "amount": 7500
+          }
+        ]
+      },
+      {
+        "id": "264|bundle_bank_xmas26_special_t1",
+        "name": "Специальное предложение «Престиж»",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/bank_xmas26_special_t1.png",
+        "price": {
+          "amount": 99.99,
+          "type": "usd"
+        },
+        "ribbon": "new",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_FC_99"
+          }
+        ],
+        "packRewards": [
+          {
+            "name": "gold",
+            "type": "hardcurrency",
+            "amount": 17000
+          }
+        ]
+      },
+      {
+        "id": "264|Mystery_Xmas26_2",
+        "name": "Арктическая коробка-сюрприз",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/mystery_xmas26_2.png",
+        "price": {
+          "amount": 1000,
+          "type": "hardcurrency"
+        },
+        "ribbon": "seasonal",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_EA_09",
+            "star": "gold",
+            "skin": "xmas26"
+          },
+          {
+            "id": "Specimen_FD_11",
+            "star": "gold",
+            "skin": "xmas26"
+          },
+          {
+            "id": "Specimen_DC_11",
+            "star": "gold",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_BD_09",
+            "star": "gold",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_FB_10",
+            "star": "gold",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_DF_05",
+            "star": "gold",
+            "skin": "winter"
+          }
+        ],
+        "packRewards": [
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          },
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          },
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          },
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "id": "264|Mystery_Xmas26_1",
+        "name": "Арктическая коробка-сюрприз",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/mystery_xmas26_1.png",
+        "price": {
+          "amount": 1000,
+          "type": "hardcurrency"
+        },
+        "ribbon": "seasonal",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_FD_11",
+            "star": "gold",
+            "skin": "xmas26"
+          },
+          {
+            "id": "Specimen_DD_04",
+            "star": "gold",
+            "skin": "xmas25"
+          },
+          {
+            "id": "Specimen_DE_03",
+            "star": "gold",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_CD_11",
+            "star": "gold",
+            "skin": "xmas25"
+          },
+          {
+            "id": "Specimen_DC_06",
+            "star": "gold",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_FC_01",
+            "star": "gold",
+            "skin": "winter"
+          }
+        ],
+        "packRewards": [
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          },
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          },
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          },
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          },
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "id": "264|Pack_Xmas26_1",
+        "name": "Праздничный специальный набор",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/pack_xmas26_1.png",
+        "price": {
+          "amount": 3500,
+          "type": "hardcurrency"
+        },
+        "ribbon": "seasonal",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_AB_06",
+            "star": "gold",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_EC_09",
+            "star": "gold",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_C_03"
+          }
+        ],
+        "packRewards": []
+      },
+      {
+        "id": "264|Pack_Xmas26_2",
+        "name": "Праздничный специальный набор",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/pack_xmas26_2.png",
+        "price": {
+          "amount": 3500,
+          "type": "hardcurrency"
+        },
+        "ribbon": "seasonal",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_AB_08",
+            "star": "gold",
+            "skin": "xmas25"
+          },
+          {
+            "id": "Specimen_FB_06",
+            "star": "gold",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_EC_04"
+          }
+        ],
+        "packRewards": []
+      },
+      {
+        "id": "264|Pack_Xmas26_3",
+        "name": "Праздничный специальный набор",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/pack_xmas26_3.png",
+        "price": {
+          "amount": 3500,
+          "type": "hardcurrency"
+        },
+        "ribbon": "seasonal",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_DF_04",
+            "star": "gold",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_DE_08",
+            "star": "gold",
+            "skin": "winter"
+          },
+          {
+            "id": "Specimen_F_03"
+          }
+        ],
+        "packRewards": []
+      },
+      {
+        "id": "264|Specimen_FD_12_Arctic",
+        "name": "Арктический золотой Симург",
+        "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/specimen_fd_12_xmas26.png",
+        "price": {
+          "amount": 2200,
+          "type": "hardcurrency"
+        },
+        "ribbon": "limited",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "featuredMutant": null,
+        "packMutants": [
+          {
+            "id": "Specimen_FD_12",
+            "star": "gold",
+            "skin": "xmas26"
+          }
+        ],
+        "packRewards": []
       }
     ],
     "link": "/materials",
@@ -20397,7 +20935,7 @@
       {
         "id": "264|Shop_LuckyBox_Zoo_Elite",
         "name": "элитный контейнер «зооморфа»",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_mystery_elite_zoo-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_mystery_elite_zoo-en.jpg",
         "price": {
           "amount": 700,
           "type": "hardcurrency"
@@ -20575,6 +21113,119 @@
         "exactDateEnd": "2027-01-02T10:00:00.000Z",
         "exactDateApprox": false,
         "exactDateSource": "rule"
+      },
+      {
+        "id": "264|Shop_Mystery_Xmas26_2",
+        "name": "Арктическая коробка-сюрприз",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_mystery_xmas26_1-ru.jpg",
+        "price": {
+          "amount": 1000,
+          "type": "hardcurrency"
+        },
+        "ribbon": "seasonal",
+        "discountPercent": null,
+        "exactDateLabel": "≈ 3 — 5 января",
+        "exactDateStart": "2027-01-04T10:00:00.000Z",
+        "exactDateEnd": null,
+        "exactDateApprox": true,
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "neighbor"
+      },
+      {
+        "id": "264|Shop_Mystery_Xmas26_1",
+        "name": "Арктическая коробка-сюрприз",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_mystery_xmas26_1-ru.jpg",
+        "price": {
+          "amount": 1000,
+          "type": "hardcurrency"
+        },
+        "ribbon": "seasonal",
+        "discountPercent": null,
+        "exactDateLabel": "≈ 3 — 5 января",
+        "exactDateStart": "2027-01-04T10:00:00.000Z",
+        "exactDateEnd": null,
+        "exactDateApprox": true,
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "neighbor"
+      },
+      {
+        "id": "264|PayWall_xmas26_mutants",
+        "name": "Paywall Xmas26 Mutants",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_bank_xmas26_mutants-ru.jpg",
+        "price": null,
+        "ribbon": null,
+        "discountPercent": null,
+        "exactDateLabel": "≈ 3 — 5 января",
+        "exactDateStart": "2027-01-04T10:00:00.000Z",
+        "exactDateEnd": null,
+        "exactDateApprox": true,
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "neighbor"
+      },
+      {
+        "id": "264|PayWall_xmas26_special",
+        "name": "Paywall Xmas26 Special",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_bank_xmas26_special-ru.jpg",
+        "price": null,
+        "ribbon": null,
+        "discountPercent": null,
+        "exactDateLabel": "≈ 3 — 5 января",
+        "exactDateStart": "2027-01-04T10:00:00.000Z",
+        "exactDateEnd": null,
+        "exactDateApprox": true,
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "neighbor"
+      },
+      {
+        "id": "264|Shop_Pack_Xmas26_3",
+        "name": "Праздничный специальный набор",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pack_xmas26_3-ru.jpg",
+        "price": {
+          "amount": 3500,
+          "type": "hardcurrency"
+        },
+        "ribbon": "seasonal",
+        "discountPercent": null,
+        "exactDateLabel": "≈ 3 — 5 января",
+        "exactDateStart": "2027-01-04T10:00:00.000Z",
+        "exactDateEnd": null,
+        "exactDateApprox": true,
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "neighbor"
+      },
+      {
+        "id": "264|Shop_Pack_Xmas26_2",
+        "name": "Праздничный специальный набор",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pack_xmas26_2-ru.jpg",
+        "price": {
+          "amount": 3500,
+          "type": "hardcurrency"
+        },
+        "ribbon": "seasonal",
+        "discountPercent": null,
+        "exactDateLabel": "≈ 3 — 5 января",
+        "exactDateStart": "2027-01-04T10:00:00.000Z",
+        "exactDateEnd": null,
+        "exactDateApprox": true,
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "neighbor"
+      },
+      {
+        "id": "264|Shop_Pack_Xmas26_1",
+        "name": "Праздничный специальный набор",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pack_xmas26_1-ru.jpg",
+        "price": {
+          "amount": 3500,
+          "type": "hardcurrency"
+        },
+        "ribbon": "seasonal",
+        "discountPercent": null,
+        "exactDateLabel": "≈ 3 — 5 января",
+        "exactDateStart": "2027-01-04T10:00:00.000Z",
+        "exactDateEnd": null,
+        "exactDateApprox": true,
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "neighbor"
       }
     ],
     "link": "/announcements",
@@ -20643,5 +21294,181 @@
       }
     ],
     "link": "/guides#pvp-seasons"
+  },
+  {
+    "id": "bingo-1797502423370-0",
+    "date": "2026-12-17T10:13:43.346Z",
+    "category": "bingo",
+    "title": "Ивенты 2026: добавлен(ы) Симург, Капитан Горн, Боевая жаба, Иши-но-Оками, Трицератанк",
+    "items": [
+      {
+        "id": "2026_events",
+        "name": "Ивенты 2026: добавлен(ы) Симург, Капитан Горн, Боевая жаба, Иши-но-Оками, Трицератанк",
+        "image": null,
+        "addedNames": [
+          "Симург",
+          "Капитан Горн",
+          "Боевая жаба",
+          "Иши-но-Оками",
+          "Трицератанк"
+        ],
+        "addedSpecimenIds": [
+          "specimen_fd_12",
+          "specimen_ea_09",
+          "specimen_cd_04",
+          "specimen_fd_11",
+          "specimen_da_06"
+        ]
+      }
+    ],
+    "link": "/bingo"
+  },
+  {
+    "id": "bingo-1797502423370-1",
+    "date": "2026-12-17T10:13:43.346Z",
+    "category": "bingo",
+    "title": "Xmas2026",
+    "items": [
+      {
+        "id": "xmas2026",
+        "name": "Xmas2026",
+        "image": null
+      }
+    ],
+    "link": "/bingo"
+  },
+  {
+    "id": "box-1797502425035-0",
+    "date": "2026-12-17T10:13:43.346Z",
+    "category": "box",
+    "title": "Арктическая коробка-сюрприз",
+    "items": [
+      {
+        "id": "Mystery_Xmas26_1",
+        "name": "Арктическая коробка-сюрприз",
+        "image": "/boxes/mystery_xmas26_1.png",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null
+      }
+    ],
+    "link": "/boxes"
+  },
+  {
+    "id": "box-1797502425035-1",
+    "date": "2026-12-17T10:13:43.346Z",
+    "category": "box",
+    "title": "Арктическая коробка-сюрприз",
+    "items": [
+      {
+        "id": "Mystery_Xmas26_2",
+        "name": "Арктическая коробка-сюрприз",
+        "image": "/boxes/mystery_xmas26_2.png",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null
+      }
+    ],
+    "link": "/boxes"
+  },
+  {
+    "id": "exchange-1797502425323",
+    "date": "2026-12-17T10:13:43.346Z",
+    "category": "exchange",
+    "title": "Обновление зала обмена: 3",
+    "items": [
+      {
+        "id": "jackpot|READY_11|specimen_bd_10",
+        "name": "Гнильена",
+        "image": "textures_by_mutant/bd_10/specimen_bd_10_normal.webp",
+        "hall": "jackpot",
+        "specimenId": "specimen_bd_10",
+        "cost": {
+          "id": "Material_Xmas26_Token",
+          "amount": 1200,
+          "name": "Арктический жетон",
+          "image": "/materials/Material_Xmas26_Token.png"
+        },
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "exactDateOpenEnd": false,
+        "star": "gold",
+        "skin": "winter"
+      },
+      {
+        "id": "jackpot|READY_12|specimen_dd_09",
+        "name": "Мистер Тигр",
+        "image": "textures_by_mutant/dd_09/specimen_dd_09_normal.webp",
+        "hall": "jackpot",
+        "specimenId": "specimen_dd_09",
+        "cost": {
+          "id": "Material_Xmas26_Token",
+          "amount": 1200,
+          "name": "Арктический жетон",
+          "image": "/materials/Material_Xmas26_Token.png"
+        },
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "exactDateOpenEnd": false,
+        "star": "gold",
+        "skin": "xmas25"
+      },
+      {
+        "id": "jackpot|READY_13|specimen_da_06",
+        "name": "Трицератанк",
+        "image": "textures_by_mutant/da_06/specimen_da_06_normal.webp",
+        "hall": "jackpot",
+        "specimenId": "specimen_da_06",
+        "cost": {
+          "id": "Material_Xmas26_Token",
+          "amount": 1500,
+          "name": "Арктический жетон",
+          "image": "/materials/Material_Xmas26_Token.png"
+        },
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
+        "exactDateOpenEnd": false,
+        "star": "gold",
+        "skin": "xmas26"
+      }
+    ],
+    "link": "/mutants"
+  },
+  {
+    "id": "eventQuests-1797502456409-0",
+    "date": "2026-12-17T10:13:43.346Z",
+    "category": "eventQuests",
+    "title": "Рождество 2026, часть 1",
+    "items": [
+      {
+        "id": "filter_dungeon_xmas26_1",
+        "name": "Рождество 2026, часть 1",
+        "image": "https://s-ak.kobojo.com/mutants/assets/mobile/icon-quest/quest_xmas26.png",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null
+      }
+    ],
+    "link": "/guides#quests"
+  },
+  {
+    "id": "eventQuests-1797502456409-1",
+    "date": "2026-12-17T10:13:43.346Z",
+    "category": "eventQuests",
+    "title": "Рождество 2026",
+    "items": [
+      {
+        "id": "filter_test_xmas26",
+        "name": "Рождество 2026",
+        "image": "https://s-ak.kobojo.com/mutants/assets/mobile/icon-quest/quest_xmas26.png",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null
+      }
+    ],
+    "link": "/guides#quests"
   }
 ]

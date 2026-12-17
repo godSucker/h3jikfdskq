@@ -14688,6 +14688,12 @@
     {
       "type": "roulette",
       "where": "Рулетка «Mutants Madness»"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Арктическая коробка-сюрприз (3★, скин «winter»)",
+      "icon": "/boxes/mystery_xmas26_2.png",
+      "itemId": "Mystery_Xmas26_2"
     }
   ],
   "specimen_bd_10": [
@@ -23654,6 +23660,12 @@
     {
       "type": "jackpot_hall",
       "where": "Зал обмена — 250 жетонов джекпота"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Арктическая коробка-сюрприз (3★, скин «xmas25»)",
+      "icon": "/boxes/mystery_xmas26_1.png",
+      "itemId": "Mystery_Xmas26_1"
     }
   ],
   "specimen_cd_12": [
@@ -31007,6 +31019,12 @@
     {
       "type": "roulette",
       "where": "Рулетка «Mutants Madness»"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Арктическая коробка-сюрприз (3★, скин «winter»)",
+      "icon": "/boxes/mystery_xmas26_1.png",
+      "itemId": "Mystery_Xmas26_1"
     }
   ],
   "specimen_dc_07": [
@@ -31567,6 +31585,12 @@
     {
       "type": "pvp",
       "where": "PVP: Сезон 343"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Арктическая коробка-сюрприз (3★, скин «winter»)",
+      "icon": "/boxes/mystery_xmas26_2.png",
+      "itemId": "Mystery_Xmas26_2"
     }
   ],
   "specimen_dc_13": [
@@ -32173,6 +32197,12 @@
     {
       "type": "roulette",
       "where": "Рулетка «Mutants Madness»"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Арктическая коробка-сюрприз (3★, скин «xmas25»)",
+      "icon": "/boxes/mystery_xmas26_1.png",
+      "itemId": "Mystery_Xmas26_1"
     }
   ],
   "specimen_dd_05": [
@@ -33533,6 +33563,12 @@
     {
       "type": "pvp",
       "where": "PVP: Сезон 78"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Арктическая коробка-сюрприз (3★, скин «winter»)",
+      "icon": "/boxes/mystery_xmas26_1.png",
+      "itemId": "Mystery_Xmas26_1"
     }
   ],
   "specimen_de_04": [
@@ -35724,6 +35760,12 @@
     {
       "type": "roulette",
       "where": "Рулетка «Mutants Madness»"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Арктическая коробка-сюрприз (3★, скин «winter»)",
+      "icon": "/boxes/mystery_xmas26_2.png",
+      "itemId": "Mystery_Xmas26_2"
     }
   ],
   "specimen_df_06": [
@@ -38317,6 +38359,12 @@
       "type": "event_hall",
       "where": "Зал обмена — 40 жетонов ивента",
       "icon": "/materials/Material_Event_Token.png"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Арктическая коробка-сюрприз (3★, скин «xmas26»)",
+      "icon": "/boxes/mystery_xmas26_2.png",
+      "itemId": "Mystery_Xmas26_2"
     }
   ],
   "specimen_ea_10": [
@@ -49675,6 +49723,12 @@
     {
       "type": "pvp",
       "where": "PVP: Сезон 285"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Арктическая коробка-сюрприз (3★, скин «winter»)",
+      "icon": "/boxes/mystery_xmas26_2.png",
+      "itemId": "Mystery_Xmas26_2"
     }
   ],
   "specimen_fb_11": [
@@ -49882,6 +49936,12 @@
     {
       "type": "breeding",
       "where": "Скрещивание — можно вывести"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Арктическая коробка-сюрприз (3★, скин «winter»)",
+      "icon": "/boxes/mystery_xmas26_1.png",
+      "itemId": "Mystery_Xmas26_1"
     }
   ],
   "specimen_fc_02": [
@@ -51844,6 +51904,18 @@
     {
       "type": "pvp",
       "where": "PVP: Сезон 313"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Арктическая коробка-сюрприз (3★, скин «xmas26»)",
+      "icon": "/boxes/mystery_xmas26_1.png",
+      "itemId": "Mystery_Xmas26_1"
+    },
+    {
+      "type": "box",
+      "where": "Мистери-бокс: Арктическая коробка-сюрприз (3★, скин «xmas26»)",
+      "icon": "/boxes/mystery_xmas26_2.png",
+      "itemId": "Mystery_Xmas26_2"
     }
   ],
   "specimen_fd_12": [

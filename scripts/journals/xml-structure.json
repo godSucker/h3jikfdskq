@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "capturedAt": "2026-12-10T12:03:17.854Z",
+  "capturedAt": "2026-12-17T10:13:29.972Z",
   "shopitems": {
     "259": [
       [
@@ -962,6 +962,70 @@
     ],
     "264": [
       [
+        "bundle_bank_xmas26_mutants_t5",
+        "Shop_bundle_bank_xmas26_mutants"
+      ],
+      [
+        "bundle_bank_xmas26_mutants_t4",
+        "Shop_bundle_bank_xmas26_mutants"
+      ],
+      [
+        "bundle_bank_xmas26_mutants_t3",
+        "Shop_bundle_bank_xmas26_mutants"
+      ],
+      [
+        "bundle_bank_xmas26_mutants_t2",
+        "Shop_bundle_bank_xmas26_mutants"
+      ],
+      [
+        "bundle_bank_xmas26_mutants_t1",
+        "Shop_bundle_bank_xmas26_mutants"
+      ],
+      [
+        "bundle_bank_xmas26_special_t5",
+        "Shop_bank_xmas26_special"
+      ],
+      [
+        "bundle_bank_xmas26_special_t4",
+        "Shop_bank_xmas26_special"
+      ],
+      [
+        "bundle_bank_xmas26_special_t3",
+        "Shop_bank_xmas26_special"
+      ],
+      [
+        "bundle_bank_xmas26_special_t2",
+        "Shop_bank_xmas26_special"
+      ],
+      [
+        "bundle_bank_xmas26_special_t1",
+        "Shop_bank_xmas26_special"
+      ],
+      [
+        "Mystery_Xmas26_2",
+        null
+      ],
+      [
+        "Mystery_Xmas26_1",
+        null
+      ],
+      [
+        "Pack_Xmas26_1",
+        null
+      ],
+      [
+        "Pack_Xmas26_2",
+        null
+      ],
+      [
+        "Pack_Xmas26_3",
+        null
+      ],
+      [
+        "Specimen_FD_12_Arctic",
+        null
+      ],
+      [
         "Specimen_AF_03",
         null
       ],
@@ -1657,6 +1721,41 @@
         "news_xmas26_pt1"
       ],
       [
+        "Shop_Mystery_Xmas26_2",
+        "Mystery_Xmas26_2",
+        "news_mystery_xmas26_1"
+      ],
+      [
+        "Shop_Mystery_Xmas26_1",
+        "Mystery_Xmas26_1",
+        "news_mystery_xmas26_1"
+      ],
+      [
+        "PayWall_xmas26_mutants",
+        null,
+        "news_bank_xmas26_mutants"
+      ],
+      [
+        "PayWall_xmas26_special",
+        null,
+        "news_bank_xmas26_special"
+      ],
+      [
+        "Shop_Pack_Xmas26_3",
+        "Pack_Xmas26_3",
+        "news_pack_xmas26_3"
+      ],
+      [
+        "Shop_Pack_Xmas26_2",
+        "Pack_Xmas26_2",
+        "news_pack_xmas26_2"
+      ],
+      [
+        "Shop_Pack_Xmas26_1",
+        "Pack_Xmas26_1",
+        "news_pack_xmas26_1"
+      ],
+      [
         "Bingo_morphology_xmas26",
         null,
         "news_bingo_xmas26"
@@ -1819,6 +1918,10 @@
     ]
   },
   "dailyPool": [
+    [
+      "Specimen_FD_12_Arctic",
+      null
+    ],
     [
       "Specimen_AF_03",
       null

@@ -1,1 +1,81 @@
-[]
+[
+  {
+    "id": "bingo-1797502423370-0",
+    "category": "bingo",
+    "title": "Ивенты 2026: добавлен(ы) Симург, Капитан Горн, Боевая жаба, Иши-но-Оками, Трицератанк",
+    "itemIds": [
+      "2026_events"
+    ],
+    "createdAt": "2026-12-17T10:14:16.421Z",
+    "attempts": 0,
+    "date": "2026-12-17T10:13:43.346Z"
+  },
+  {
+    "id": "bingo-1797502423370-1",
+    "category": "bingo",
+    "title": "Xmas2026",
+    "itemIds": [
+      "xmas2026"
+    ],
+    "createdAt": "2026-12-17T10:14:16.421Z",
+    "attempts": 0,
+    "date": "2026-12-17T10:13:43.346Z"
+  },
+  {
+    "id": "box-1797502425035-0",
+    "category": "box",
+    "title": "Арктическая коробка-сюрприз",
+    "itemIds": [
+      "Mystery_Xmas26_1"
+    ],
+    "createdAt": "2026-12-17T10:14:16.421Z",
+    "attempts": 0,
+    "date": "2026-12-17T10:13:43.346Z"
+  },
+  {
+    "id": "box-1797502425035-1",
+    "category": "box",
+    "title": "Арктическая коробка-сюрприз",
+    "itemIds": [
+      "Mystery_Xmas26_2"
+    ],
+    "createdAt": "2026-12-17T10:14:16.421Z",
+    "attempts": 0,
+    "date": "2026-12-17T10:13:43.346Z"
+  },
+  {
+    "id": "exchange-1797502425323",
+    "category": "exchange",
+    "title": "Обновление зала обмена: 3",
+    "itemIds": [
+      "jackpot|READY_11|specimen_bd_10",
+      "jackpot|READY_12|specimen_dd_09",
+      "jackpot|READY_13|specimen_da_06"
+    ],
+    "createdAt": "2026-12-17T10:14:16.421Z",
+    "attempts": 0,
+    "date": "2026-12-17T10:13:43.346Z"
+  },
+  {
+    "id": "eventQuests-1797502456409-0",
+    "category": "eventQuests",
+    "title": "Рождество 2026, часть 1",
+    "itemIds": [
+      "filter_dungeon_xmas26_1"
+    ],
+    "createdAt": "2026-12-17T10:14:16.421Z",
+    "attempts": 0,
+    "date": "2026-12-17T10:13:43.346Z"
+  },
+  {
+    "id": "eventQuests-1797502456409-1",
+    "category": "eventQuests",
+    "title": "Рождество 2026",
+    "itemIds": [
+      "filter_test_xmas26"
+    ],
+    "createdAt": "2026-12-17T10:14:16.421Z",
+    "attempts": 0,
+    "date": "2026-12-17T10:13:43.346Z"
+  }
+]

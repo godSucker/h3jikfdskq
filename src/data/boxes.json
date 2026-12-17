@@ -80063,5 +80063,227 @@
         "rewards": []
       }
     ]
+  },
+  {
+    "itemId": "Mystery_Xmas26_1",
+    "icon": "/boxes/mystery_xmas26_1.png",
+    "category": "Мистери-бокс",
+    "name": "Арктическая коробка-сюрприз",
+    "price": {
+      "amount": 1000,
+      "type": "hardcurrency"
+    },
+    "groups": [
+      {
+        "chance": 16.666666666666664,
+        "mutants": [
+          {
+            "id": "specimen_fd_11",
+            "name": "Иши-но-Оками",
+            "tier": "золото",
+            "skin": "xmas26"
+          }
+        ],
+        "rewards": []
+      },
+      {
+        "chance": 16.666666666666664,
+        "mutants": [
+          {
+            "id": "specimen_dd_04",
+            "name": "Кернунн",
+            "tier": "золото",
+            "skin": "xmas25"
+          }
+        ],
+        "rewards": [
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "chance": 16.666666666666664,
+        "mutants": [
+          {
+            "id": "specimen_de_03",
+            "name": "Панголин",
+            "tier": "золото",
+            "skin": "winter"
+          }
+        ],
+        "rewards": [
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "chance": 16.666666666666664,
+        "mutants": [
+          {
+            "id": "specimen_cd_11",
+            "name": "Сэр Банног",
+            "tier": "золото",
+            "skin": "xmas25"
+          }
+        ],
+        "rewards": [
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "chance": 16.666666666666664,
+        "mutants": [
+          {
+            "id": "specimen_dc_06",
+            "name": "Бабка-волчанка",
+            "tier": "золото",
+            "skin": "winter"
+          }
+        ],
+        "rewards": [
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "chance": 16.666666666666664,
+        "mutants": [
+          {
+            "id": "specimen_fc_01",
+            "name": "Гэндолфус",
+            "tier": "золото",
+            "skin": "winter"
+          }
+        ],
+        "rewards": [
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "Mystery_Xmas26_2",
+    "icon": "/boxes/mystery_xmas26_2.png",
+    "category": "Мистери-бокс",
+    "name": "Арктическая коробка-сюрприз",
+    "price": {
+      "amount": 1000,
+      "type": "hardcurrency"
+    },
+    "groups": [
+      {
+        "chance": 16.666666666666664,
+        "mutants": [
+          {
+            "id": "specimen_ea_09",
+            "name": "Капитан Горн",
+            "tier": "золото",
+            "skin": "xmas26"
+          }
+        ],
+        "rewards": []
+      },
+      {
+        "chance": 16.666666666666664,
+        "mutants": [
+          {
+            "id": "specimen_fd_11",
+            "name": "Иши-но-Оками",
+            "tier": "золото",
+            "skin": "xmas26"
+          }
+        ],
+        "rewards": []
+      },
+      {
+        "chance": 16.666666666666664,
+        "mutants": [
+          {
+            "id": "specimen_dc_11",
+            "name": "Спада",
+            "tier": "золото",
+            "skin": "winter"
+          }
+        ],
+        "rewards": [
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "chance": 16.666666666666664,
+        "mutants": [
+          {
+            "id": "specimen_bd_09",
+            "name": "Гиена огненная",
+            "tier": "золото",
+            "skin": "winter"
+          }
+        ],
+        "rewards": [
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "chance": 16.666666666666664,
+        "mutants": [
+          {
+            "id": "specimen_fb_10",
+            "name": "Иггдрасиль",
+            "tier": "золото",
+            "skin": "winter"
+          }
+        ],
+        "rewards": [
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "chance": 16.666666666666664,
+        "mutants": [
+          {
+            "id": "specimen_df_05",
+            "name": "Мать Драконов",
+            "tier": "золото",
+            "skin": "winter"
+          }
+        ],
+        "rewards": [
+          {
+            "name": "Material_Mystery26_Token",
+            "type": "entity",
+            "amount": 1
+          }
+        ]
+      }
+    ]
   }
 ]
