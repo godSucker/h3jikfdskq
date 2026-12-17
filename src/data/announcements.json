@@ -16932,7 +16932,7 @@
       {
         "id": "263|Daily_news_xmas26_pvp",
         "name": "Скоро: рождественский сезон PvP",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pvp_xmas26-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pvp_xmas26-en.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
@@ -20173,7 +20173,7 @@
       {
         "id": "264|Shop_Xmas26_token_pack_1",
         "name": "Пакет «Арктический жетон»",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pack_token_xmas26-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pack_token_xmas26-ru.jpg",
         "price": {
           "amount": 225,
           "type": "hardcurrency"
@@ -20306,7 +20306,7 @@
       {
         "id": "264|daily_news_jackpot_madness_weekend_25jt",
         "name": "Скоро: уикенд джекпота рулетки",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_jackpot_madness_weekend_25jt-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
