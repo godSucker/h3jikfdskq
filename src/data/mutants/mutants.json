@@ -61176,7 +61176,9 @@
       "special": 1
     },
     "bingo": [
-      "xmas2026"
+      "xmas2026",
+      "2026_events",
+      "2026_mutants"
     ],
     "chance": 0,
     "bank": 42,

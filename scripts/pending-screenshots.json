@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "id": "mutant-1797515054408-0",
+    "category": "mutant",
+    "title": "FC_15",
+    "itemIds": [
+      "specimen_fc_15"
+    ],
+    "createdAt": "2026-12-17T13:44:59.165Z",
+    "attempts": 0,
+    "date": "2026-12-17T13:44:13.688Z"
+  },
+  {
+    "id": "skin-1797515054410-0",
+    "category": "skin",
+    "title": "Боевая жаба — Зима 2026",
+    "itemIds": [
+      "Specimen_CD_04|xmas26"
+    ],
+    "createdAt": "2026-12-17T13:44:59.165Z",
+    "attempts": 0,
+    "date": "2026-12-17T13:44:13.688Z"
+  },
+  {
+    "id": "skin-1797515054410-1",
+    "category": "skin",
+    "title": "Капитан Горн — Зима 2026",
+    "itemIds": [
+      "Specimen_EA_09|xmas26"
+    ],
+    "createdAt": "2026-12-17T13:44:59.165Z",
+    "attempts": 0,
+    "date": "2026-12-17T13:44:13.688Z"
+  },
+  {
+    "id": "bingo-1797515054424-0",
+    "category": "bingo",
+    "title": "Ивенты 2026: добавлен(ы) FC_15",
+    "itemIds": [
+      "2026_events"
+    ],
+    "createdAt": "2026-12-17T13:44:59.165Z",
+    "attempts": 0,
+    "date": "2026-12-17T13:44:13.688Z"
+  },
+  {
+    "id": "bingo-1797515054424-1",
+    "category": "bingo",
+    "title": "Мутанты 2026: добавлен(ы) FC_15",
+    "itemIds": [
+      "2026_mutants"
+    ],
+    "createdAt": "2026-12-17T13:44:59.165Z",
+    "attempts": 0,
+    "date": "2026-12-17T13:44:13.688Z"
+  }
+]
