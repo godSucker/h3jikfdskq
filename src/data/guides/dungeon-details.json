@@ -10319,6 +10319,113 @@
   },
   "ice_16": {
    "type": "challenge",
+   "active": false,
+   "entryCost": null,
+   "completionMax": 1,
+   "conditions": null,
+   "title": "https://s-beta.kobojo.com/mutants/assets/pveeventcontent/title_ice-ru.png",
+   "screen": "https://s-beta.kobojo.com/mutants/assets/pveeventcontent/screen_ice.jpg",
+   "floors": 100,
+   "energy": {
+    "min": 5,
+    "max": 23,
+    "total": 1400
+   },
+   "milestones": [
+    {
+     "floor": 10,
+     "items": [
+      {
+       "id": "Star_Bronze",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "floor": 20,
+     "items": [
+      {
+       "id": "Material_Event_Token",
+       "amount": 5
+      }
+     ]
+    },
+    {
+     "floor": 30,
+     "items": [
+      {
+       "id": "Material_XP1000",
+       "amount": 5
+      }
+     ]
+    },
+    {
+     "floor": 40,
+     "items": [
+      {
+       "id": "Material_Event_Token",
+       "amount": 5
+      }
+     ]
+    },
+    {
+     "floor": 50,
+     "items": [
+      {
+       "id": "Material_Jackpot_Token",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "floor": 60,
+     "items": [
+      {
+       "id": "Material_Event_Token",
+       "amount": 5
+      }
+     ]
+    },
+    {
+     "floor": 70,
+     "items": [
+      {
+       "id": "orb_special_addregenerate_03",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "floor": 80,
+     "items": [
+      {
+       "id": "Material_Event_Token",
+       "amount": 5
+      }
+     ]
+    },
+    {
+     "floor": 90,
+     "items": [
+      {
+       "id": "Star_Platinum",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "floor": 100,
+     "items": [
+      {
+       "id": "Material_Event_Token",
+       "amount": 10
+      }
+     ]
+    }
+   ]
+  },
+  "ice_17": {
+   "type": "challenge",
    "active": true,
    "entryCost": null,
    "completionMax": 1,
@@ -15978,6 +16085,113 @@
   },
   "vegas_16": {
    "type": "challenge",
+   "active": false,
+   "entryCost": null,
+   "completionMax": 1,
+   "conditions": null,
+   "title": "https://s-beta.kobojo.com/mutants/assets/pveeventcontent/title_vegas-ru.png",
+   "screen": "https://s-beta.kobojo.com/mutants/assets/pveeventcontent/screen_vegas.jpg",
+   "floors": 100,
+   "energy": {
+    "min": 5,
+    "max": 23,
+    "total": 1400
+   },
+   "milestones": [
+    {
+     "floor": 10,
+     "items": [
+      {
+       "id": "Star_Bronze",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "floor": 20,
+     "items": [
+      {
+       "id": "Material_Event_Token",
+       "amount": 5
+      }
+     ]
+    },
+    {
+     "floor": 30,
+     "items": [
+      {
+       "id": "Material_LP1000",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "floor": 40,
+     "items": [
+      {
+       "id": "Material_Event_Token",
+       "amount": 5
+      }
+     ]
+    },
+    {
+     "floor": 50,
+     "items": [
+      {
+       "id": "Star_Silver",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "floor": 60,
+     "items": [
+      {
+       "id": "Material_Event_Token",
+       "amount": 5
+      }
+     ]
+    },
+    {
+     "floor": 70,
+     "items": [
+      {
+       "id": "Material_XP1000",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "floor": 80,
+     "items": [
+      {
+       "id": "Material_Event_Token",
+       "amount": 5
+      }
+     ]
+    },
+    {
+     "floor": 90,
+     "items": [
+      {
+       "id": "orb_special_addslash_03",
+       "amount": 1
+      }
+     ]
+    },
+    {
+     "floor": 100,
+     "items": [
+      {
+       "id": "Material_Event_Token",
+       "amount": 10
+      }
+     ]
+    }
+   ]
+  },
+  "vegas_17": {
+   "type": "challenge",
    "active": true,
    "entryCost": null,
    "completionMax": 1,
@@ -18634,8 +18848,8 @@
    "floors": 100,
    "energy": {
     "min": 8,
-    "max": 12,
-    "total": 1000
+    "max": 15,
+    "total": 1003
    },
    "milestones": [
     {
@@ -18660,7 +18874,7 @@
       },
       {
        "id": "Material_Xmas26_Token",
-       "amount": 10
+       "amount": 20
       }
      ]
     },
@@ -18673,7 +18887,7 @@
       },
       {
        "id": "Material_Xmas26_Token",
-       "amount": 10
+       "amount": 30
       }
      ]
     },
@@ -18686,7 +18900,7 @@
       },
       {
        "id": "Material_Xmas26_Token",
-       "amount": 10
+       "amount": 40
       }
      ]
     },
@@ -18699,7 +18913,7 @@
       },
       {
        "id": "Material_Xmas26_Token",
-       "amount": 10
+       "amount": 50
       }
      ]
     },
@@ -18712,7 +18926,7 @@
       },
       {
        "id": "Material_Xmas26_Token",
-       "amount": 10
+       "amount": 60
       }
      ]
     },
@@ -18725,7 +18939,7 @@
       },
       {
        "id": "Material_Xmas26_Token",
-       "amount": 10
+       "amount": 70
       }
      ]
     },
@@ -18738,7 +18952,7 @@
       },
       {
        "id": "Material_Xmas26_Token",
-       "amount": 10
+       "amount": 80
       }
      ]
     },
@@ -18751,7 +18965,7 @@
       },
       {
        "id": "Material_Xmas26_Token",
-       "amount": 10
+       "amount": 90
       }
      ]
     },
@@ -18764,6 +18978,197 @@
       },
       {
        "id": "Material_Xmas26_Token",
+       "amount": 100
+      }
+     ]
+    }
+   ],
+   "completion": [
+    {
+     "id": "Material_Xmas26_Token",
+     "amount": 150
+    },
+    {
+     "id": "Star_Gold",
+     "amount": 1
+    },
+    {
+     "id": "Star_Platinum",
+     "amount": 1
+    },
+    {
+     "id": "Material_Gacha_Token",
+     "amount": 1
+    }
+   ]
+  },
+  "xmas26_2": {
+   "type": "experiment",
+   "active": true,
+   "entryCost": null,
+   "completionMax": 1,
+   "conditions": null,
+   "title": "https://s-beta.kobojo.com/mutants/assets/pveeventcontent/title_xmas26_2-ru.png",
+   "screen": "https://s-beta.kobojo.com/mutants/assets/pveeventcontent/screen_xmas26_2.jpg",
+   "floors": 120,
+   "energy": {
+    "min": 8,
+    "max": 13,
+    "total": 1260
+   },
+   "milestones": [
+    {
+     "floor": 10,
+     "items": [
+      {
+       "id": "Star_Bronze",
+       "amount": 1
+      },
+      {
+       "id": "Material_Event25_Token",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "floor": 20,
+     "items": [
+      {
+       "id": "Material_Jackpot_Token",
+       "amount": 10
+      },
+      {
+       "id": "Material_Event25_Token",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "floor": 30,
+     "items": [
+      {
+       "id": "orb_special_speed_01",
+       "amount": 2
+      },
+      {
+       "id": "Material_Event25_Token",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "floor": 40,
+     "items": [
+      {
+       "id": "Star_Bronze",
+       "amount": 3
+      },
+      {
+       "id": "Material_Event25_Token",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "floor": 50,
+     "items": [
+      {
+       "id": "Material_XP1000",
+       "amount": 5
+      },
+      {
+       "id": "Material_Event25_Token",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "floor": 60,
+     "items": [
+      {
+       "id": "Star_Silver",
+       "amount": 1
+      },
+      {
+       "id": "Material_Event25_Token",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "floor": 70,
+     "items": [
+      {
+       "id": "orb_basic_attack_03",
+       "amount": 2
+      },
+      {
+       "id": "Material_Event25_Token",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "floor": 80,
+     "items": [
+      {
+       "id": "Material_Jackpot_Token",
+       "amount": 15
+      },
+      {
+       "id": "Material_Event25_Token",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "floor": 90,
+     "items": [
+      {
+       "id": "orb_basic_critical_03",
+       "amount": 2
+      },
+      {
+       "id": "Material_Event25_Token",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "floor": 100,
+     "items": [
+      {
+       "id": "Material_Gacha_Token",
+       "amount": 1
+      },
+      {
+       "id": "Material_Event25_Token",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "floor": 110,
+     "items": [
+      {
+       "id": "Material_XP1000",
+       "amount": 10
+      },
+      {
+       "id": "Material_Event25_Token",
+       "amount": 10
+      }
+     ]
+    },
+    {
+     "floor": 120,
+     "items": [
+      {
+       "id": "Star_Gold",
+       "amount": 1
+      },
+      {
+       "id": "Material_Event25_Token",
        "amount": 10
       }
      ]
@@ -18772,11 +19177,7 @@
    "completion": [
     {
      "id": "Material_Xmas26_Token",
-     "amount": 600
-    },
-    {
-     "id": "Star_Gold",
-     "amount": 1
+     "amount": 700
     },
     {
      "id": "Star_Platinum",

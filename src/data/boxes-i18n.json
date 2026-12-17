@@ -1817,5 +1817,25 @@
     "it": "Scatola del mistero invernale",
     "tr": "Kış Gizemli Kutusu",
     "nl": "Winter mysterie doos"
+  },
+  "Mystery_Xmas26_1": {
+    "en": "Arctic Mystery Box",
+    "es": "Caja misteriosa del Ártico",
+    "fr": "Boîte Mystère Arctique",
+    "de": "Arktische Mystery Box",
+    "pt": "Caixa Misteriosa do Ártico",
+    "it": "Scatola misteriosa dell’Artico",
+    "tr": "Arktik Gizem Kutusu",
+    "nl": "Arctische mysteriesdoos"
+  },
+  "Mystery_Xmas26_2": {
+    "en": "Arctic Mystery Box",
+    "es": "Caja misteriosa del Ártico",
+    "fr": "Boîte Mystère Arctique",
+    "de": "Arktische Mystery Box",
+    "pt": "Caixa Misteriosa do Ártico",
+    "it": "Scatola misteriosa dell’Artico",
+    "tr": "Arktik Gizem Kutusu",
+    "nl": "Arctische mysteriesdoos"
   }
 }

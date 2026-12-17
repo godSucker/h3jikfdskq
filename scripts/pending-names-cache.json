@@ -3,5 +3,23 @@
     "type": "reactor",
     "id": "zodiac",
     "alertedAt": "2026-08-07T15:59:57.842Z"
+  },
+  "dungeon:vegas_17": {
+    "type": "dungeon",
+    "id": "vegas_17",
+    "dungeonType": "challenge",
+    "alertedAt": "2026-12-17T10:12:58.672Z"
+  },
+  "dungeon:ice_17": {
+    "type": "dungeon",
+    "id": "ice_17",
+    "dungeonType": "challenge",
+    "alertedAt": "2026-12-17T10:12:58.809Z"
+  },
+  "dungeon:xmas26_2": {
+    "type": "dungeon",
+    "id": "xmas26_2",
+    "dungeonType": "experiment",
+    "alertedAt": "2026-12-17T10:12:58.949Z"
   }
 }

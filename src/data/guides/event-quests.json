@@ -1,5 +1,661 @@
 [
   {
+    "filter": "filter_dungeon_xmas26_1",
+    "name": {
+      "ru": "Рождество 2026, часть 1",
+      "en": "Christmas 2026, part 1",
+      "es": "Navidad 2026, parte 1",
+      "fr": "Noël 2026, partie 1",
+      "de": "Weihnachten 2026, Teil 1",
+      "pt": "Natal 2026, parte 1",
+      "it": "Natale 2026, parte 1",
+      "tr": "Noel 2026, bölüm 1",
+      "nl": "Kerstmis 2026, deel 1"
+    },
+    "nameSource": "authored",
+    "permanent": false,
+    "requiredLevel": 5,
+    "icon": "https://s-ak.kobojo.com/mutants/assets/mobile/icon-quest/quest_xmas26.png",
+    "dateStart": null,
+    "dateEnd": null,
+    "steps": [
+      {
+        "id": "5489",
+        "part": "1/4",
+        "line": 0,
+        "title": {
+          "ru": "Зоологические исследования",
+          "en": "Zoological Studies",
+          "es": "Estudios zoológicos",
+          "fr": "Etudes zoologiques",
+          "de": "Zoologische Studien",
+          "pt": "Estudos zoológicos",
+          "it": "Studi zoologici",
+          "tr": "Zooloji Çalışmaları",
+          "nl": "Zoölogische studies"
+        },
+        "condition": {
+          "ru": "Выиграть 10-е сражение текущего события",
+          "en": "Win the 10th fight of the current Experiment",
+          "es": "Gana el 10º combate del Experimento en curso",
+          "fr": "Remporte le 10ème combat de l’Experience en cours",
+          "de": "Gewinne den 10. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 10° combate do Experimento atual",
+          "it": "Vinci il 10° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 10. dövüşü kazan",
+          "nl": "Win het 10e gevecht van het huidige Ervaring"
+        },
+        "amount": 10,
+        "category": "collection",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 50
+          }
+        ]
+      },
+      {
+        "id": "5506",
+        "part": "2/4",
+        "line": 0,
+        "title": {
+          "ru": "Общество по охране Арктики",
+          "en": "Society for the Preservation and Conservation of the Arctic",
+          "es": "La Sociedad para la Preservación del Ártico",
+          "fr": "La Société de Préservation de l’Arctique",
+          "de": "Die Gesellschaft zum Schutz der Arktis",
+          "pt": "A Sociedade para a Preservação do Ártico",
+          "it": "La Società per la Conservazione dell’Artico",
+          "tr": "Arktik Koruma Derneği",
+          "nl": "De Vereniging voor het Behoud van de Noordpool"
+        },
+        "condition": {
+          "ru": "Выиграть 30-е сражение текущего события",
+          "en": "Win the 30th fight of the current Experiment",
+          "es": "Gana el 30º combate del Experimento en curso",
+          "fr": "Remporte le 30ème combat de l’Experience en cours",
+          "de": "Gewinne den 30. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 30° combate do Experimento atual",
+          "it": "Vinci il 30° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 30. dövüşü kazan",
+          "nl": "Win het 30e gevecht van het huidige Ervaring"
+        },
+        "amount": 30,
+        "category": "collection",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "id": "5521",
+        "part": "3/4",
+        "line": 0,
+        "title": {
+          "ru": "Враждебная фауна",
+          "en": "Hostile Wildlife",
+          "es": "Una fauna hostil",
+          "fr": "Une faune hostile",
+          "de": "Eine feindselige Tierwelt",
+          "pt": "Uma fauna hostil",
+          "it": "Una fauna ostile",
+          "tr": "Düşmanca bir yaban hayatı",
+          "nl": "Een vijandige fauna"
+        },
+        "condition": {
+          "ru": "Выиграть 60-е сражение текущего события",
+          "en": "Win the 60th fight of the current Experiment",
+          "es": "Gana el 60º combate del Experimento en curso",
+          "fr": "Remporte le 60ème combat de l’Experience en cours",
+          "de": "Gewinne den 60. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 60° combate do Experimento atual",
+          "it": "Vinci il 60° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 60. dövüşü kazan",
+          "nl": "Win het 60e gevecht van het huidige Ervaring"
+        },
+        "amount": 60,
+        "category": "collection",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "id": "5535",
+        "part": "4/4",
+        "line": 0,
+        "title": {
+          "ru": "Светящийся карабин",
+          "en": "Light-Up Carabiner",
+          "es": "Mosquetón luminoso",
+          "fr": "Mousqueton lumineux",
+          "de": "Leuchtender Karabinerhaken",
+          "pt": "Mosquetão luminoso",
+          "it": "Moschettone luminoso",
+          "tr": "Işıklı karabina",
+          "nl": "Verlichte karabijnhaak"
+        },
+        "condition": {
+          "ru": "Выиграть 100-е сражение текущего события",
+          "en": "Win the 100th fight of the current Experiment",
+          "es": "Gana el 100º combate del Experimento en curso",
+          "fr": "Remporte le 100ème combat de l’Experience en cours",
+          "de": "Gewinne den 100. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 100° combate do Experimento atual",
+          "it": "Vinci il 100° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 100. dövüşü kazan",
+          "nl": "Win het 100e gevecht van het huidige Ervaring"
+        },
+        "amount": 100,
+        "category": "collection",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "id": "5547",
+        "part": "1/4",
+        "line": 1,
+        "title": {
+          "ru": "Опасности, связанные с дикими животными",
+          "en": "Zoological Hazards",
+          "es": "Peligros zoológicos",
+          "fr": "Dangers zoologiques",
+          "de": "Zoologische Gefahren",
+          "pt": "Perigos zoológicos",
+          "it": "Pericoli zoologici",
+          "tr": "Zooloji ile ilgili tehlikeler",
+          "nl": "Zoölogische gevaren"
+        },
+        "condition": {
+          "ru": "Уничтожить зооморфов",
+          "en": "Kill Zoomorphs",
+          "es": "Mata Zoomorfos",
+          "fr": "Tue des Zoomorphes",
+          "de": "Töte Zoomorph-Mutanten",
+          "pt": "Mate Zoomorfos",
+          "it": "Uccidi degli Zoomorfi",
+          "tr": "Hayvansıları Öldür",
+          "nl": "Dood Zoömorf-mutanten"
+        },
+        "amount": 15,
+        "category": "battle",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 50
+          }
+        ]
+      },
+      {
+        "id": "5548",
+        "part": "2/4",
+        "line": 1,
+        "title": {
+          "ru": "Браконьеры!",
+          "en": "Poachers!",
+          "es": "¡Cazadores furtivos!",
+          "fr": "Braconniers !",
+          "de": "Wilderer!",
+          "pt": "Caçadores furtivos!",
+          "it": "Bracconieri!",
+          "tr": "Kaçak avcılar!",
+          "nl": "Stropers!"
+        },
+        "condition": {
+          "ru": "Принять участие в PvP-боях",
+          "en": "Finish PvP fights",
+          "es": "Termina combates JcJ",
+          "fr": "Finis des combats JcJ",
+          "de": "Beende die PvP-Kämpfe",
+          "pt": "Acabe combates PvP",
+          "it": "Concludi i combattimenti PvP",
+          "tr": "PvP dövüşlerini bitir",
+          "nl": "Voltooi PvP-gevechten"
+        },
+        "amount": 5,
+        "category": "pvp",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 50
+          }
+        ]
+      },
+      {
+        "id": "5549",
+        "part": "3/4",
+        "line": 1,
+        "title": {
+          "ru": "На грани исчезновения",
+          "en": "Endangered Species",
+          "es": "En peligro de extinción",
+          "fr": "En voie d’extinction",
+          "de": "Vom Aussterben bedroht",
+          "pt": "Em vias de extinção",
+          "it": "A rischio di estinzione",
+          "tr": "Soyu tükenmekte olan türler",
+          "nl": "Met uitsterven bedreigd"
+        },
+        "condition": {
+          "ru": "Уничтожить зооморфов",
+          "en": "Kill Zoomorphs",
+          "es": "Mata Zoomorfos",
+          "fr": "Tue des Zoomorphes",
+          "de": "Töte Zoomorph-Mutanten",
+          "pt": "Mate Zoomorfos",
+          "it": "Uccidi degli Zoomorfi",
+          "tr": "Hayvansıları Öldür",
+          "nl": "Dood Zoömorf-mutanten"
+        },
+        "amount": 50,
+        "category": "battle",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "id": "5550",
+        "part": "4/4",
+        "line": 1,
+        "title": {
+          "ru": "Борьба с браконьерством",
+          "en": "Fighting Poaching",
+          "es": "Lucha contra la caza furtiva",
+          "fr": "Lutte contre le braconnage",
+          "de": "Kampf gegen die Wilderei",
+          "pt": "Luta contra a caça furtiva",
+          "it": "Lotta al bracconaggio",
+          "tr": "Kaçak avcılıkla mücadele",
+          "nl": "Strijd tegen stroperij"
+        },
+        "condition": {
+          "ru": "Победить в PvP-сражениях",
+          "en": "Win PvP Fights",
+          "es": "Gana combates JcJ",
+          "fr": "Gagne des combats JcJ",
+          "de": "Gewinne PvP-Kämpfe",
+          "pt": "Ganhe combates PvP",
+          "it": "Vinci dei combattimenti PvP",
+          "tr": "PvP Dövüşleri kazan",
+          "nl": "Win PvP-gevechten"
+        },
+        "amount": 15,
+        "category": "pvp",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "id": "5551",
+        "part": "1/4",
+        "line": 2,
+        "title": {
+          "ru": "Тренировки в холоде",
+          "en": "Training in the Cold",
+          "es": "Entrenamiento en el frío",
+          "fr": "Entraînement dans le froid",
+          "de": "Training in der Kälte",
+          "pt": "Treino no frio",
+          "it": "Addestramento al freddo",
+          "tr": "Soğukta antrenman",
+          "nl": "Training in de kou"
+        },
+        "condition": {
+          "ru": "Повысить уровень существ",
+          "en": "Level-up creatures",
+          "es": "Sube a tus criaturas de nivel",
+          "fr": "Fais gagner des niveaux à tes créatures",
+          "de": "Booste deine Kreaturen",
+          "pt": "Aumente os níveis das suas criaturas",
+          "it": "Migliora le tue creature",
+          "tr": "Yaratıkların seviyesini artır",
+          "nl": "Breng schepsels naar een hoger niveau"
+        },
+        "amount": 8,
+        "category": "incubation",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 50
+          }
+        ]
+      },
+      {
+        "id": "5552",
+        "part": "2/4",
+        "line": 2,
+        "title": {
+          "ru": "Эксперименты по криостазу",
+          "en": "Cryostasis Experiments",
+          "es": "Experimentos de criostasis",
+          "fr": "Expériences en cryostase",
+          "de": "Experimente zur Kryostase",
+          "pt": "Experiências de criostase",
+          "it": "Esperimenti di criostasi",
+          "tr": "Kriyostaz deneyleri",
+          "nl": "Experimenten met cryostase"
+        },
+        "condition": {
+          "ru": "Завершить скрещивания (или слияние)",
+          "en": "Finish Cross-Breedings (or fusions)",
+          "es": "Finaliza hibridaciones (o fusión)",
+          "fr": "Finis des hybridations (ou fusions)",
+          "de": "Beende Hybridisierungen (oder Fusion)",
+          "pt": "Acabe º Hibridações (ou fusão)",
+          "it": "Termina ibridazioni (o fusione)",
+          "tr": "Melezlemeyi bitir (ya da füzyon)",
+          "nl": "Voltooi Kruisingen (of fusie)"
+        },
+        "amount": 8,
+        "category": "breeding",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "id": "5553",
+        "part": "3/4",
+        "line": 2,
+        "title": {
+          "ru": "Криогенные разработки",
+          "en": "Cryogenic Development",
+          "es": "Desarrollo criogénico",
+          "fr": "Développement cryogénique",
+          "de": "Kryogene Entwicklung",
+          "pt": "Desenvolvimento criogénico",
+          "it": "Sviluppo criogenico",
+          "tr": "Kriyojenik geliştirme",
+          "nl": "Cryogene ontwikkeling"
+        },
+        "condition": {
+          "ru": "Проводите часы инкубации",
+          "en": "Spend hours incubating",
+          "es": "Pasar horas incubando",
+          "fr": "Passer des heures à incuber",
+          "de": "Stunden mit Inkubieren verbringen",
+          "pt": "Passar horas a incubar",
+          "it": "Passare ore in incubazione",
+          "tr": "Kuluçka için saatler harcayın",
+          "nl": "Uren broeden"
+        },
+        "amount": 12,
+        "category": "incubation",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "id": "5554",
+        "part": "4/4",
+        "line": 2,
+        "title": {
+          "ru": "Термостойкость",
+          "en": "Thermal Resistance",
+          "es": "Resistencia térmica",
+          "fr": "Résistance thermique",
+          "de": "Wärmebeständigkeit",
+          "pt": "Resistência térmica",
+          "it": "Resistenza termica",
+          "tr": "Isıl direnç",
+          "nl": "Thermische weerstand"
+        },
+        "condition": {
+          "ru": "Повысить уровень существ",
+          "en": "Level-up creatures",
+          "es": "Sube a tus criaturas de nivel",
+          "fr": "Fais gagner des niveaux à tes créatures",
+          "de": "Booste deine Kreaturen",
+          "pt": "Aumente os níveis das suas criaturas",
+          "it": "Migliora le tue creature",
+          "tr": "Yaratıkların seviyesini artır",
+          "nl": "Breng schepsels naar een hoger niveau"
+        },
+        "amount": 40,
+        "category": "incubation",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 200
+          }
+        ]
+      },
+      {
+        "id": "5555",
+        "part": "1/4",
+        "line": 3,
+        "title": {
+          "ru": "Ремонт лагеря",
+          "en": "Repairing the Camp",
+          "es": "Reparar el campamento",
+          "fr": "Réparer le campement",
+          "de": "Das Lager reparieren",
+          "pt": "Reparar o acampamento",
+          "it": "Riparare l’accampamento",
+          "tr": "Kampın onarımı",
+          "nl": "Het kamp repareren"
+        },
+        "condition": {
+          "ru": "Выполняйте заказы в медицинской лаборатории",
+          "en": "Place orders in the medical lab",
+          "es": "Hacer pedidos en el laboratorio médico",
+          "fr": "Passer des commandes dans le labo médical",
+          "de": "Bestellungen im medizinischen Labor aufgeben",
+          "pt": "Fazer pedidos no laboratório médico",
+          "it": "Effettuare ordini nel laboratorio medico",
+          "tr": "Tıbbi laboratuvara sipariş verin",
+          "nl": "Plaats bestellingen in het medisch lab"
+        },
+        "amount": 8,
+        "category": "building",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 50
+          }
+        ]
+      },
+      {
+        "id": "5556",
+        "part": "2/4",
+        "line": 3,
+        "title": {
+          "ru": "Биологические исследования",
+          "en": "Biological Research",
+          "es": "Investigaciones biológicas",
+          "fr": "Recherches biologiques",
+          "de": "Biologische Forschung",
+          "pt": "Investigação biológica",
+          "it": "Ricerche biologiche",
+          "tr": "Biyolojik araştırmalar",
+          "nl": "Biologisch onderzoek"
+        },
+        "condition": {
+          "ru": "Заняться изготовлением",
+          "en": "Do crafts",
+          "es": "Completa Fabricaciones",
+          "fr": "Fais des crafts",
+          "de": "Erstelle Handwerke",
+          "pt": "Realize fabricações",
+          "it": "Realizza delle fabbricazioni",
+          "tr": "İşlemeler yap",
+          "nl": "Fabriceer"
+        },
+        "amount": 8,
+        "category": "craft",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "id": "5557",
+        "part": "3/4",
+        "line": 3,
+        "title": {
+          "ru": "Обустройство лаборатории",
+          "en": "Setting Up the Lab",
+          "es": "Montar el laboratorio",
+          "fr": "Installer le labo",
+          "de": "Das Labor einrichten",
+          "pt": "Montar o laboratório",
+          "it": "Allestire il laboratorio",
+          "tr": "Laboratuvarın kurulması",
+          "nl": "Het laboratorium inrichten"
+        },
+        "condition": {
+          "ru": "Выполняйте заказы в медицинской лаборатории",
+          "en": "Place orders in the medical lab",
+          "es": "Hacer pedidos en el laboratorio médico",
+          "fr": "Passer des commandes dans le labo médical",
+          "de": "Bestellungen im medizinischen Labor aufgeben",
+          "pt": "Fazer pedidos no laboratório médico",
+          "it": "Effettuare ordini nel laboratorio medico",
+          "tr": "Tıbbi laboratuvara sipariş verin",
+          "nl": "Plaats bestellingen in het medisch lab"
+        },
+        "amount": 20,
+        "category": "building",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "id": "5558",
+        "part": "4/4",
+        "line": 3,
+        "title": {
+          "ru": "Органическая химия",
+          "en": "Organic Chemistry",
+          "es": "Química orgánica",
+          "fr": "Chimie organique",
+          "de": "Organische Chemie",
+          "pt": "Química orgânica",
+          "it": "Chimica organica",
+          "tr": "Organik kimya",
+          "nl": "Organische chemie"
+        },
+        "condition": {
+          "ru": "Заняться изготовлением",
+          "en": "Do crafts",
+          "es": "Completa Fabricaciones",
+          "fr": "Fais des crafts",
+          "de": "Erstelle Handwerke",
+          "pt": "Realize fabricações",
+          "it": "Realizza delle fabbricazioni",
+          "tr": "İşlemeler yap",
+          "nl": "Fabriceer"
+        },
+        "amount": 25,
+        "category": "craft",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 250
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "filter": "filter_test_xmas26",
+    "name": {
+      "ru": "Рождество 2026",
+      "en": "Christmas 2026",
+      "es": "Navidad 2026",
+      "fr": "Noël 2026",
+      "de": "Weihnachten 2026",
+      "pt": "Natal 2026",
+      "it": "Natale 2026",
+      "tr": "Noel 2026",
+      "nl": "Kerstmis 2026"
+    },
+    "nameSource": "authored",
+    "permanent": false,
+    "requiredLevel": null,
+    "icon": "https://s-ak.kobojo.com/mutants/assets/mobile/icon-quest/quest_xmas26.png",
+    "dateStart": null,
+    "dateEnd": null,
+    "steps": [
+      {
+        "id": "5476",
+        "part": "1/1",
+        "line": 0,
+        "title": {
+          "ru": "",
+          "en": "",
+          "es": "",
+          "fr": "",
+          "de": "",
+          "pt": "",
+          "it": "",
+          "tr": "",
+          "nl": ""
+        },
+        "condition": {
+          "ru": "Победить в PvP-сражениях",
+          "en": "Win PvP Fights",
+          "es": "Gana combates JcJ",
+          "fr": "Gagne des combats JcJ",
+          "de": "Gewinne PvP-Kämpfe",
+          "pt": "Ganhe combates PvP",
+          "it": "Vinci dei combattimenti PvP",
+          "tr": "PvP Dövüşleri kazan",
+          "nl": "Win PvP-gevechten"
+        },
+        "amount": 30,
+        "category": "pvp",
+        "rewards": [
+          {
+            "id": "Star_Bronze",
+            "type": "entity",
+            "amount": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
     "filter": "filter_dungeon_halloween26",
     "name": {
       "ru": "Кошмар Хеллоуина 2026",
@@ -1108,14 +1764,14 @@
         },
         "condition": {
           "ru": "Выиграть 120-е сражение текущего события",
-          "en": "Win the 120th fight of the current Event",
-          "es": "Gana el 120º combate del Evento en curso",
-          "fr": "Remporte le 120ème combat de l'événement en cours",
-          "de": "Gewinne den 120. Kampf des aktuellen Events",
-          "pt": "Ganhe o 120° combate do evento atual",
-          "it": "Vinci il 120° combattimento dell’evento in corso",
-          "tr": "Mevcut Etkinlikte 120. dövüşü kazan",
-          "nl": "Win het 120e gevecht van het huidige Evenement"
+          "en": "Win the 120th fight of the current Experiment",
+          "es": "Gana el 120º combate del Experimento en curso",
+          "fr": "Remporte le 120ème combat de l’Experience en cours",
+          "de": "Gewinne den 120. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 120° combate do Experimento atual",
+          "it": "Vinci il 120° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 120. dövüşü kazan",
+          "nl": "Win het 120e gevecht van het huidige Ervaring"
         },
         "amount": 120,
         "category": "collection",
@@ -1958,14 +2614,14 @@
         },
         "condition": {
           "ru": "Выиграть 120-е сражение текущего события",
-          "en": "Win the 120th fight of the current Event",
-          "es": "Gana el 120º combate del Evento en curso",
-          "fr": "Remporte le 120ème combat de l'événement en cours",
-          "de": "Gewinne den 120. Kampf des aktuellen Events",
-          "pt": "Ganhe o 120° combate do evento atual",
-          "it": "Vinci il 120° combattimento dell’evento in corso",
-          "tr": "Mevcut Etkinlikte 120. dövüşü kazan",
-          "nl": "Win het 120e gevecht van het huidige Evenement"
+          "en": "Win the 120th fight of the current Experiment",
+          "es": "Gana el 120º combate del Experimento en curso",
+          "fr": "Remporte le 120ème combat de l’Experience en cours",
+          "de": "Gewinne den 120. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 120° combate do Experimento atual",
+          "it": "Vinci il 120° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 120. dövüşü kazan",
+          "nl": "Win het 120e gevecht van het huidige Ervaring"
         },
         "amount": 120,
         "category": "collection",
@@ -5906,14 +6562,14 @@
         },
         "condition": {
           "ru": "Выиграть 40-е сражение текущего события",
-          "en": "Win the 40th fight of the current Event",
-          "es": "Gana el 40º combate del Evento en curso",
-          "fr": "Remporte le 40ème combat de l'événement en cours",
-          "de": "Gewinne den 40. Kampf des aktuellen Events",
-          "pt": "Ganhe o 40° combate do evento atual",
-          "it": "Vinci il 40° combattimento dell’evento in corso",
-          "tr": "Mevcut Etkinlikte 40. dövüşü kazan",
-          "nl": "Win het 40e gevecht van het huidige Evenement"
+          "en": "Win the 40th fight of the current Experiment",
+          "es": "Gana el 40º combate del Experimento en curso",
+          "fr": "Remporte le 40ème combat de l’Experience en cours",
+          "de": "Gewinne den 40. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 40° combate do Experimento atual",
+          "it": "Vinci il 40° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 40. dövüşü kazan",
+          "nl": "Win het 40e gevecht van het huidige Ervaring"
         },
         "amount": 40,
         "category": "collection",
@@ -5978,14 +6634,14 @@
         },
         "condition": {
           "ru": "Выиграть 120-е сражение текущего события",
-          "en": "Win the 120th fight of the current Event",
-          "es": "Gana el 120º combate del Evento en curso",
-          "fr": "Remporte le 120ème combat de l'événement en cours",
-          "de": "Gewinne den 120. Kampf des aktuellen Events",
-          "pt": "Ganhe o 120° combate do evento atual",
-          "it": "Vinci il 120° combattimento dell’evento in corso",
-          "tr": "Mevcut Etkinlikte 120. dövüşü kazan",
-          "nl": "Win het 120e gevecht van het huidige Evenement"
+          "en": "Win the 120th fight of the current Experiment",
+          "es": "Gana el 120º combate del Experimento en curso",
+          "fr": "Remporte le 120ème combat de l’Experience en cours",
+          "de": "Gewinne den 120. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 120° combate do Experimento atual",
+          "it": "Vinci il 120° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 120. dövüşü kazan",
+          "nl": "Win het 120e gevecht van het huidige Ervaring"
         },
         "amount": 120,
         "category": "collection",
@@ -6720,14 +7376,14 @@
         },
         "condition": {
           "ru": "Выиграть 40-е сражение текущего события",
-          "en": "Win the 40th fight of the current Event",
-          "es": "Gana el 40º combate del Evento en curso",
-          "fr": "Remporte le 40ème combat de l'événement en cours",
-          "de": "Gewinne den 40. Kampf des aktuellen Events",
-          "pt": "Ganhe o 40° combate do evento atual",
-          "it": "Vinci il 40° combattimento dell’evento in corso",
-          "tr": "Mevcut Etkinlikte 40. dövüşü kazan",
-          "nl": "Win het 40e gevecht van het huidige Evenement"
+          "en": "Win the 40th fight of the current Experiment",
+          "es": "Gana el 40º combate del Experimento en curso",
+          "fr": "Remporte le 40ème combat de l’Experience en cours",
+          "de": "Gewinne den 40. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 40° combate do Experimento atual",
+          "it": "Vinci il 40° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 40. dövüşü kazan",
+          "nl": "Win het 40e gevecht van het huidige Ervaring"
         },
         "amount": 40,
         "category": "collection",
@@ -6792,14 +7448,14 @@
         },
         "condition": {
           "ru": "Выиграть 120-е сражение текущего события",
-          "en": "Win the 120th fight of the current Event",
-          "es": "Gana el 120º combate del Evento en curso",
-          "fr": "Remporte le 120ème combat de l'événement en cours",
-          "de": "Gewinne den 120. Kampf des aktuellen Events",
-          "pt": "Ganhe o 120° combate do evento atual",
-          "it": "Vinci il 120° combattimento dell’evento in corso",
-          "tr": "Mevcut Etkinlikte 120. dövüşü kazan",
-          "nl": "Win het 120e gevecht van het huidige Evenement"
+          "en": "Win the 120th fight of the current Experiment",
+          "es": "Gana el 120º combate del Experimento en curso",
+          "fr": "Remporte le 120ème combat de l’Experience en cours",
+          "de": "Gewinne den 120. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 120° combate do Experimento atual",
+          "it": "Vinci il 120° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 120. dövüşü kazan",
+          "nl": "Win het 120e gevecht van het huidige Ervaring"
         },
         "amount": 120,
         "category": "collection",
@@ -10471,14 +11127,14 @@
         },
         "condition": {
           "ru": "Выиграть 120-е сражение текущего события",
-          "en": "Win the 120th fight of the current Event",
-          "es": "Gana el 120º combate del Evento en curso",
-          "fr": "Remporte le 120ème combat de l'événement en cours",
-          "de": "Gewinne den 120. Kampf des aktuellen Events",
-          "pt": "Ganhe o 120° combate do evento atual",
-          "it": "Vinci il 120° combattimento dell’evento in corso",
-          "tr": "Mevcut Etkinlikte 120. dövüşü kazan",
-          "nl": "Win het 120e gevecht van het huidige Evenement"
+          "en": "Win the 120th fight of the current Experiment",
+          "es": "Gana el 120º combate del Experimento en curso",
+          "fr": "Remporte le 120ème combat de l’Experience en cours",
+          "de": "Gewinne den 120. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 120° combate do Experimento atual",
+          "it": "Vinci il 120° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 120. dövüşü kazan",
+          "nl": "Win het 120e gevecht van het huidige Ervaring"
         },
         "amount": 120,
         "category": "collection",
@@ -11163,14 +11819,14 @@
         },
         "condition": {
           "ru": "Выиграть 120-е сражение текущего события",
-          "en": "Win the 120th fight of the current Event",
-          "es": "Gana el 120º combate del Evento en curso",
-          "fr": "Remporte le 120ème combat de l'événement en cours",
-          "de": "Gewinne den 120. Kampf des aktuellen Events",
-          "pt": "Ganhe o 120° combate do evento atual",
-          "it": "Vinci il 120° combattimento dell’evento in corso",
-          "tr": "Mevcut Etkinlikte 120. dövüşü kazan",
-          "nl": "Win het 120e gevecht van het huidige Evenement"
+          "en": "Win the 120th fight of the current Experiment",
+          "es": "Gana el 120º combate del Experimento en curso",
+          "fr": "Remporte le 120ème combat de l’Experience en cours",
+          "de": "Gewinne den 120. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 120° combate do Experimento atual",
+          "it": "Vinci il 120° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 120. dövüşü kazan",
+          "nl": "Win het 120e gevecht van het huidige Ervaring"
         },
         "amount": 120,
         "category": "collection",
@@ -11941,14 +12597,14 @@
         },
         "condition": {
           "ru": "Выиграть 120-е сражение текущего события",
-          "en": "Win the 120th fight of the current Event",
-          "es": "Gana el 120º combate del Evento en curso",
-          "fr": "Remporte le 120ème combat de l'événement en cours",
-          "de": "Gewinne den 120. Kampf des aktuellen Events",
-          "pt": "Ganhe o 120° combate do evento atual",
-          "it": "Vinci il 120° combattimento dell’evento in corso",
-          "tr": "Mevcut Etkinlikte 120. dövüşü kazan",
-          "nl": "Win het 120e gevecht van het huidige Evenement"
+          "en": "Win the 120th fight of the current Experiment",
+          "es": "Gana el 120º combate del Experimento en curso",
+          "fr": "Remporte le 120ème combat de l’Experience en cours",
+          "de": "Gewinne den 120. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 120° combate do Experimento atual",
+          "it": "Vinci il 120° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 120. dövüşü kazan",
+          "nl": "Win het 120e gevecht van het huidige Ervaring"
         },
         "amount": 120,
         "category": "collection",
@@ -22284,14 +22940,14 @@
         },
         "condition": {
           "ru": "Выиграть 120-е сражение текущего события",
-          "en": "Win the 120th fight of the current Event",
-          "es": "Gana el 120º combate del Evento en curso",
-          "fr": "Remporte le 120ème combat de l'événement en cours",
-          "de": "Gewinne den 120. Kampf des aktuellen Events",
-          "pt": "Ganhe o 120° combate do evento atual",
-          "it": "Vinci il 120° combattimento dell’evento in corso",
-          "tr": "Mevcut Etkinlikte 120. dövüşü kazan",
-          "nl": "Win het 120e gevecht van het huidige Evenement"
+          "en": "Win the 120th fight of the current Experiment",
+          "es": "Gana el 120º combate del Experimento en curso",
+          "fr": "Remporte le 120ème combat de l’Experience en cours",
+          "de": "Gewinne den 120. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 120° combate do Experimento atual",
+          "it": "Vinci il 120° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 120. dövüşü kazan",
+          "nl": "Win het 120e gevecht van het huidige Ervaring"
         },
         "amount": 120,
         "category": "collection",
@@ -24119,14 +24775,14 @@
         },
         "condition": {
           "ru": "Выиграть 110-е сражение текущего события",
-          "en": "Win the 110th fight of the current Event",
-          "es": "Gana el 110º combate del Evento en curso",
-          "fr": "Remporte le 110ème combat de l'événement en cours",
-          "de": "Gewinne den 110. Kampf des aktuellen Events",
-          "pt": "Ganhe o 110° combate do evento atual",
-          "it": "Vinci il 110° combattimento dell’evento in corso",
-          "tr": "Mevcut Etkinlikte 110. dövüşü kazan",
-          "nl": "Win het 110e gevecht van het huidige Evenement"
+          "en": "Win the 110th fight of the current Experiment",
+          "es": "Gana el 110º combate del Experimento en curso",
+          "fr": "Remporte le 110ème combat de l’Experience en cours",
+          "de": "Gewinne den 110. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 110° combate do Experimento atual",
+          "it": "Vinci il 110° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 110. dövüşü kazan",
+          "nl": "Win het 110e gevecht van het huidige Ervaring"
         },
         "amount": 110,
         "category": "collection",
@@ -24155,14 +24811,14 @@
         },
         "condition": {
           "ru": "Выиграть 120-е сражение текущего события",
-          "en": "Win the 120th fight of the current Event",
-          "es": "Gana el 120º combate del Evento en curso",
-          "fr": "Remporte le 120ème combat de l'événement en cours",
-          "de": "Gewinne den 120. Kampf des aktuellen Events",
-          "pt": "Ganhe o 120° combate do evento atual",
-          "it": "Vinci il 120° combattimento dell’evento in corso",
-          "tr": "Mevcut Etkinlikte 120. dövüşü kazan",
-          "nl": "Win het 120e gevecht van het huidige Evenement"
+          "en": "Win the 120th fight of the current Experiment",
+          "es": "Gana el 120º combate del Experimento en curso",
+          "fr": "Remporte le 120ème combat de l’Experience en cours",
+          "de": "Gewinne den 120. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 120° combate do Experimento atual",
+          "it": "Vinci il 120° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 120. dövüşü kazan",
+          "nl": "Win het 120e gevecht van het huidige Ervaring"
         },
         "amount": 120,
         "category": "collection",
@@ -25899,14 +26555,14 @@
         },
         "condition": {
           "ru": "Выиграть 120-е сражение текущего события",
-          "en": "Win the 120th fight of the current Event",
-          "es": "Gana el 120º combate del Evento en curso",
-          "fr": "Remporte le 120ème combat de l'événement en cours",
-          "de": "Gewinne den 120. Kampf des aktuellen Events",
-          "pt": "Ganhe o 120° combate do evento atual",
-          "it": "Vinci il 120° combattimento dell’evento in corso",
-          "tr": "Mevcut Etkinlikte 120. dövüşü kazan",
-          "nl": "Win het 120e gevecht van het huidige Evenement"
+          "en": "Win the 120th fight of the current Experiment",
+          "es": "Gana el 120º combate del Experimento en curso",
+          "fr": "Remporte le 120ème combat de l’Experience en cours",
+          "de": "Gewinne den 120. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 120° combate do Experimento atual",
+          "it": "Vinci il 120° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 120. dövüşü kazan",
+          "nl": "Win het 120e gevecht van het huidige Ervaring"
         },
         "amount": 120,
         "category": "collection",

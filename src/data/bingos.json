@@ -765,8 +765,8 @@
         "skin": "hexcity"
       },
       {
-        "specimenId": "Specimen_FF_98",
-        "skin": "_any"
+        "specimenId": "Specimen_FD_12",
+        "skin": "xmas26"
       },
       {
         "specimenId": "Specimen_EC_14",
@@ -781,8 +781,8 @@
         "skin": "hexcity"
       },
       {
-        "specimenId": "Specimen_FF_98",
-        "skin": "_any"
+        "specimenId": "Specimen_EA_09",
+        "skin": "xmas26"
       },
       {
         "specimenId": "Specimen_BE_15",
@@ -797,8 +797,8 @@
         "skin": "hexcity"
       },
       {
-        "specimenId": "Specimen_FF_98",
-        "skin": "_any"
+        "specimenId": "Specimen_CD_04",
+        "skin": "xmas26"
       },
       {
         "specimenId": "Specimen_FA_15",
@@ -821,8 +821,8 @@
         "skin": "halloween"
       },
       {
-        "specimenId": "Specimen_FF_98",
-        "skin": "_any"
+        "specimenId": "Specimen_FD_11",
+        "skin": "xmas26"
       },
       {
         "specimenId": "Specimen_EB_07",
@@ -849,8 +849,8 @@
         "skin": "halloween"
       },
       {
-        "specimenId": "Specimen_FF_98",
-        "skin": "_any"
+        "specimenId": "Specimen_DA_06",
+        "skin": "xmas26"
       }
     ],
     "rewards": [
@@ -8025,5 +8025,168 @@
     ],
     "columns": 4,
     "archived": true
+  },
+  {
+    "title": "morphology_xmas2026",
+    "id": "xmas2026",
+    "mutants": [
+      {
+        "specimenId": "Specimen_CD_04",
+        "skin": "xmas26"
+      },
+      {
+        "specimenId": "Specimen_DC_11",
+        "skin": "winter"
+      },
+      {
+        "specimenId": "Specimen_AB_09",
+        "skin": "_any"
+      },
+      {
+        "specimenId": "Specimen_EC_09",
+        "skin": "winter"
+      },
+      {
+        "specimenId": "Specimen_FF_14",
+        "skin": "_any"
+      },
+      {
+        "specimenId": "Specimen_DD_04",
+        "skin": "xmas25"
+      },
+      {
+        "specimenId": "Specimen_AF_12",
+        "skin": "_any"
+      },
+      {
+        "specimenId": "Specimen_BD_10",
+        "skin": "winter"
+      },
+      {
+        "specimenId": "Specimen_FD_11",
+        "skin": "xmas26"
+      },
+      {
+        "specimenId": "Specimen_DC_10",
+        "skin": "winter"
+      },
+      {
+        "specimenId": "Specimen_CC_11",
+        "skin": "_any"
+      },
+      {
+        "specimenId": "Specimen_CD_11",
+        "skin": "xmas25"
+      },
+      {
+        "specimenId": "Specimen_FC_15",
+        "skin": "_any"
+      },
+      {
+        "specimenId": "Specimen_FD_12",
+        "skin": "xmas26"
+      },
+      {
+        "specimenId": "Specimen_FE_12",
+        "skin": "_any"
+      },
+      {
+        "specimenId": "Specimen_FB_10",
+        "skin": "winter"
+      },
+      {
+        "specimenId": "Specimen_EA_09",
+        "skin": "xmas26"
+      },
+      {
+        "specimenId": "Specimen_FB_06",
+        "skin": "winter"
+      },
+      {
+        "specimenId": "Specimen_FA_13",
+        "skin": "_any"
+      },
+      {
+        "specimenId": "Specimen_DD_09",
+        "skin": "xmas25"
+      },
+      {
+        "specimenId": "Specimen_DE_15",
+        "skin": "_any"
+      },
+      {
+        "specimenId": "Specimen_DF_04",
+        "skin": "winter"
+      },
+      {
+        "specimenId": "Specimen_CF_07",
+        "skin": "_any"
+      },
+      {
+        "specimenId": "Specimen_BD_09",
+        "skin": "winter"
+      },
+      {
+        "specimenId": "Specimen_DA_06",
+        "skin": "xmas26"
+      }
+    ],
+    "rewards": [
+      {
+        "name": "Material_Gacha_Token",
+        "amount": 5,
+        "type": "entity"
+      },
+      {
+        "name": "orb_basic_critical_06",
+        "amount": 3,
+        "type": "entity"
+      },
+      {
+        "name": "Star_Platinum",
+        "amount": 2,
+        "type": "entity"
+      },
+      {
+        "name": "Material_Event_Token",
+        "amount": 12,
+        "type": "entity"
+      },
+      {
+        "name": "orb_basic_attack_06",
+        "amount": 2,
+        "type": "entity"
+      },
+      {
+        "name": "Star_Silver",
+        "amount": 6,
+        "type": "entity"
+      },
+      {
+        "name": "Material_Mystery26_Token",
+        "amount": 5,
+        "type": "entity"
+      },
+      {
+        "name": "Star_Gold",
+        "amount": 2,
+        "type": "entity"
+      },
+      {
+        "name": "Material_Jackpot_Token",
+        "amount": 40,
+        "type": "entity"
+      },
+      {
+        "name": "orb_special_speed_04",
+        "amount": 2,
+        "type": "entity"
+      },
+      {
+        "name": "gold",
+        "amount": 3000,
+        "type": "hardcurrency"
+      }
+    ]
   }
 ]
