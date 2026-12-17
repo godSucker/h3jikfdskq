@@ -15179,11 +15179,10 @@
           "type": "hardcurrency"
         },
         "ribbon": "limited",
-        "exactDateLabel": "≈ 18 декабря",
-        "exactDateStart": "2026-12-18T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateSource": "inherit",
+        "exactDateLabel": "18 — 21 декабря",
+        "exactDateStart": "2026-12-18T10:00:00+00:00",
+        "exactDateEnd": "2026-12-21T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [],
         "packRewards": [
@@ -15213,11 +15212,10 @@
           "type": "softcurrency"
         },
         "ribbon": "legendary",
-        "exactDateLabel": "≈ 18 декабря",
-        "exactDateStart": "2026-12-18T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateSource": "ladder",
+        "exactDateLabel": "18 — 19 декабря",
+        "exactDateStart": "2026-12-18T10:00:00+00:00",
+        "exactDateEnd": "2026-12-19T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
           {
@@ -15235,11 +15233,10 @@
           "type": "usd"
         },
         "ribbon": "new",
-        "exactDateLabel": "≈ 17 декабря",
-        "exactDateStart": "2026-12-17T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateSource": "inherit",
+        "exactDateLabel": "17 — 20 декабря",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-12-20T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [],
         "packRewards": [
@@ -15264,11 +15261,10 @@
           "type": "usd"
         },
         "ribbon": "new",
-        "exactDateLabel": "≈ 17 декабря",
-        "exactDateStart": "2026-12-17T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateSource": "inherit",
+        "exactDateLabel": "17 — 20 декабря",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-12-20T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [],
         "packRewards": [
@@ -15293,11 +15289,10 @@
           "type": "usd"
         },
         "ribbon": "new",
-        "exactDateLabel": "≈ 17 декабря",
-        "exactDateStart": "2026-12-17T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateSource": "inherit",
+        "exactDateLabel": "17 — 20 декабря",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-12-20T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [],
         "packRewards": [
@@ -15322,11 +15317,10 @@
           "type": "usd"
         },
         "ribbon": "new",
-        "exactDateLabel": "≈ 17 декабря",
-        "exactDateStart": "2026-12-17T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateSource": "inherit",
+        "exactDateLabel": "17 — 20 декабря",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-12-20T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [],
         "packRewards": [
@@ -15351,11 +15345,10 @@
           "type": "usd"
         },
         "ribbon": "new",
-        "exactDateLabel": "≈ 17 декабря",
-        "exactDateStart": "2026-12-17T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateSource": "inherit",
+        "exactDateLabel": "17 — 20 декабря",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-12-20T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [],
         "packRewards": [
@@ -15909,9 +15902,10 @@
           "type": "hardcurrency"
         },
         "ribbon": "limited",
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
+        "exactDateLabel": "22 — 23 декабря",
+        "exactDateStart": "2026-12-22T10:00:00+00:00",
+        "exactDateEnd": "2026-12-23T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
           {
@@ -16059,9 +16053,10 @@
           "type": "hardcurrency"
         },
         "ribbon": "limited",
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
+        "exactDateLabel": "21 — 22 декабря",
+        "exactDateStart": "2026-12-21T10:00:00+00:00",
+        "exactDateEnd": "2026-12-22T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
           {
@@ -16203,9 +16198,10 @@
           "type": "hardcurrency"
         },
         "ribbon": "limited",
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
+        "exactDateLabel": "20 — 21 декабря",
+        "exactDateStart": "2026-12-20T10:00:00+00:00",
+        "exactDateEnd": "2026-12-21T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
           {
@@ -16350,9 +16346,10 @@
           "type": "hardcurrency"
         },
         "ribbon": "limited",
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
+        "exactDateLabel": "19 — 20 декабря",
+        "exactDateStart": "2026-12-19T10:00:00+00:00",
+        "exactDateEnd": "2026-12-20T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
           {
@@ -16508,9 +16505,10 @@
           "type": "hardcurrency"
         },
         "ribbon": "limited",
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
+        "exactDateLabel": "18 — 19 декабря",
+        "exactDateStart": "2026-12-18T10:00:00+00:00",
+        "exactDateEnd": "2026-12-19T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
           {
@@ -16652,9 +16650,10 @@
           "type": "hardcurrency"
         },
         "ribbon": "limited",
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
+        "exactDateLabel": "17 — 18 декабря",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-12-18T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
           {
@@ -17079,11 +17078,11 @@
         },
         "ribbon": "limited",
         "discountPercent": null,
-        "exactDateLabel": "≈ 18 декабря",
-        "exactDateStart": "2026-12-18T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateSource": "inherit"
+        "exactDateLabel": "18 — 21 декабря",
+        "exactDateStart": "2026-12-18T10:00:00+00:00",
+        "exactDateEnd": "2026-12-21T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "263|Shop_promo_muto_pack",
@@ -17108,12 +17107,11 @@
         "price": null,
         "ribbon": null,
         "discountPercent": null,
-        "exactDateLabel": "≈ 16 — 18 декабря",
-        "exactDateStart": "2026-12-17T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateLabel": "17 декабря — 19 ноября",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-11-19T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "263|Shop_LuckyBox_Research_IX",
@@ -17125,12 +17123,11 @@
         },
         "ribbon": "limited",
         "discountPercent": null,
-        "exactDateLabel": "≈ 16 — 18 декабря",
-        "exactDateStart": "2026-12-17T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateLabel": "17 — 18 декабря",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-12-18T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "263|shop_lucky_box_research_viii",
@@ -17142,12 +17139,11 @@
         },
         "ribbon": "limited",
         "discountPercent": null,
-        "exactDateLabel": "≈ 16 — 18 декабря",
-        "exactDateStart": "2026-12-17T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateLabel": "22 — 23 декабря",
+        "exactDateStart": "2026-12-22T10:00:00+00:00",
+        "exactDateEnd": "2026-12-23T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "263|Shop_LuckyBox_Research_VI_v3",
@@ -17159,12 +17155,11 @@
         },
         "ribbon": "limited",
         "discountPercent": null,
-        "exactDateLabel": "≈ 16 — 18 декабря",
-        "exactDateStart": "2026-12-17T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateLabel": "20 — 21 декабря",
+        "exactDateStart": "2026-12-20T10:00:00+00:00",
+        "exactDateEnd": "2026-12-21T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "263|Shop_LuckyBox_Research_V",
@@ -17176,12 +17171,11 @@
         },
         "ribbon": "limited",
         "discountPercent": null,
-        "exactDateLabel": "≈ 15 — 17 декабря",
-        "exactDateStart": "2026-12-16T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateLabel": "18 — 19 декабря",
+        "exactDateStart": "2026-12-18T10:00:00+00:00",
+        "exactDateEnd": "2026-12-19T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "263|Shop_LuckyBox_Research_VII",
@@ -17193,12 +17187,11 @@
         },
         "ribbon": "limited",
         "discountPercent": null,
-        "exactDateLabel": "≈ 15 — 17 декабря",
-        "exactDateStart": "2026-12-16T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateLabel": "19 — 20 декабря",
+        "exactDateStart": "2026-12-19T10:00:00+00:00",
+        "exactDateEnd": "2026-12-20T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "263|Shop_LuckyBox_Research_IV_v3",
@@ -17210,12 +17203,11 @@
         },
         "ribbon": "limited",
         "discountPercent": null,
-        "exactDateLabel": "≈ 15 — 17 декабря",
-        "exactDateStart": "2026-12-16T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateLabel": "21 — 22 декабря",
+        "exactDateStart": "2026-12-21T10:00:00+00:00",
+        "exactDateEnd": "2026-12-22T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "263|Daily_news_mystery_building_2026",
@@ -20401,9 +20393,10 @@
           "type": "hardcurrency"
         },
         "ribbon": "seasonal",
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
+        "exactDateLabel": "17 декабря — 20 октября",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-10-20T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
           {
@@ -20474,9 +20467,10 @@
           "type": "hardcurrency"
         },
         "ribbon": "seasonal",
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
+        "exactDateLabel": "17 — 20 декабря",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-12-20T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
           {
@@ -20594,12 +20588,11 @@
         "price": null,
         "ribbon": null,
         "discountPercent": null,
-        "exactDateLabel": "≈ 3 — 5 января",
-        "exactDateStart": "2027-01-04T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateLabel": "17 декабря — 8 января",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2027-01-08T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "264|filter_dungeon_xmas26_1",
@@ -20608,12 +20601,11 @@
         "price": null,
         "ribbon": null,
         "discountPercent": null,
-        "exactDateLabel": "≈ 3 — 5 января",
-        "exactDateStart": "2027-01-04T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateLabel": "17 — 28 декабря",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-12-28T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "264|Bingo_morphology_xmas26",
@@ -20622,12 +20614,11 @@
         "price": null,
         "ribbon": null,
         "discountPercent": null,
-        "exactDateLabel": "≈ 3 — 5 января",
-        "exactDateStart": "2027-01-04T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateLabel": "17 — 23 декабря",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-12-23T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "264|PayWall_xmas26_tokens",
@@ -20636,12 +20627,11 @@
         "price": null,
         "ribbon": null,
         "discountPercent": null,
-        "exactDateLabel": "≈ 3 — 5 января",
-        "exactDateStart": "2027-01-04T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateLabel": "17 — 20 декабря",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-12-20T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "264|Shop_Xmas26_token_pack_5",
@@ -21124,12 +21114,10 @@
         },
         "ribbon": "seasonal",
         "discountPercent": null,
-        "exactDateLabel": "≈ 3 — 5 января",
-        "exactDateStart": "2027-01-04T10:00:00.000Z",
+        "exactDateLabel": null,
+        "exactDateStart": null,
         "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateApprox": false
       },
       {
         "id": "264|Shop_Mystery_Xmas26_1",
@@ -21141,12 +21129,11 @@
         },
         "ribbon": "seasonal",
         "discountPercent": null,
-        "exactDateLabel": "≈ 3 — 5 января",
-        "exactDateStart": "2027-01-04T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateLabel": "17 декабря — 20 октября",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-10-20T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "264|PayWall_xmas26_mutants",
@@ -21155,12 +21142,10 @@
         "price": null,
         "ribbon": null,
         "discountPercent": null,
-        "exactDateLabel": "≈ 3 — 5 января",
-        "exactDateStart": "2027-01-04T10:00:00.000Z",
+        "exactDateLabel": null,
+        "exactDateStart": null,
         "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateApprox": false
       },
       {
         "id": "264|PayWall_xmas26_special",
@@ -21169,12 +21154,10 @@
         "price": null,
         "ribbon": null,
         "discountPercent": null,
-        "exactDateLabel": "≈ 3 — 5 января",
-        "exactDateStart": "2027-01-04T10:00:00.000Z",
+        "exactDateLabel": null,
+        "exactDateStart": null,
         "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateApprox": false
       },
       {
         "id": "264|Shop_Pack_Xmas26_3",
@@ -21186,12 +21169,10 @@
         },
         "ribbon": "seasonal",
         "discountPercent": null,
-        "exactDateLabel": "≈ 3 — 5 января",
-        "exactDateStart": "2027-01-04T10:00:00.000Z",
+        "exactDateLabel": null,
+        "exactDateStart": null,
         "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateApprox": false
       },
       {
         "id": "264|Shop_Pack_Xmas26_2",
@@ -21203,12 +21184,10 @@
         },
         "ribbon": "seasonal",
         "discountPercent": null,
-        "exactDateLabel": "≈ 3 — 5 января",
-        "exactDateStart": "2027-01-04T10:00:00.000Z",
+        "exactDateLabel": null,
+        "exactDateStart": null,
         "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateApprox": false
       },
       {
         "id": "264|Shop_Pack_Xmas26_1",
@@ -21220,12 +21199,11 @@
         },
         "ribbon": "seasonal",
         "discountPercent": null,
-        "exactDateLabel": "≈ 3 — 5 января",
-        "exactDateStart": "2027-01-04T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateLabel": "17 — 20 декабря",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-12-20T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       }
     ],
     "link": "/announcements",
@@ -21389,9 +21367,9 @@
           "name": "Арктический жетон",
           "image": "/materials/Material_Xmas26_Token.png"
         },
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
+        "exactDateLabel": "17 декабря — 22 января",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2027-01-22T10:00:00+00:00",
         "exactDateOpenEnd": false,
         "star": "gold",
         "skin": "winter"
@@ -21408,9 +21386,9 @@
           "name": "Арктический жетон",
           "image": "/materials/Material_Xmas26_Token.png"
         },
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
+        "exactDateLabel": "17 декабря — 22 января",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2027-01-22T10:00:00+00:00",
         "exactDateOpenEnd": false,
         "star": "gold",
         "skin": "xmas25"
@@ -21427,9 +21405,9 @@
           "name": "Арктический жетон",
           "image": "/materials/Material_Xmas26_Token.png"
         },
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
+        "exactDateLabel": "17 декабря — 22 января",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2027-01-22T10:00:00+00:00",
         "exactDateOpenEnd": false,
         "star": "gold",
         "skin": "xmas26"
@@ -21470,5 +21448,23 @@
       }
     ],
     "link": "/guides#quests"
+  },
+  {
+    "id": "ladder-1797508276220-0",
+    "date": "2026-12-17T11:51:15.166Z",
+    "category": "ladder",
+    "title": "Лесенка «Зима 2026» (100 боёв)",
+    "items": [
+      {
+        "id": "xmas26_1",
+        "name": "Лесенка «Зима 2026» (100 боёв)",
+        "image": "/dungeon-covers/xmas26_1.png",
+        "exactDateLabel": "17 — 28 декабря",
+        "exactDateStart": "2026-12-17T10:00:00+00:00",
+        "exactDateEnd": "2026-12-28T10:00:00+00:00",
+        "rewardMutantId": null
+      }
+    ],
+    "link": "/guides"
   }
 ]
