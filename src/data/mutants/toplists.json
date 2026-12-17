@@ -3870,6 +3870,13 @@
             "value": 314
           },
           {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 312
+          },
+          {
             "id": "specimen_e_03",
             "name": "Церера",
             "star": "platinum",
@@ -8935,6 +8942,13 @@
             "value": 1130
           },
           {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 1130
+          },
+          {
             "id": "specimen_d_14",
             "name": "Апиархия",
             "star": "platinum",
@@ -10915,6 +10929,13 @@
             "name": "Жиганто-Моаи",
             "star": "normal",
             "icon": "/textures_by_mutant/ae_14/specimen_ae_14_normal.webp",
+            "value": 5
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
             "value": 5
           },
           {
@@ -16882,6 +16903,13 @@
             "star": "normal",
             "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
             "value": 42
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 42
           }
         ],
         "abilities": {
@@ -21417,6 +21445,14 @@
               "value": 99
             },
             {
+              "id": "specimen_fc_15",
+              "name": "FC_15",
+              "star": "normal",
+              "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+              "pct": 30,
+              "value": 94
+            },
+            {
               "id": "specimen_fb_11",
               "name": "Ходячий кошмар",
               "star": "platinum",
@@ -25306,6 +25342,13 @@
             "star": "platinum",
             "icon": "/textures_by_mutant/db_02/specimen_db_02_platinum.webp",
             "value": 1894
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 1825
           }
         ],
         "atk2": [
@@ -30359,6 +30402,13 @@
             "value": 4407
           },
           {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 4407
+          },
+          {
             "id": "specimen_d_14",
             "name": "Апиархия",
             "star": "platinum",
@@ -32339,6 +32389,13 @@
             "name": "Жиганто-Моаи",
             "star": "normal",
             "icon": "/textures_by_mutant/ae_14/specimen_ae_14_normal.webp",
+            "value": 5
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
             "value": 5
           },
           {
@@ -38306,6 +38363,13 @@
             "star": "normal",
             "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
             "value": 1260
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 1260
           }
         ],
         "abilities": {
@@ -42841,6 +42905,14 @@
               "value": 778
             },
             {
+              "id": "specimen_fc_15",
+              "name": "FC_15",
+              "star": "normal",
+              "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+              "pct": 30,
+              "value": 547
+            },
+            {
               "id": "specimen_fb_11",
               "name": "Ходячий кошмар",
               "star": "platinum",
@@ -46803,6 +46875,13 @@
             "value": 1130
           },
           {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 1130
+          },
+          {
             "id": "specimen_d_14",
             "name": "Апиархия",
             "star": "platinum",
@@ -48783,6 +48862,13 @@
             "name": "Фрактальный заклинатель",
             "star": "platinum",
             "icon": "/textures_by_mutant/fa_14/specimen_fa_14_platinum.webp",
+            "value": 5
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
             "value": 5
           },
           {
@@ -54750,6 +54836,13 @@
             "star": "normal",
             "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
             "value": 42
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 42
           }
         ],
         "abilities": {
@@ -58640,6 +58733,13 @@
             "star": "platinum",
             "icon": "/textures_by_mutant/db_02/specimen_db_02_platinum.webp",
             "value": 1894
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 1825
           }
         ],
         "atk2": [
@@ -63693,6 +63793,13 @@
             "value": 4407
           },
           {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 4407
+          },
+          {
             "id": "specimen_d_14",
             "name": "Апиархия",
             "star": "platinum",
@@ -65673,6 +65780,13 @@
             "name": "Фрактальный заклинатель",
             "star": "platinum",
             "icon": "/textures_by_mutant/fa_14/specimen_fa_14_platinum.webp",
+            "value": 5
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
             "value": 5
           },
           {
@@ -71640,6 +71754,13 @@
             "star": "normal",
             "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
             "value": 1260
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "FC_15",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 1260
           }
         ],
         "abilities": {
@@ -76173,6 +76294,14 @@
               "icon": "/textures_by_mutant/fa_11/specimen_fa_11_platinum.webp",
               "pct": 10,
               "value": 778
+            },
+            {
+              "id": "specimen_fc_15",
+              "name": "FC_15",
+              "star": "normal",
+              "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+              "pct": 30,
+              "value": 547
             },
             {
               "id": "specimen_fb_11",
