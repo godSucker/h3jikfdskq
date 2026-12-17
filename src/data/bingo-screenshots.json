@@ -1,8 +1,8 @@
 {
   "2026_events": {
-    "hash": "2fiht1qpvt1",
-    "file": "/bingo-screenshots/2026_events-2fiht1qpvt1.png",
-    "renderedAt": "2026-11-28T07:06:36.203Z"
+    "hash": "1w7nddaz0ck",
+    "file": "/bingo-screenshots/2026_events-1w7nddaz0ck.png",
+    "renderedAt": "2026-12-17T10:21:38.587Z"
   },
   "2026_mutants": {
     "hash": "1tyhvp3zzdj",
@@ -13,5 +13,10 @@
     "hash": "e7s9r5wuu4",
     "file": "/bingo-screenshots/2026_skins-e7s9r5wuu4.png",
     "renderedAt": "2026-12-10T12:11:47.259Z"
+  },
+  "xmas2026": {
+    "hash": "1ms2ww8ip25",
+    "file": "/bingo-screenshots/xmas2026-1ms2ww8ip25.png",
+    "renderedAt": "2026-12-17T10:22:10.821Z"
   }
 }
