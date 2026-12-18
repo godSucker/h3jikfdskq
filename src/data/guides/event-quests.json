@@ -15,7 +15,7 @@
     "nameSource": "authored",
     "permanent": false,
     "requiredLevel": 5,
-    "icon": "https://s-ak.kobojo.com/mutants/assets/mobile/icon-quest/quest_xmas26.png",
+    "icon": "https://s-ak.kobojo.com/mutants/assets/mobile/icon-quest/quest_xmas26_1.png",
     "dateStart": "2026-12-17T10:00:00+00:00",
     "dateEnd": "2026-12-28T10:00:00+00:00",
     "steps": [
@@ -613,7 +613,7 @@
     "nameSource": "authored",
     "permanent": false,
     "requiredLevel": null,
-    "icon": "https://s-ak.kobojo.com/mutants/assets/mobile/icon-quest/quest_xmas26.png",
+    "icon": "https://s-ak.kobojo.com/mutants/assets/mobile/icon-quest/quest_xmas26_1.png",
     "dateStart": null,
     "dateEnd": null,
     "steps": [
