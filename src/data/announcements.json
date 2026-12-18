@@ -20909,7 +20909,7 @@
       {
         "id": "264|Shop_LuckyBox_Galactic_Elite",
         "name": "элитный контейнер «Галактики»",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_mystery_elite_galactic-en.jpg",
         "price": {
           "amount": 700,
           "type": "hardcurrency"
@@ -20925,7 +20925,7 @@
       {
         "id": "264|Shop_LuckyBox_Zoo_Elite",
         "name": "элитный контейнер «зооморфа»",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_mystery_elite_zoo-ru.jpg",
         "price": {
           "amount": 700,
           "type": "hardcurrency"
