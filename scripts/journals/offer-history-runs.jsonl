@@ -442,3 +442,5 @@
 {"ts":"2026-12-20T10:13:41.711Z","script":"offer-history","status":"ok","mutants":432,"changed":false,"stats":{"shop":1037,"droppedLowChanceBox":764,"lastSeen":27,"gacha":120,"dungeon":9,"hall":3,"eventHall":6,"mystery":12,"pvp":63}}
 {"ts":"2026-12-20T11:03:55.734Z","script":"hall-rotations","status":"full","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
 {"ts":"2026-12-20T11:04:00.799Z","script":"offer-history","status":"ok","mutants":432,"changed":false,"stats":{"shop":1037,"droppedLowChanceBox":764,"lastSeen":27,"gacha":120,"dungeon":9,"hall":3,"eventHall":6,"mystery":12,"pvp":63}}
+{"ts":"2026-12-20T12:04:08.977Z","script":"hall-rotations","status":"full","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
+{"ts":"2026-12-20T12:04:13.888Z","script":"offer-history","status":"ok","mutants":432,"changed":false,"stats":{"shop":1037,"droppedLowChanceBox":764,"lastSeen":27,"gacha":120,"dungeon":9,"hall":3,"eventHall":6,"mystery":12,"pvp":63}}
