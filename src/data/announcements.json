@@ -16886,7 +16886,7 @@
       {
         "id": "263|Shop_stars_road_xmas26",
         "name": "Звездное предложение",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_winter_stars-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_winter_stars-ru.jpg",
         "price": {
           "amount": 250,
           "type": "hardcurrency"
