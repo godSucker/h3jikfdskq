@@ -16916,7 +16916,7 @@
       {
         "id": "263|Daily_news_tech_V2",
         "name": "Скоро: скидка техцентра",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_tech_v2-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_tech_v2-en.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
@@ -20852,7 +20852,7 @@
       {
         "id": "264|Shop_Pack_Fuschia",
         "name": "Набор «Фуксия»",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_pack_fuschia-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
         "price": {
           "amount": 4500,
           "type": "hardcurrency"
@@ -20882,7 +20882,7 @@
       {
         "id": "264|Shop_LuckyBox_Galactic_Elite",
         "name": "элитный контейнер «Галактики»",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_mystery_elite_galactic-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_mystery_elite_galactic-ru.jpg",
         "price": {
           "amount": 700,
           "type": "hardcurrency"
