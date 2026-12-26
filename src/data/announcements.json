@@ -20843,7 +20843,7 @@
       {
         "id": "264|OneDayOneBox_Elite",
         "name": "Onedayonebox Elite",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_onedayonebox_elite-en.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
@@ -20857,7 +20857,7 @@
       {
         "id": "264|Shop_LuckyBox_Galactic_Elite",
         "name": "элитный контейнер «Галактики»",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_mystery_elite_galactic-ru.jpg",
         "price": {
           "amount": 700,
           "type": "hardcurrency"
@@ -21511,5 +21511,158 @@
       }
     ],
     "link": "/evolution/evotech-calculator"
+  },
+  {
+    "id": "reactor-1798279940838",
+    "date": "2026-12-26T10:12:19.784Z",
+    "category": "reactor",
+    "title": "Ротация генераторов: 16",
+    "items": [
+      {
+        "id": "starwars",
+        "name": "Космические войны",
+        "image": "/reactor/starwars.png",
+        "exactDateLabel": "26 — 29 декабря",
+        "exactDateStart": "2026-12-26T10:00:00+00:00",
+        "exactDateEnd": "2026-12-29T10:00:00+00:00",
+        "rewardMutantId": "specimen_bf_04"
+      },
+      {
+        "id": "heroes",
+        "name": "Супергерои",
+        "image": "/reactor/heroes.png",
+        "exactDateLabel": "26 — 28 декабря",
+        "exactDateStart": "2026-12-26T10:00:00+00:00",
+        "exactDateEnd": "2026-12-28T10:00:00+00:00",
+        "rewardMutantId": "specimen_ef_02"
+      },
+      {
+        "id": "lucha",
+        "name": "Мучачо's",
+        "image": "/reactor/lucha.png",
+        "exactDateLabel": "26 — 27 декабря",
+        "exactDateStart": "2026-12-26T10:00:00+00:00",
+        "exactDateEnd": "2026-12-27T10:00:00+00:00",
+        "rewardMutantId": "specimen_ac_07"
+      },
+      {
+        "id": "japan",
+        "name": "Япония",
+        "image": "/reactor/japan.png",
+        "exactDateLabel": "6 января — 12 февраля",
+        "exactDateStart": "2027-01-06T10:00:00+00:00",
+        "exactDateEnd": "2027-02-12T10:00:00+00:00",
+        "rewardMutantId": "specimen_fd_03"
+      },
+      {
+        "id": "gachaboss",
+        "name": "Большой босс",
+        "image": "/reactor/gachaboss.png",
+        "exactDateLabel": "27 — 30 декабря",
+        "exactDateStart": "2026-12-27T10:00:00+00:00",
+        "exactDateEnd": "2026-12-30T10:00:00+00:00",
+        "rewardMutantId": "specimen_ab_05"
+      },
+      {
+        "id": "movies",
+        "name": "Кино",
+        "image": "/reactor/movies.png",
+        "exactDateLabel": "5 — 6 января",
+        "exactDateStart": "2027-01-05T10:00:00+00:00",
+        "exactDateEnd": "2027-01-06T10:00:00+00:00",
+        "rewardMutantId": "specimen_fa_06"
+      },
+      {
+        "id": "beach",
+        "name": "Тропическое лето",
+        "image": "/reactor/beach.png",
+        "exactDateLabel": "6 января — 12 февраля",
+        "exactDateStart": "2027-01-06T10:00:00+00:00",
+        "exactDateEnd": "2027-02-12T10:00:00+00:00",
+        "rewardMutantId": "specimen_ca_11"
+      },
+      {
+        "id": "steampunk",
+        "name": "Стимпанк",
+        "image": "/reactor/steampunk.png",
+        "exactDateLabel": "29 декабря — 1 января",
+        "exactDateStart": "2026-12-29T10:00:00+00:00",
+        "exactDateEnd": "2027-01-01T10:00:00+00:00",
+        "rewardMutantId": "specimen_ad_01"
+      },
+      {
+        "id": "girl",
+        "name": "Хищницы",
+        "image": "/reactor/girl.png",
+        "exactDateLabel": "28 — 31 декабря",
+        "exactDateStart": "2026-12-28T10:00:00+00:00",
+        "exactDateEnd": "2026-12-31T10:00:00+00:00",
+        "rewardMutantId": "specimen_cf_01"
+      },
+      {
+        "id": "olympians",
+        "name": "Боги арены",
+        "image": "/reactor/olympians.png",
+        "exactDateLabel": "4 — 6 января",
+        "exactDateStart": "2027-01-04T10:00:00+00:00",
+        "exactDateEnd": "2027-01-06T10:00:00+00:00",
+        "rewardMutantId": "specimen_ec_06"
+      },
+      {
+        "id": "fantasy",
+        "name": "Темное фентези",
+        "image": "/reactor/fantasy.png",
+        "exactDateLabel": "3 — 6 января",
+        "exactDateStart": "2027-01-03T10:00:00+00:00",
+        "exactDateEnd": "2027-01-06T10:00:00+00:00",
+        "rewardMutantId": "specimen_fc_09"
+      },
+      {
+        "id": "elements",
+        "name": "Команда элементалей",
+        "image": "/reactor/elements.png",
+        "exactDateLabel": "2 — 5 января",
+        "exactDateStart": "2027-01-02T10:00:00+00:00",
+        "exactDateEnd": "2027-01-05T10:00:00+00:00",
+        "rewardMutantId": "specimen_eb_06"
+      },
+      {
+        "id": "villains",
+        "name": "Супер злодеи",
+        "image": "/reactor/villains.png",
+        "exactDateLabel": "30 декабря — 2 января",
+        "exactDateStart": "2026-12-30T10:00:00+00:00",
+        "exactDateEnd": "2027-01-02T10:00:00+00:00",
+        "rewardMutantId": "specimen_ce_05"
+      },
+      {
+        "id": "olympics",
+        "name": "Кровавые игры",
+        "image": "/reactor/olympics.png",
+        "exactDateLabel": "1 — 4 января",
+        "exactDateStart": "2027-01-01T10:00:00+00:00",
+        "exactDateEnd": "2027-01-04T10:00:00+00:00",
+        "rewardMutantId": "specimen_ca_14"
+      },
+      {
+        "id": "checkmate",
+        "name": "Шахматы",
+        "image": "/reactor/checkmate.png",
+        "exactDateLabel": "6 января — 12 февраля",
+        "exactDateStart": "2027-01-06T10:00:00+00:00",
+        "exactDateEnd": "2027-02-12T10:00:00+00:00",
+        "rewardMutantId": "specimen_cc_14"
+      },
+      {
+        "id": "gemstones",
+        "name": "Самоцветы",
+        "image": "/reactor/gemstones.png",
+        "exactDateLabel": "31 декабря — 3 января",
+        "exactDateStart": "2026-12-31T10:00:00+00:00",
+        "exactDateEnd": "2027-01-03T10:00:00+00:00",
+        "rewardMutantId": "specimen_ef_15"
+      }
+    ],
+    "link": "/simulators/reactor"
   }
 ]
