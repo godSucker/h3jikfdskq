@@ -3394,5 +3394,11 @@
     "lore": "This space commander has developed impressive telekinetic powers that allow him to detect and control clusters of rocks in space. Repeated use of this power allowed him to gain control over an entire quadrant of the galaxy, before his empire collapsed, destroyed by a giant meteorite diverted from its orbit during a conflict. Since then, he has contented himself with glory in the galaxy’s arenas, crushing meteorites onto his opponents all day long.",
     "atk1Name": "Meteor Shower",
     "atk2Name": "Meteoric Armageddon"
+  },
+  "specimen_fc_15": {
+    "name": "The Unexpected Link",
+    "lore": "(All information pertaining to this mutant are confidential. These will be made available when Darwin completes his analysis.)",
+    "atk1Name": "Piercing Chains",
+    "atk2Name": "Interlinked Thoughts"
   }
 }

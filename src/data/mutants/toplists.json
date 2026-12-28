@@ -1770,6 +1770,13 @@
             "value": 1188
           },
           {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 1188
+          },
+          {
             "id": "specimen_fc_03",
             "name": "Ориас",
             "star": "normal",
@@ -3868,13 +3875,6 @@
             "star": "platinum",
             "icon": "/textures_by_mutant/ca_04/specimen_ca_04_platinum.webp",
             "value": 314
-          },
-          {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-            "value": 312
           },
           {
             "id": "specimen_e_03",
@@ -6049,6 +6049,13 @@
             "star": "normal",
             "icon": "/textures_by_mutant/d_03/specimen_d_03_normal.webp",
             "value": 4218
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 4217
           },
           {
             "id": "specimen_ae_14",
@@ -8942,13 +8949,6 @@
             "value": 1130
           },
           {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-            "value": 1130
-          },
-          {
             "id": "specimen_d_14",
             "name": "Апиархия",
             "star": "platinum",
@@ -10932,13 +10932,6 @@
             "value": 5
           },
           {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-            "value": 5
-          },
-          {
             "id": "specimen_cc_01",
             "name": "Кошмарыцарь Севера",
             "star": "platinum",
@@ -12738,6 +12731,13 @@
             "value": 3.39
           },
           {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 3.39
+          },
+          {
             "id": "specimen_df_01",
             "name": "Благородный дракон",
             "star": "platinum",
@@ -13045,6 +13045,13 @@
             "name": "Маджика, Королева Арифмантики",
             "star": "normal",
             "icon": "/textures_by_mutant/fa_15/specimen_fa_15_normal.webp",
+            "value": 84
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
             "value": 84
           },
           {
@@ -16902,13 +16909,6 @@
             "name": "Астеро, Владыка Космоса",
             "star": "normal",
             "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
-            "value": 42
-          },
-          {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
             "value": 42
           }
         ],
@@ -20813,6 +20813,14 @@
               "value": 451
             },
             {
+              "id": "specimen_fc_15",
+              "name": "Неожиданная связь",
+              "star": "normal",
+              "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+              "pct": 38,
+              "value": 451
+            },
+            {
               "id": "specimen_bc_08",
               "name": "Транн",
               "star": "platinum",
@@ -21445,14 +21453,6 @@
               "value": 99
             },
             {
-              "id": "specimen_fc_15",
-              "name": "FC_15",
-              "star": "normal",
-              "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-              "pct": 30,
-              "value": 94
-            },
-            {
               "id": "specimen_fb_11",
               "name": "Ходячий кошмар",
               "star": "platinum",
@@ -21744,6 +21744,13 @@
             "star": "platinum",
             "icon": "/textures_by_mutant/fe_08/specimen_fe_08_platinum.webp",
             "value": 12174
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 12148
           },
           {
             "id": "specimen_bb_13",
@@ -25342,13 +25349,6 @@
             "star": "platinum",
             "icon": "/textures_by_mutant/db_02/specimen_db_02_platinum.webp",
             "value": 1894
-          },
-          {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-            "value": 1825
           }
         ],
         "atk2": [
@@ -27509,6 +27509,13 @@
             "star": "normal",
             "icon": "/textures_by_mutant/d_03/specimen_d_03_normal.webp",
             "value": 16450
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 16446
           },
           {
             "id": "specimen_ae_14",
@@ -30402,13 +30409,6 @@
             "value": 4407
           },
           {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-            "value": 4407
-          },
-          {
             "id": "specimen_d_14",
             "name": "Апиархия",
             "star": "platinum",
@@ -32392,13 +32392,6 @@
             "value": 5
           },
           {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-            "value": 5
-          },
-          {
             "id": "specimen_cc_01",
             "name": "Кошмарыцарь Севера",
             "star": "platinum",
@@ -34198,6 +34191,13 @@
             "value": 3.39
           },
           {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 3.39
+          },
+          {
             "id": "specimen_df_01",
             "name": "Благородный дракон",
             "star": "platinum",
@@ -34505,6 +34505,13 @@
             "name": "Маджика, Королева Арифмантики",
             "star": "normal",
             "icon": "/textures_by_mutant/fa_15/specimen_fa_15_normal.webp",
+            "value": 2520
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
             "value": 2520
           },
           {
@@ -38363,13 +38370,6 @@
             "star": "normal",
             "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
             "value": 1260
-          },
-          {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-            "value": 1260
           }
         ],
         "abilities": {
@@ -42065,6 +42065,14 @@
               "value": 4914
             },
             {
+              "id": "specimen_fc_15",
+              "name": "Неожиданная связь",
+              "star": "normal",
+              "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+              "pct": 38,
+              "value": 4616
+            },
+            {
               "id": "specimen_be_11",
               "name": "Окулюс",
               "star": "platinum",
@@ -42903,14 +42911,6 @@
               "icon": "/textures_by_mutant/fa_11/specimen_fa_11_platinum.webp",
               "pct": 10,
               "value": 778
-            },
-            {
-              "id": "specimen_fc_15",
-              "name": "FC_15",
-              "star": "normal",
-              "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-              "pct": 30,
-              "value": 547
             },
             {
               "id": "specimen_fb_11",
@@ -43961,6 +43961,13 @@
             "star": "normal",
             "icon": "/textures_by_mutant/d_03/specimen_d_03_normal.webp",
             "value": 4218
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 4217
           },
           {
             "id": "specimen_ae_14",
@@ -46875,13 +46882,6 @@
             "value": 1130
           },
           {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-            "value": 1130
-          },
-          {
             "id": "specimen_d_14",
             "name": "Апиархия",
             "star": "platinum",
@@ -48865,13 +48865,6 @@
             "value": 5
           },
           {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-            "value": 5
-          },
-          {
             "id": "specimen_cc_01",
             "name": "Кошмарыцарь Севера",
             "star": "platinum",
@@ -50671,6 +50664,13 @@
             "value": 3.39
           },
           {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 3.39
+          },
+          {
             "id": "specimen_df_01",
             "name": "Благородный дракон",
             "star": "platinum",
@@ -50978,6 +50978,13 @@
             "name": "Маджика, Королева Арифмантики",
             "star": "normal",
             "icon": "/textures_by_mutant/fa_15/specimen_fa_15_normal.webp",
+            "value": 84
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
             "value": 84
           },
           {
@@ -54836,13 +54843,6 @@
             "star": "normal",
             "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
             "value": 42
-          },
-          {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-            "value": 42
           }
         ],
         "abilities": {
@@ -55114,6 +55114,13 @@
             "star": "platinum",
             "icon": "/textures_by_mutant/fe_08/specimen_fe_08_platinum.webp",
             "value": 12174
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 12148
           },
           {
             "id": "specimen_bb_13",
@@ -58733,13 +58740,6 @@
             "star": "platinum",
             "icon": "/textures_by_mutant/db_02/specimen_db_02_platinum.webp",
             "value": 1894
-          },
-          {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-            "value": 1825
           }
         ],
         "atk2": [
@@ -60879,6 +60879,13 @@
             "star": "normal",
             "icon": "/textures_by_mutant/d_03/specimen_d_03_normal.webp",
             "value": 16450
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 16446
           },
           {
             "id": "specimen_ae_14",
@@ -63793,13 +63800,6 @@
             "value": 4407
           },
           {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-            "value": 4407
-          },
-          {
             "id": "specimen_d_14",
             "name": "Апиархия",
             "star": "platinum",
@@ -65783,13 +65783,6 @@
             "value": 5
           },
           {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-            "value": 5
-          },
-          {
             "id": "specimen_cc_01",
             "name": "Кошмарыцарь Севера",
             "star": "platinum",
@@ -67589,6 +67582,13 @@
             "value": 3.39
           },
           {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+            "value": 3.39
+          },
+          {
             "id": "specimen_df_01",
             "name": "Благородный дракон",
             "star": "platinum",
@@ -67896,6 +67896,13 @@
             "name": "Маджика, Королева Арифмантики",
             "star": "normal",
             "icon": "/textures_by_mutant/fa_15/specimen_fa_15_normal.webp",
+            "value": 2520
+          },
+          {
+            "id": "specimen_fc_15",
+            "name": "Неожиданная связь",
+            "star": "normal",
+            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
             "value": 2520
           },
           {
@@ -71754,13 +71761,6 @@
             "star": "normal",
             "icon": "/textures_by_mutant/ee_14/specimen_ee_14_normal.webp",
             "value": 1260
-          },
-          {
-            "id": "specimen_fc_15",
-            "name": "FC_15",
-            "star": "normal",
-            "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-            "value": 1260
           }
         ],
         "abilities": {
@@ -75456,6 +75456,14 @@
               "value": 4914
             },
             {
+              "id": "specimen_fc_15",
+              "name": "Неожиданная связь",
+              "star": "normal",
+              "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+              "pct": 38,
+              "value": 4616
+            },
+            {
               "id": "specimen_be_11",
               "name": "Окулюс",
               "star": "platinum",
@@ -76294,14 +76302,6 @@
               "icon": "/textures_by_mutant/fa_11/specimen_fa_11_platinum.webp",
               "pct": 10,
               "value": 778
-            },
-            {
-              "id": "specimen_fc_15",
-              "name": "FC_15",
-              "star": "normal",
-              "icon": "/textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
-              "pct": 30,
-              "value": 547
             },
             {
               "id": "specimen_fb_11",

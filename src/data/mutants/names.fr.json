@@ -3394,5 +3394,11 @@
     "lore": "Ce commandant spatial a développé d’impressionnants pouvoir télékinétiques lui permettant de détecter et contrôler les amas de roches présents dans l’espace. L’utilisation de ce pouvoir de façon répétée lui a permis d’acquérir le contrôle sur un quadrant entier de la galaxie, avant que son empire s’effondre, détruit par un météore géant détourné de son orbite lors d’un conflit. Depuis, il se contente de la gloire dans les arènes de la galaxie en écrasant des météorites sur ses adversaires à longueur de journée.",
     "atk1Name": "Pluie de Météores",
     "atk2Name": "Apocalypse Météorique"
+  },
+  "specimen_fc_15": {
+    "name": "Le Chaînon Inattendu",
+    "lore": "(Les informations concernant ce mutant sont confidentielles, elles ne seront disponibles que lorsque Darwin l’aura analysé en détail)",
+    "atk1Name": "Chaînes transperçantes",
+    "atk2Name": "Pensées entrelacées"
   }
 }

@@ -3388,5 +3388,11 @@
     "lore": "Este comandante espacial desenvolveu impressionantes poderes telecinéticos que lhe permitem detetar e controlar aglomerados de rochas no espaço. O uso repetido deste poder permitiu-lhe ganhar controlo sobre um quadrante inteiro da galáxia, antes de o seu império entrar em colapso, destruído por um meteorito gigante desviado da sua órbita durante um conflito. Desde então, tem-se contentado com a glória nas arenas da galáxia, lançando meteoritos sobre os seus adversários o dia inteiro.",
     "atk1Name": "Chuva de Meteoros",
     "atk2Name": "Armagedão Meteorítico"
+  },
+  "specimen_fc_15": {
+    "name": "A Ligação Inesperada",
+    "lore": "(Todas as informações relativas a este mutante são confidenciais. Estas serão disponibilizadas quando o Darwin concluir a sua análise.)",
+    "atk1Name": "Correntes Penetrantes",
+    "atk2Name": "Pensamentos Interligados"
   }
 }

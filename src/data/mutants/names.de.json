@@ -3394,5 +3394,11 @@
     "lore": "Dieser Weltraumkommandant hat beeindruckende telekinetische Kräfte entwickelt, die es ihm ermöglichen, Gesteinsansammlungen im Weltraum zu orten und zu kontrollieren. Durch den wiederholten Einsatz dieser Kraft gelang es ihm, die Kontrolle über einen ganzen Quadranten der Galaxie zu erlangen, bevor sein Imperium zusammenbrach – zerstört durch einen riesigen Meteoriten, der während eines Konflikts aus seiner Umlaufbahn abgelenkt worden war. Seitdem begnügt er sich damit, in den Arenen der Galaxie Ruhm zu erlangen, indem er den ganzen Tag lang Meteoriten auf seine Gegner herabregnen lässt.",
     "atk1Name": "Meteoritenschauer",
     "atk2Name": "Meteoritenapokalypse"
+  },
+  "specimen_fc_15": {
+    "name": "Die unerwartete Verbindung",
+    "lore": "(Alle Informationen zu diesem Mutanten sind vertraulich. Sie werden veröffentlicht, sobald Darwin seine Analyse abgeschlossen hat.)",
+    "atk1Name": "Durchdringende Ketten",
+    "atk2Name": "Verknüpfte Gedanken"
   }
 }
