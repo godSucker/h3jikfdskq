@@ -74,8 +74,8 @@
     "permanent": false,
     "requiredLevel": 5,
     "icon": "https://s-ak.kobojo.com/mutants/assets/mobile/icon-quest/quest_xmas26_2.png",
-    "dateStart": null,
-    "dateEnd": null,
+    "dateStart": "2026-12-28T10:00:00+00:00",
+    "dateEnd": "2027-01-08T10:00:00+00:00",
     "steps": [
       {
         "id": "5571",
@@ -852,8 +852,8 @@
     "permanent": false,
     "requiredLevel": 5,
     "icon": "https://s-ak.kobojo.com/mutants/assets/mobile/icon-quest/quest_xmas26_1.png",
-    "dateStart": "2026-12-17T10:00:00+00:00",
-    "dateEnd": "2026-12-28T10:00:00+00:00",
+    "dateStart": null,
+    "dateEnd": null,
     "steps": [
       {
         "id": "5489",
