@@ -1,5 +1,841 @@
 [
   {
+    "filter": "filter_xmas2_epilogue",
+    "name": {
+      "ru": "Рождество, часть 2",
+      "en": "Christmas, part 2",
+      "es": "Navidad, parte 2",
+      "fr": "Noël, partie 2",
+      "de": "Weihnachten, Teil 2",
+      "pt": "Natal, parte 2",
+      "it": "Natale, parte 2",
+      "tr": "Noel, bölüm 2",
+      "nl": "Kerstmis, deel 2"
+    },
+    "nameSource": "authored",
+    "permanent": false,
+    "requiredLevel": 5,
+    "icon": "https://s-ak.kobojo.com/mutants/assets/mobile/icon-quest/quest_xmas26_2.png",
+    "dateStart": null,
+    "dateEnd": null,
+    "steps": [
+      {
+        "id": "5659",
+        "part": "1/1",
+        "line": 0,
+        "title": {
+          "ru": "Долгий путь домой",
+          "en": "The long way home",
+          "es": "El largo camino a casa",
+          "fr": "Le long chemin du retour",
+          "de": "Der lange Weg nach Hause",
+          "pt": "O longo caminho de regresso a casa",
+          "it": "Il lungo viaggio di ritorno",
+          "tr": "Eve Dönüşün Uzun Yolu",
+          "nl": "De lange weg naar huis"
+        },
+        "condition": {
+          "ru": "Долгий путь домой",
+          "en": "The long way home",
+          "es": "El largo camino a casa",
+          "fr": "Le long chemin du retour",
+          "de": "Der lange Weg nach Hause",
+          "pt": "O longo caminho de regresso a casa",
+          "it": "Il lungo viaggio di ritorno",
+          "tr": "Eve Dönüşün Uzun Yolu",
+          "nl": "De lange weg naar huis"
+        },
+        "amount": 30,
+        "category": "pvp",
+        "rewards": [
+          {
+            "id": "Material_Event_Token",
+            "type": "entity",
+            "amount": 15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "filter": "filter_dungeon_xmas26_2",
+    "name": {
+      "ru": "Рождество 2026, часть 2",
+      "en": "Christmas 2026, part 2",
+      "es": "Navidad 2026, parte 2",
+      "fr": "Noël 2026, partie 2",
+      "de": "Weihnachten 2026, Teil 2",
+      "pt": "Natal 2026, parte 2",
+      "it": "Natale 2026, parte 2",
+      "tr": "Noel 2026, bölüm 2",
+      "nl": "Kerstmis 2026, deel 2"
+    },
+    "nameSource": "authored",
+    "permanent": false,
+    "requiredLevel": 5,
+    "icon": "https://s-ak.kobojo.com/mutants/assets/mobile/icon-quest/quest_xmas26_2.png",
+    "dateStart": null,
+    "dateEnd": null,
+    "steps": [
+      {
+        "id": "5571",
+        "part": "1/5",
+        "line": 0,
+        "title": {
+          "ru": "Небесная радуга",
+          "en": "Celestial Iridescence",
+          "es": "Iridiscencia celestial",
+          "fr": "Irisations célestes",
+          "de": "Himmlisches Schillern",
+          "pt": "Iridescência Celestial",
+          "it": "Iridescenza celeste",
+          "tr": "Göksel Işıltı",
+          "nl": "Hemelse irisatie"
+        },
+        "condition": {
+          "ru": "Выиграть 10-е сражение текущего события",
+          "en": "Win the 10th fight of the current Experiment",
+          "es": "Gana el 10º combate del Experimento en curso",
+          "fr": "Remporte le 10ème combat de l’Experience en cours",
+          "de": "Gewinne den 10. Kampf des aktuellen Ehrfahrungs",
+          "pt": "Ganhe o 10° combate do Experimento atual",
+          "it": "Vinci il 10° combattimento dell’Esperimento in corso",
+          "tr": "Mevcut Etkinlikteki 10. dövüşü kazan",
+          "nl": "Win het 10e gevecht van het huidige Ervaring"
+        },
+        "amount": 10,
+        "category": "collection",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 50
+          }
+        ]
+      },
+      {
+        "id": "5586",
+        "part": "2/5",
+        "line": 0,
+        "title": {
+          "ru": "Перезапуск",
+          "en": "Restart",
+          "es": "Reinicio",
+          "fr": "Redémarrage",
+          "de": "Neustart",
+          "pt": "Reinício",
+          "it": "Riavvio",
+          "tr": "Yeniden Başlatma",
+          "nl": "Opnieuw beginnen"
+        },
+        "condition": {
+          "ru": "Выиграть 40-е сражение текущего события",
+          "en": "Win the 40th fight of the current Event",
+          "es": "Gana el 40º combate del Evento en curso",
+          "fr": "Remporte le 40ème combat de l'événement en cours",
+          "de": "Gewinne den 40. Kampf des aktuellen Events",
+          "pt": "Ganhe o 40° combate do evento atual",
+          "it": "Vinci il 40° combattimento dell’evento in corso",
+          "tr": "Mevcut Etkinlikteki 40. dövüşü kazan",
+          "nl": "Win het 40e gevecht van het huidige Evenement"
+        },
+        "amount": 40,
+        "category": "collection",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 50
+          }
+        ]
+      },
+      {
+        "id": "5601",
+        "part": "3/5",
+        "line": 0,
+        "title": {
+          "ru": "Расширенный анализ",
+          "en": "Advanced Analyses",
+          "es": "Análisis avanzados",
+          "fr": "Analyses avancées",
+          "de": "Fortgeschrittene Analysen",
+          "pt": "Análises Avançadas",
+          "it": "Analisi avanzate",
+          "tr": "Gelişmiş Analizler",
+          "nl": "Geavanceerde analyses"
+        },
+        "condition": {
+          "ru": "Выиграть 60-е сражение текущего события",
+          "en": "Win the 60th fight of the current Experiment",
+          "es": "Gana el 60º combate del Evento en curso",
+          "fr": "Remporte le 60ème combat de l'événement en cours",
+          "de": "Gewinne den 60. Kampf des aktuellen Events",
+          "pt": "Ganhe o 60° combate do evento atual",
+          "it": "Vinci il 60° combattimento dell’evento in corso",
+          "tr": "Mevcut Etkinlikteki 60. dövüşü kazan",
+          "nl": "Win het 60e gevecht van het huidige Evenement"
+        },
+        "amount": 60,
+        "category": "collection",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "id": "5612",
+        "part": "4/5",
+        "line": 0,
+        "title": {
+          "ru": "Подозрительное исчезновение",
+          "en": "Suspicious Disappearance",
+          "es": "Desaparición sospechosa",
+          "fr": "Disparition suspecte",
+          "de": "Verdächtiges Verschwinden",
+          "pt": "Desaparecimento Suspeito",
+          "it": "Scomparsa sospetta",
+          "tr": "Şüpheli Kayboluş",
+          "nl": "Verdachte verdwijning"
+        },
+        "condition": {
+          "ru": "Выиграть 90-е сражение текущего события",
+          "en": "Win the 90th fight of the current Experiment",
+          "es": "Gana el 90º combate del Evento en curso",
+          "fr": "Remporte le 90ème combat de l'événement en cours",
+          "de": "Gewinne den 90. Kampf des aktuellen Events",
+          "pt": "Ganhe o 90° combate do evento atual",
+          "it": "Vinci il 90° combattimento dell’evento in corso",
+          "tr": "Mevcut Etkinlikteki 90. dövüşü kazan",
+          "nl": "Win het 90e gevecht van het huidige Evenement"
+        },
+        "amount": 90,
+        "category": "collection",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "id": "5626",
+        "part": "5/5",
+        "line": 0,
+        "title": {
+          "ru": "Предательство",
+          "en": "Double Cross",
+          "es": "Traición",
+          "fr": "Double jeu",
+          "de": "Doppelkreuz",
+          "pt": "Traição",
+          "it": "Doppio gioco",
+          "tr": "İki Yüzlülük",
+          "nl": "Verraad"
+        },
+        "condition": {
+          "ru": "Выиграть 120-е сражение текущего события",
+          "en": "Win the 120th fight of the current Experiment",
+          "es": "Gana el 120º combate del Evento en curso",
+          "fr": "Remporte le 120ème combat de l'événement en cours",
+          "de": "Gewinne den 120. Kampf des aktuellen Events",
+          "pt": "Ganhe o 120° combate do evento atual",
+          "it": "Vinci il 120° combattimento dell’evento in corso",
+          "tr": "Mevcut Etkinlikteki 120. dövüşü kazan",
+          "nl": "Win het 120e gevecht van het huidige Evenement"
+        },
+        "amount": 120,
+        "category": "collection",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 200
+          }
+        ]
+      },
+      {
+        "id": "5643",
+        "part": "1/4",
+        "line": 1,
+        "title": {
+          "ru": "Полярные сияния",
+          "en": "Polar Auroras",
+          "es": "Auroras polares",
+          "fr": "Aurores polaires",
+          "de": "Polarlicht",
+          "pt": "Auroras Polares",
+          "it": "Aurore polari",
+          "tr": "Kutup Şafakları",
+          "nl": "Poollicht"
+        },
+        "condition": {
+          "ru": "Уничтожить зооморфов",
+          "en": "Kill Zoomorphs",
+          "es": "Mata Zoomorfos",
+          "fr": "Tue des Zoomorphes",
+          "de": "Töte Zoomorph-Mutanten",
+          "pt": "Mate Zoomorfos",
+          "it": "Uccidi degli Zoomorfi",
+          "tr": "Hayvansıları Öldür",
+          "nl": "Dood Zoömorf-mutanten"
+        },
+        "amount": 15,
+        "category": "battle",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 50
+          }
+        ]
+      },
+      {
+        "id": "5644",
+        "part": "2/4",
+        "line": 1,
+        "title": {
+          "ru": "На верхушке ели",
+          "en": "At the Top of the Fir Tree",
+          "es": "En la copa del abeto",
+          "fr": "Au sommet du sapin",
+          "de": "An der Spitze der Tanne",
+          "pt": "No Topo do Abeto",
+          "it": "In cima all’abete",
+          "tr": "Çam Ağacının Zirvesinde",
+          "nl": "Boven in de dennenboom"
+        },
+        "condition": {
+          "ru": "Изготовление звезды",
+          "en": "Craft Stars",
+          "es": "Crear estrellas",
+          "fr": "Fabriquez des Etoiles",
+          "de": "Sterne basteln",
+          "pt": "Criar estrelas",
+          "it": "Stelle artigianali",
+          "tr": "Yıldız üretme",
+          "nl": "Maak sterren"
+        },
+        "amount": 2,
+        "category": "craft",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "id": "5645",
+        "part": "3/4",
+        "line": 1,
+        "title": {
+          "ru": "Магнитные поля",
+          "en": "Magnetic Fields",
+          "es": "Campos magnéticos",
+          "fr": "Champs magnétiques",
+          "de": "Magnetfelder",
+          "pt": "Campos Magnéticos",
+          "it": "Campi magnetici",
+          "tr": "Manyetik Alanlar",
+          "nl": "Magnetische velden"
+        },
+        "condition": {
+          "ru": "Уничтожить галактиков",
+          "en": "Kill Galactics",
+          "es": "Mata Galácticos",
+          "fr": "Tue des Galactiques",
+          "de": "Töte Mutanten der Spezies Galactic",
+          "pt": "Mate Galácticos",
+          "it": "Uccidi dei Galattici",
+          "tr": "Galaktikleri öldür",
+          "nl": "Dood de Galactische schepsels"
+        },
+        "amount": 25,
+        "category": "battle",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "id": "5646",
+        "part": "4/4",
+        "line": 1,
+        "title": {
+          "ru": "Небесные влияния",
+          "en": "Celestial Influences",
+          "es": "Influencias celestes",
+          "fr": "Influences célestes",
+          "de": "Himmlische Einflüsse",
+          "pt": "Influências Celestiais",
+          "it": "Influenze celesti",
+          "tr": "Göksel Etkiler",
+          "nl": "Hemelse invloeden"
+        },
+        "condition": {
+          "ru": "Уничтожить зооморфов",
+          "en": "Kill Zoomorphs",
+          "es": "Mata Zoomorfos",
+          "fr": "Tue des Zoomorphes",
+          "de": "Töte Zoomorph-Mutanten",
+          "pt": "Mate Zoomorfos",
+          "it": "Uccidi degli Zoomorfi",
+          "tr": "Hayvansıları Öldür",
+          "nl": "Dood Zoömorf-mutanten"
+        },
+        "amount": 50,
+        "category": "battle",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "id": "5647",
+        "part": "1/4",
+        "line": 2,
+        "title": {
+          "ru": "Аварийный ремонт",
+          "en": "Emergency Repairs",
+          "es": "Reparaciones de emergencia",
+          "fr": "Réparations d’urgence",
+          "de": "Notfallreparaturen",
+          "pt": "Reparações de Emergência",
+          "it": "Riparazioni d’emergenza",
+          "tr": "Acil Onarımlar",
+          "nl": "Noodreparaties"
+        },
+        "condition": {
+          "ru": "Заняться изготовлением",
+          "en": "Do crafts",
+          "es": "Completa Fabricaciones",
+          "fr": "Fais des crafts",
+          "de": "Erstelle Handwerke",
+          "pt": "Realize fabricações",
+          "it": "Realizza delle fabbricazioni",
+          "tr": "İşlemeler yap",
+          "nl": "Fabriceer"
+        },
+        "amount": 10,
+        "category": "craft",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 50
+          }
+        ]
+      },
+      {
+        "id": "5648",
+        "part": "2/4",
+        "line": 2,
+        "title": {
+          "ru": "Ледокол",
+          "en": "Icebreaker",
+          "es": "Rompehielos",
+          "fr": "Brise-glace",
+          "de": "Eisbrecher",
+          "pt": "Quebra-gelo",
+          "it": "Rompighiaccio",
+          "tr": "Buz Kırıcı",
+          "nl": "IJsbreker"
+        },
+        "condition": {
+          "ru": "Нанесите урон!",
+          "en": "Inflict damage!",
+          "es": "¡Inflige daños!",
+          "fr": "Inflige des dommages !",
+          "de": "Sorge für Chaos!",
+          "pt": "Inflija danos!",
+          "it": "Infliggi danni!",
+          "tr": "Hasar ver!",
+          "nl": "Breng schade toe!"
+        },
+        "amount": 500000,
+        "category": "battle",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "id": "5649",
+        "part": "3/4",
+        "line": 2,
+        "title": {
+          "ru": "Иглу?",
+          "en": "An Igloo?",
+          "es": "¿Un iglú?",
+          "fr": "Un igloo ?",
+          "de": "Ein Iglu?",
+          "pt": "Um Iglu?",
+          "it": "Un igloo?",
+          "tr": "Bir İglo mu?",
+          "nl": "Een iglo?"
+        },
+        "condition": {
+          "ru": "Проводите часы инкубации",
+          "en": "Spend hours incubating",
+          "es": "Pasar horas incubando",
+          "fr": "Passer des heures à incuber",
+          "de": "Stunden mit Inkubieren verbringen",
+          "pt": "Passar horas a incubar",
+          "it": "Passare ore in incubazione",
+          "tr": "Kuluçka için saatler harcayın",
+          "nl": "Uren broeden"
+        },
+        "amount": 12,
+        "category": "incubation",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "id": "5650",
+        "part": "4/4",
+        "line": 2,
+        "title": {
+          "ru": "Ледокол",
+          "en": "Icebreaker",
+          "es": "Rompehielos",
+          "fr": "Brise-glacier",
+          "de": "Eisbrecher",
+          "pt": "Quebra-gelo",
+          "it": "Rompighiaccio",
+          "tr": "Buz Kırıcı",
+          "nl": "IJsbreker"
+        },
+        "condition": {
+          "ru": "Нанесите урон!",
+          "en": "Inflict damage!",
+          "es": "¡Inflige daños!",
+          "fr": "Inflige des dommages !",
+          "de": "Sorge für Chaos!",
+          "pt": "Inflija danos!",
+          "it": "Infliggi danni!",
+          "tr": "Hasar ver!",
+          "nl": "Breng schade toe!"
+        },
+        "amount": 8000000,
+        "category": "battle",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 200
+          }
+        ]
+      },
+      {
+        "id": "5651",
+        "part": "1/4",
+        "line": 3,
+        "title": {
+          "ru": "Неотложная помощь",
+          "en": "Emergency Care",
+          "es": "Atención de urgencia",
+          "fr": "Soins d’urgence",
+          "de": "Notfallversorgung",
+          "pt": "Cuidados de emergência",
+          "it": "Assistenza di emergenza",
+          "tr": "Acil Bakım",
+          "nl": "Eerste hulp"
+        },
+        "condition": {
+          "ru": "Выполняйте заказы в медицинской лаборатории",
+          "en": "Place orders in the medical lab",
+          "es": "Hacer pedidos en el laboratorio médico",
+          "fr": "Passer des commandes dans le labo médical",
+          "de": "Bestellungen im medizinischen Labor aufgeben",
+          "pt": "Fazer pedidos no laboratório médico",
+          "it": "Effettuare ordini nel laboratorio medico",
+          "tr": "Tıbbi laboratuvara sipariş verin",
+          "nl": "Plaats bestellingen in het medisch lab"
+        },
+        "amount": 10,
+        "category": "building",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "id": "5652",
+        "part": "2/4",
+        "line": 3,
+        "title": {
+          "ru": "Восход или закат?",
+          "en": "Sunrise or Sunset?",
+          "es": "¿Amanecer o atardecer?",
+          "fr": "Lever ou coucher de soleil ?",
+          "de": "Sonnenaufgang oder Sonnenuntergang?",
+          "pt": "Nascer ou pôr do sol?",
+          "it": "Alba o tramonto?",
+          "tr": "Gündoğumu mu, Günbatımı mı?",
+          "nl": "Zonsopgang of zonsondergang?"
+        },
+        "condition": {
+          "ru": "Повысить уровень существ",
+          "en": "Level-up creatures",
+          "es": "Sube a tus criaturas de nivel",
+          "fr": "Fais gagner des niveaux à tes créatures",
+          "de": "Booste deine Kreaturen",
+          "pt": "Aumente os níveis das suas criaturas",
+          "it": "Migliora le tue creature",
+          "tr": "Yaratıkların seviyesini artır",
+          "nl": "Breng schepsels naar een hoger niveau"
+        },
+        "amount": 10,
+        "category": "incubation",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "id": "5653",
+        "part": "3/4",
+        "line": 3,
+        "title": {
+          "ru": "Полярная ночь",
+          "en": "Polar Night",
+          "es": "Noche polar",
+          "fr": "Nuit polaire",
+          "de": "Polarnacht",
+          "pt": "Noite polar",
+          "it": "Notte polare",
+          "tr": "Kutup Gecesi",
+          "nl": "Poolnacht"
+        },
+        "condition": {
+          "ru": "Завершить скрещивания (или слияние)",
+          "en": "Finish Cross-Breedings (or fusions)",
+          "es": "Finaliza hibridaciones (o fusión)",
+          "fr": "Finis des hybridations (ou fusions)",
+          "de": "Beende Hybridisierungen (oder Fusion)",
+          "pt": "Acabe º Hibridações (ou fusão)",
+          "it": "Termina ibridazioni (o fusione)",
+          "tr": "Melezlemeyi bitir (ya da füzyon)",
+          "nl": "Voltooi Kruisingen (of fusie)"
+        },
+        "amount": 12,
+        "category": "breeding",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 200
+          }
+        ]
+      },
+      {
+        "id": "5654",
+        "part": "4/4",
+        "line": 3,
+        "title": {
+          "ru": "День без солнца",
+          "en": "Sunless day",
+          "es": "Día sin sol",
+          "fr": "Jour sans soleil",
+          "de": "Sonnenloser Tag",
+          "pt": "Dia sem sol",
+          "it": "Giornata senza sole",
+          "tr": "Güneşsiz Gün",
+          "nl": "Zonloze dag"
+        },
+        "condition": {
+          "ru": "Повысить уровень существ",
+          "en": "Level-up creatures",
+          "es": "Sube a tus criaturas de nivel",
+          "fr": "Fais gagner des niveaux à tes créatures",
+          "de": "Booste deine Kreaturen",
+          "pt": "Aumente os níveis das suas criaturas",
+          "it": "Migliora le tue creature",
+          "tr": "Yaratıkların seviyesini artır",
+          "nl": "Breng schepsels naar een hoger niveau"
+        },
+        "amount": 30,
+        "category": "incubation",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 200
+          }
+        ]
+      },
+      {
+        "id": "5655",
+        "part": "1/4",
+        "line": 4,
+        "title": {
+          "ru": "Вершина айсберга",
+          "en": "The Tip of the Iceberg",
+          "es": "La punta del iceberg",
+          "fr": "Le sommet de l’iceberg",
+          "de": "Die Spitze des Eisbergs",
+          "pt": "A ponta do iceberg",
+          "it": "La punta dell’iceberg",
+          "tr": "Buzdağının Ucu",
+          "nl": "Het topje van de ijsberg"
+        },
+        "condition": {
+          "ru": "Принять участие в PvP-боях",
+          "en": "Finish PvP fights",
+          "es": "Termina combates JcJ",
+          "fr": "Finis des combats JcJ",
+          "de": "Beende die PvP-Kämpfe",
+          "pt": "Acabe combates PvP",
+          "it": "Concludi i combattimenti PvP",
+          "tr": "PvP dövüşlerini bitir",
+          "nl": "Voltooi PvP-gevechten"
+        },
+        "amount": 10,
+        "category": "pvp",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 100
+          }
+        ]
+      },
+      {
+        "id": "5656",
+        "part": "2/4",
+        "line": 4,
+        "title": {
+          "ru": "Непреодолимый айсберг",
+          "en": "Insurmountable Iceberg",
+          "es": "Iceberg insuperable",
+          "fr": "Insurmontable iceberg",
+          "de": "Unüberwindbarer Eisberg",
+          "pt": "Iceberg intransponível",
+          "it": "Iceberg insormontabile",
+          "tr": "Aşılmaz Buzdağı",
+          "nl": "Onoverkomelijke ijsberg"
+        },
+        "condition": {
+          "ru": "Победить в PvP-сражениях",
+          "en": "Win PvP Fights",
+          "es": "Gana combates JcJ",
+          "fr": "Gagne des combats JcJ",
+          "de": "Gewinne PvP-Kämpfe",
+          "pt": "Ganhe combates PvP",
+          "it": "Vinci dei combattimenti PvP",
+          "tr": "PvP Dövüşleri kazan",
+          "nl": "Win PvP-gevechten"
+        },
+        "amount": 15,
+        "category": "pvp",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "id": "5657",
+        "part": "3/4",
+        "line": 4,
+        "title": {
+          "ru": "Глубины айсберга",
+          "en": "The Depths of the Iceberg",
+          "es": "Las profundidades del iceberg",
+          "fr": "Les profondeurs de l’iceberg",
+          "de": "Die Tiefen des Eisbergs",
+          "pt": "As profundezas do iceberg",
+          "it": "Le profondità dell’iceberg",
+          "tr": "Buzdağının Derinlikleri",
+          "nl": "De diepten van de ijsberg"
+        },
+        "condition": {
+          "ru": "Принять участие в PvP-боях",
+          "en": "Finish PvP fights",
+          "es": "Termina combates JcJ",
+          "fr": "Finis des combats JcJ",
+          "de": "Beende die PvP-Kämpfe",
+          "pt": "Acabe combates PvP",
+          "it": "Concludi i combattimenti PvP",
+          "tr": "PvP dövüşlerini bitir",
+          "nl": "Voltooi PvP-gevechten"
+        },
+        "amount": 50,
+        "category": "pvp",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 200
+          }
+        ]
+      },
+      {
+        "id": "5658",
+        "part": "4/4",
+        "line": 4,
+        "title": {
+          "ru": "Бесконечные глубины",
+          "en": "Infinite Depths",
+          "es": "Profundidades infinitas",
+          "fr": "Profondeurs infinies",
+          "de": "Unendliche Tiefen",
+          "pt": "Profundezas infinitas",
+          "it": "Profondità infinite",
+          "tr": "Sonsuz Derinlikler",
+          "nl": "Oneindige diepten"
+        },
+        "condition": {
+          "ru": "Победить в PvP-сражениях",
+          "en": "Win PvP Fights",
+          "es": "Gana combates JcJ",
+          "fr": "Gagne des combats JcJ",
+          "de": "Gewinne PvP-Kämpfe",
+          "pt": "Ganhe combates PvP",
+          "it": "Vinci dei combattimenti PvP",
+          "tr": "PvP Dövüşleri kazan",
+          "nl": "Win PvP-gevechten"
+        },
+        "amount": 35,
+        "category": "pvp",
+        "rewards": [
+          {
+            "id": "Material_Xmas26_Token",
+            "type": "entity",
+            "amount": 250
+          }
+        ]
+      }
+    ]
+  },
+  {
     "filter": "filter_dungeon_xmas26_1",
     "name": {
       "ru": "Рождество 2026, часть 1",

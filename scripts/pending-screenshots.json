@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "exchange-1798455747414",
+    "category": "exchange",
+    "title": "Обновление зала обмена: 4",
+    "itemIds": [
+      "jackpot|READY_14|specimen_cd_04",
+      "jackpot|READY_15|specimen_fc_15",
+      "jackpot|READY_16|specimen_dc_10",
+      "jackpot|READY_17|specimen_de_15"
+    ],
+    "createdAt": "2026-12-28T11:03:55.759Z",
+    "attempts": 0,
+    "date": "2026-12-28T11:02:26.538Z"
+  },
+  {
+    "id": "eventQuests-1798455835746-0",
+    "category": "eventQuests",
+    "title": "Рождество, часть 2",
+    "itemIds": [
+      "filter_xmas2_epilogue"
+    ],
+    "createdAt": "2026-12-28T11:03:55.759Z",
+    "attempts": 0,
+    "date": "2026-12-28T11:02:26.538Z"
+  },
+  {
+    "id": "eventQuests-1798455835746-1",
+    "category": "eventQuests",
+    "title": "Рождество 2026, часть 2",
+    "itemIds": [
+      "filter_dungeon_xmas26_2"
+    ],
+    "createdAt": "2026-12-28T11:03:55.759Z",
+    "attempts": 0,
+    "date": "2026-12-28T11:02:26.538Z"
+  }
+]

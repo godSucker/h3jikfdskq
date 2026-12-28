@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "capturedAt": "2026-12-17T10:13:29.972Z",
+  "capturedAt": "2026-12-28T11:02:11.294Z",
   "shopitems": {
     "259": [
       [
@@ -1721,9 +1721,14 @@
         "news_xmas26_pt1"
       ],
       [
+        "filter_dungeon_xmas26_2",
+        null,
+        "news_xmas26_pt2"
+      ],
+      [
         "Shop_Mystery_Xmas26_2",
         "Mystery_Xmas26_2",
-        "news_mystery_xmas26_1"
+        "news_mystery_xmas26_2"
       ],
       [
         "Shop_Mystery_Xmas26_1",
