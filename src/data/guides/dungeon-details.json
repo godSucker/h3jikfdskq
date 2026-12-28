@@ -19021,11 +19021,11 @@
      "floor": 10,
      "items": [
       {
-       "id": "Star_Bronze",
-       "amount": 1
+       "id": "Material_XP1000",
+       "amount": 3
       },
       {
-       "id": "Material_Event25_Token",
+       "id": "Material_Xmas26_Token",
        "amount": 10
       }
      ]
@@ -19038,8 +19038,8 @@
        "amount": 10
       },
       {
-       "id": "Material_Event25_Token",
-       "amount": 10
+       "id": "Material_Xmas26_Token",
+       "amount": 20
       }
      ]
     },
@@ -19047,12 +19047,12 @@
      "floor": 30,
      "items": [
       {
-       "id": "orb_special_speed_01",
-       "amount": 2
+       "id": "Star_Bronze",
+       "amount": 3
       },
       {
-       "id": "Material_Event25_Token",
-       "amount": 10
+       "id": "Material_Xmas26_Token",
+       "amount": 30
       }
      ]
     },
@@ -19060,12 +19060,12 @@
      "floor": 40,
      "items": [
       {
-       "id": "Star_Bronze",
-       "amount": 3
+       "id": "orb_basic_life_02",
+       "amount": 5
       },
       {
-       "id": "Material_Event25_Token",
-       "amount": 10
+       "id": "Material_Xmas26_Token",
+       "amount": 40
       }
      ]
     },
@@ -19073,12 +19073,12 @@
      "floor": 50,
      "items": [
       {
-       "id": "Material_XP1000",
-       "amount": 5
+       "id": "Star_Silver",
+       "amount": 2
       },
       {
-       "id": "Material_Event25_Token",
-       "amount": 10
+       "id": "Material_Xmas26_Token",
+       "amount": 50
       }
      ]
     },
@@ -19086,12 +19086,12 @@
      "floor": 60,
      "items": [
       {
-       "id": "Star_Silver",
-       "amount": 1
+       "id": "Material_Jackpot_Token",
+       "amount": 10
       },
       {
-       "id": "Material_Event25_Token",
-       "amount": 10
+       "id": "Material_Xmas26_Token",
+       "amount": 60
       }
      ]
     },
@@ -19099,12 +19099,12 @@
      "floor": 70,
      "items": [
       {
-       "id": "orb_basic_attack_03",
-       "amount": 2
+       "id": "orb_basic_critical_03",
+       "amount": 3
       },
       {
-       "id": "Material_Event25_Token",
-       "amount": 10
+       "id": "Material_Xmas26_Token",
+       "amount": 70
       }
      ]
     },
@@ -19112,12 +19112,12 @@
      "floor": 80,
      "items": [
       {
-       "id": "Material_Jackpot_Token",
-       "amount": 15
+       "id": "Star_Gold",
+       "amount": 1
       },
       {
-       "id": "Material_Event25_Token",
-       "amount": 10
+       "id": "Material_Xmas26_Token",
+       "amount": 80
       }
      ]
     },
@@ -19125,12 +19125,12 @@
      "floor": 90,
      "items": [
       {
-       "id": "orb_basic_critical_03",
-       "amount": 2
+       "id": "Material_Gacha_Token",
+       "amount": 1
       },
       {
-       "id": "Material_Event25_Token",
-       "amount": 10
+       "id": "Material_Xmas26_Token",
+       "amount": 90
       }
      ]
     },
@@ -19138,12 +19138,12 @@
      "floor": 100,
      "items": [
       {
-       "id": "Material_Gacha_Token",
-       "amount": 1
+       "id": "Material_XP1000",
+       "amount": 10
       },
       {
-       "id": "Material_Event25_Token",
-       "amount": 10
+       "id": "Material_Xmas26_Token",
+       "amount": 100
       }
      ]
     },
@@ -19151,12 +19151,12 @@
      "floor": 110,
      "items": [
       {
-       "id": "Material_XP1000",
-       "amount": 10
+       "id": "orb_basic_attack_06",
+       "amount": 1
       },
       {
-       "id": "Material_Event25_Token",
-       "amount": 10
+       "id": "Material_Xmas26_Token",
+       "amount": 120
       }
      ]
     },
@@ -19164,25 +19164,17 @@
      "floor": 120,
      "items": [
       {
-       "id": "Star_Gold",
+       "id": "Star_Platinum",
        "amount": 1
       },
       {
-       "id": "Material_Event25_Token",
-       "amount": 10
+       "id": "Material_Xmas26_Token",
+       "amount": 150
       }
      ]
     }
    ],
    "completion": [
-    {
-     "id": "Material_Xmas26_Token",
-     "amount": 700
-    },
-    {
-     "id": "Star_Platinum",
-     "amount": 1
-    },
     {
      "id": "Material_Gacha_Token",
      "amount": 1

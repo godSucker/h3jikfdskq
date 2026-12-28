@@ -13211,10 +13211,10 @@
           "name": "Жетон джекпота",
           "image": "/materials/Material_Jackpot_Token.png"
         },
-        "exactDateLabel": "27 декабря — ?",
-        "exactDateStart": "2026-12-27T10:00:00+00:00",
-        "exactDateEnd": null,
-        "exactDateOpenEnd": true,
+        "exactDateLabel": "29 декабря — 26 января",
+        "exactDateStart": "2026-12-29T10:00:00+00:00",
+        "exactDateEnd": "2027-01-26T10:00:00+00:00",
+        "exactDateOpenEnd": false,
         "star": null,
         "skin": null
       },
@@ -13230,10 +13230,10 @@
           "name": "Жетон джекпота",
           "image": "/materials/Material_Jackpot_Token.png"
         },
-        "exactDateLabel": "27 декабря — ?",
-        "exactDateStart": "2026-12-27T10:00:00+00:00",
-        "exactDateEnd": null,
-        "exactDateOpenEnd": true,
+        "exactDateLabel": "29 декабря — 26 января",
+        "exactDateStart": "2026-12-29T10:00:00+00:00",
+        "exactDateEnd": "2027-01-26T10:00:00+00:00",
+        "exactDateOpenEnd": false,
         "star": null,
         "skin": null
       },
@@ -13249,10 +13249,10 @@
           "name": "Жетон джекпота",
           "image": "/materials/Material_Jackpot_Token.png"
         },
-        "exactDateLabel": "27 декабря — ?",
-        "exactDateStart": "2026-12-27T10:00:00+00:00",
-        "exactDateEnd": null,
-        "exactDateOpenEnd": true,
+        "exactDateLabel": "29 декабря — 26 января",
+        "exactDateStart": "2026-12-29T10:00:00+00:00",
+        "exactDateEnd": "2027-01-26T10:00:00+00:00",
+        "exactDateOpenEnd": false,
         "star": null,
         "skin": null
       },
@@ -17823,7 +17823,7 @@
       },
       {
         "id": "264|bundle_orbs_experimental_counter_05",
-        "name": "Этот пакет содержит: – Отражение (20%) – Атака +16% – Усиление +24%",
+        "name": "Набор контр-сфер",
         "image": "https://s-beta.kobojo.com/mutants/assets/thumbnails/orb_bundle_counter.png",
         "price": {
           "amount": 800,
@@ -20275,9 +20275,10 @@
           "type": "hardcurrency"
         },
         "ribbon": "seasonal",
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
+        "exactDateLabel": "28 декабря — 8 января",
+        "exactDateStart": "2026-12-28T10:00:00+00:00",
+        "exactDateEnd": "2027-01-08T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
           {
@@ -20343,10 +20344,9 @@
           "type": "hardcurrency"
         },
         "ribbon": "seasonal",
-        "exactDateLabel": "17 декабря — 20 октября",
-        "exactDateStart": "2026-12-17T10:00:00+00:00",
-        "exactDateEnd": "2026-10-20T10:00:00+00:00",
-        "exactDateSource": "kartel",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
         "featuredMutant": null,
         "packMutants": [
           {
@@ -20417,10 +20417,9 @@
           "type": "hardcurrency"
         },
         "ribbon": "seasonal",
-        "exactDateLabel": "17 — 20 декабря",
-        "exactDateStart": "2026-12-17T10:00:00+00:00",
-        "exactDateEnd": "2026-12-20T10:00:00+00:00",
-        "exactDateSource": "kartel",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null,
         "featuredMutant": null,
         "packMutants": [
           {
@@ -20448,9 +20447,10 @@
           "type": "hardcurrency"
         },
         "ribbon": "seasonal",
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
+        "exactDateLabel": "28 — 31 декабря",
+        "exactDateStart": "2026-12-28T10:00:00+00:00",
+        "exactDateEnd": "2026-12-31T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
           {
@@ -20478,9 +20478,10 @@
           "type": "hardcurrency"
         },
         "ribbon": "seasonal",
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
+        "exactDateLabel": "1 — 4 января",
+        "exactDateStart": "2027-01-01T10:00:00+00:00",
+        "exactDateEnd": "2027-01-04T10:00:00+00:00",
+        "exactDateSource": "kartel",
         "featuredMutant": null,
         "packMutants": [
           {
@@ -20551,11 +20552,12 @@
         "price": null,
         "ribbon": null,
         "discountPercent": null,
-        "exactDateLabel": "17 — 28 декабря",
-        "exactDateStart": "2026-12-17T10:00:00+00:00",
-        "exactDateEnd": "2026-12-28T10:00:00+00:00",
-        "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateLabel": "≈ 22 — 24 декабря",
+        "exactDateStart": "2026-12-23T10:00:00.000Z",
+        "exactDateEnd": null,
+        "exactDateApprox": true,
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "neighbor"
       },
       {
         "id": "264|Bingo_morphology_xmas26",
@@ -20765,7 +20767,7 @@
       },
       {
         "id": "264|Shop_bundle_orbs_experimental_counter_05",
-        "name": "Этот пакет содержит: – Отражение (20%) – Атака +16% – Усиление +24%",
+        "name": "Набор контр-сфер",
         "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/orb_experimental_bundle-ru.jpg",
         "price": {
           "amount": 800,
@@ -20843,7 +20845,7 @@
       {
         "id": "264|OneDayOneBox_Elite",
         "name": "Onedayonebox Elite",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_onedayonebox_elite-en.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_shop_onedayonebox_elite-ru.jpg",
         "price": null,
         "ribbon": null,
         "discountPercent": null,
@@ -20957,12 +20959,11 @@
         "price": null,
         "ribbon": null,
         "discountPercent": null,
-        "exactDateLabel": "≈ 27 — 29 декабря",
-        "exactDateStart": "2026-12-28T10:00:00.000Z",
-        "exactDateEnd": null,
-        "exactDateApprox": true,
-        "exactDateUncertainDays": 1,
-        "exactDateSource": "neighbor"
+        "exactDateLabel": "29 декабря — 26 января",
+        "exactDateStart": "2026-12-29T10:00:00+00:00",
+        "exactDateEnd": "2027-01-26T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "264|Shop_bundle_orbs_crafting_master",
@@ -21054,17 +21055,18 @@
       {
         "id": "264|Shop_Mystery_Xmas26_2",
         "name": "Арктическая коробка-сюрприз",
-        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_mystery_xmas26_1-ru.jpg",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
         "price": {
           "amount": 1000,
           "type": "hardcurrency"
         },
         "ribbon": "seasonal",
         "discountPercent": null,
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
-        "exactDateApprox": false
+        "exactDateLabel": "28 декабря — 8 января",
+        "exactDateStart": "2026-12-28T10:00:00+00:00",
+        "exactDateEnd": "2027-01-08T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "264|Shop_Mystery_Xmas26_1",
@@ -21076,11 +21078,12 @@
         },
         "ribbon": "seasonal",
         "discountPercent": null,
-        "exactDateLabel": "17 декабря — 20 октября",
-        "exactDateStart": "2026-12-17T10:00:00+00:00",
-        "exactDateEnd": "2026-10-20T10:00:00+00:00",
-        "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateLabel": "≈ 25 — 27 декабря",
+        "exactDateStart": "2026-12-26T10:00:00.000Z",
+        "exactDateEnd": null,
+        "exactDateApprox": true,
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "neighbor"
       },
       {
         "id": "264|PayWall_xmas26_mutants",
@@ -21102,8 +21105,8 @@
         "price": null,
         "ribbon": null,
         "discountPercent": null,
-        "exactDateLabel": "≈ 23 — 25 декабря",
-        "exactDateStart": "2026-12-24T10:00:00.000Z",
+        "exactDateLabel": "≈ 27 — 29 декабря",
+        "exactDateStart": "2026-12-28T10:00:00.000Z",
         "exactDateEnd": null,
         "exactDateApprox": true,
         "exactDateUncertainDays": 1,
@@ -21119,10 +21122,11 @@
         },
         "ribbon": "seasonal",
         "discountPercent": null,
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
-        "exactDateApprox": false
+        "exactDateLabel": "1 — 4 января",
+        "exactDateStart": "2027-01-01T10:00:00+00:00",
+        "exactDateEnd": "2027-01-04T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "264|Shop_Pack_Xmas26_2",
@@ -21134,10 +21138,11 @@
         },
         "ribbon": "seasonal",
         "discountPercent": null,
-        "exactDateLabel": null,
-        "exactDateStart": null,
-        "exactDateEnd": null,
-        "exactDateApprox": false
+        "exactDateLabel": "28 — 31 декабря",
+        "exactDateStart": "2026-12-28T10:00:00+00:00",
+        "exactDateEnd": "2026-12-31T10:00:00+00:00",
+        "exactDateApprox": false,
+        "exactDateSource": "kartel"
       },
       {
         "id": "264|Shop_Pack_Xmas26_1",
@@ -21149,9 +21154,23 @@
         },
         "ribbon": "seasonal",
         "discountPercent": null,
-        "exactDateLabel": "17 — 20 декабря",
-        "exactDateStart": "2026-12-17T10:00:00+00:00",
-        "exactDateEnd": "2026-12-20T10:00:00+00:00",
+        "exactDateLabel": "≈ 22 — 24 декабря",
+        "exactDateStart": "2026-12-23T10:00:00.000Z",
+        "exactDateEnd": null,
+        "exactDateApprox": true,
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "neighbor"
+      },
+      {
+        "id": "264|filter_dungeon_xmas26_2",
+        "name": "Xmas26 2",
+        "image": "https://s-beta.kobojo.com/mutants/assets/hud/daily_news/news_xmas26_start-ru.jpg",
+        "price": null,
+        "ribbon": null,
+        "discountPercent": null,
+        "exactDateLabel": "28 декабря — 8 января",
+        "exactDateStart": "2026-12-28T10:00:00+00:00",
+        "exactDateEnd": "2027-01-08T10:00:00+00:00",
         "exactDateApprox": false,
         "exactDateSource": "kartel"
       }
@@ -21664,5 +21683,142 @@
       }
     ],
     "link": "/simulators/reactor"
+  },
+  {
+    "id": "exchange-1798455747414",
+    "date": "2026-12-28T11:02:26.538Z",
+    "category": "exchange",
+    "title": "Обновление зала обмена: 4",
+    "items": [
+      {
+        "id": "jackpot|READY_14|specimen_cd_04",
+        "name": "Боевая жаба",
+        "image": "textures_by_mutant/cd_04/specimen_cd_04_normal.webp",
+        "hall": "jackpot",
+        "specimenId": "specimen_cd_04",
+        "cost": {
+          "id": "Material_Xmas26_Token",
+          "amount": 1500,
+          "name": "Арктический жетон",
+          "image": "/materials/Material_Xmas26_Token.png"
+        },
+        "exactDateLabel": "28 декабря — 22 января",
+        "exactDateStart": "2026-12-28T00:00:00+00:00",
+        "exactDateEnd": "2027-01-22T10:00:00+00:00",
+        "exactDateOpenEnd": false,
+        "star": "gold",
+        "skin": "xmas26"
+      },
+      {
+        "id": "jackpot|READY_15|specimen_fc_15",
+        "name": "FC_15",
+        "image": "textures_by_mutant/fc_15/specimen_fc_15_normal.webp",
+        "hall": "jackpot",
+        "specimenId": "specimen_fc_15",
+        "cost": {
+          "id": "Material_Xmas26_Token",
+          "amount": 3400,
+          "name": "Арктический жетон",
+          "image": "/materials/Material_Xmas26_Token.png"
+        },
+        "exactDateLabel": "28 декабря — 22 января",
+        "exactDateStart": "2026-12-28T00:00:00+00:00",
+        "exactDateEnd": "2027-01-22T10:00:00+00:00",
+        "exactDateOpenEnd": false,
+        "star": null,
+        "skin": null
+      },
+      {
+        "id": "jackpot|READY_16|specimen_dc_10",
+        "name": "Крампус",
+        "image": "textures_by_mutant/dc_10/specimen_dc_10_normal.webp",
+        "hall": "jackpot",
+        "specimenId": "specimen_dc_10",
+        "cost": {
+          "id": "Material_Xmas26_Token",
+          "amount": 1200,
+          "name": "Арктический жетон",
+          "image": "/materials/Material_Xmas26_Token.png"
+        },
+        "exactDateLabel": "28 декабря — 22 января",
+        "exactDateStart": "2026-12-28T00:00:00+00:00",
+        "exactDateEnd": "2027-01-22T10:00:00+00:00",
+        "exactDateOpenEnd": false,
+        "star": "gold",
+        "skin": "winter"
+      },
+      {
+        "id": "jackpot|READY_17|specimen_de_15",
+        "name": "Теллурический Звездоткач",
+        "image": "textures_by_mutant/de_15/specimen_de_15_normal.webp",
+        "hall": "jackpot",
+        "specimenId": "specimen_de_15",
+        "cost": {
+          "id": "Material_Xmas26_Token",
+          "amount": 2750,
+          "name": "Арктический жетон",
+          "image": "/materials/Material_Xmas26_Token.png"
+        },
+        "exactDateLabel": "28 декабря — 22 января",
+        "exactDateStart": "2026-12-28T00:00:00+00:00",
+        "exactDateEnd": "2027-01-22T10:00:00+00:00",
+        "exactDateOpenEnd": false,
+        "star": null,
+        "skin": null
+      }
+    ],
+    "link": "/mutants"
+  },
+  {
+    "id": "eventQuests-1798455835746-0",
+    "date": "2026-12-28T11:02:26.538Z",
+    "category": "eventQuests",
+    "title": "Рождество, часть 2",
+    "items": [
+      {
+        "id": "filter_xmas2_epilogue",
+        "name": "Рождество, часть 2",
+        "image": "https://s-ak.kobojo.com/mutants/assets/mobile/icon-quest/quest_xmas26_2.png",
+        "exactDateLabel": null,
+        "exactDateStart": null,
+        "exactDateEnd": null
+      }
+    ],
+    "link": "/guides#quests"
+  },
+  {
+    "id": "eventQuests-1798455835746-1",
+    "date": "2026-12-28T11:02:26.538Z",
+    "category": "eventQuests",
+    "title": "Рождество 2026, часть 2",
+    "items": [
+      {
+        "id": "filter_dungeon_xmas26_2",
+        "name": "Рождество 2026, часть 2",
+        "image": "https://s-ak.kobojo.com/mutants/assets/mobile/icon-quest/quest_xmas26_2.png",
+        "exactDateLabel": "28 декабря — 8 января",
+        "exactDateStart": "2026-12-28T10:00:00+00:00",
+        "exactDateEnd": "2027-01-08T10:00:00+00:00"
+      }
+    ],
+    "link": "/guides#quests"
+  },
+  {
+    "id": "ladder-1798459338646-0",
+    "date": "2026-12-28T12:02:17.656Z",
+    "category": "ladder",
+    "title": "Лесенка «Зима 2026 часть 2» (120 боёв)",
+    "items": [
+      {
+        "id": "xmas26_2",
+        "name": "Лесенка «Зима 2026 часть 2» (120 боёв)",
+        "image": "/dungeon-covers/xmas26_2.png",
+        "exactDateLabel": "28 декабря — 8 января",
+        "exactDateStart": "2026-12-28T10:00:00+00:00",
+        "exactDateEnd": "2027-01-08T10:00:00+00:00",
+        "rewardMutantId": null
+      }
+    ],
+    "link": "/guides"
   }
 ]

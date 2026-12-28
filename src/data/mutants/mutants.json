@@ -61102,63 +61102,63 @@
   },
   {
     "id": "specimen_fc_15",
-    "name": "FC_15",
+    "name": "Неожиданная связь",
     "genes": [
       "F",
       "C"
     ],
     "base_stats": {
       "lvl1": {
-        "hp": 1130,
-        "atk1": 312,
-        "atk2": 312,
-        "ability": 62,
-        "speed": 5,
-        "silver": 42,
+        "hp": 4217,
+        "atk1": 1188,
+        "atk2": 1188,
+        "ability": 297,
+        "speed": 3.39,
+        "silver": 84,
         "atk1_gene": "f",
         "atk2_gene": "c",
         "atk1_AOE": false,
         "atk2_AOE": false
       },
       "lvl30": {
-        "hp": 4407,
-        "atk1": 1825,
-        "atk2": 1825,
-        "ability": 547,
-        "speed": 5,
-        "silver": 1260,
+        "hp": 16446,
+        "atk1": 12148,
+        "atk2": 12148,
+        "ability": 4616,
+        "speed": 3.39,
+        "silver": 2520,
         "atk1_gene": "f",
         "atk2_gene": "c",
         "atk1_AOE": false,
         "atk2_AOE": false
       },
-      "hp_base": 1130,
-      "atk1_base": 312,
-      "atk1p_base": 468,
-      "atk2_base": 312,
-      "atk2p_base": 468,
-      "speed_base": 5,
-      "bank_base": 42,
-      "abilityPct1": -20,
-      "abilityPct2": -30,
-      "spX100": 200
+      "hp_base": 4217,
+      "atk1_base": 1188,
+      "atk1p_base": 3115,
+      "atk2_base": 1188,
+      "atk2p_base": 3115,
+      "speed_base": 3.39,
+      "bank_base": 84,
+      "abilityPct1": -25,
+      "abilityPct2": -38,
+      "spX100": 295
     },
     "abilities": [
       {
         "name": "ability_weaken",
-        "pct": 20,
-        "value_atk1_lvl1": 62,
-        "value_atk2_lvl1": 62,
-        "value_atk1_lvl30": 365,
-        "value_atk2_lvl30": 365
+        "pct": 25,
+        "value_atk1_lvl1": 297,
+        "value_atk2_lvl1": 297,
+        "value_atk1_lvl30": 3037,
+        "value_atk2_lvl30": 3037
       },
       {
         "name": "ability_weaken_plus",
-        "pct": 30,
-        "value_atk1_lvl1": 93,
-        "value_atk2_lvl1": 93,
-        "value_atk1_lvl30": 547,
-        "value_atk2_lvl30": 547
+        "pct": 38,
+        "value_atk1_lvl1": 451,
+        "value_atk2_lvl1": 451,
+        "value_atk1_lvl30": 4616,
+        "value_atk2_lvl30": 4616
       }
     ],
     "stars": {
@@ -61176,16 +61176,17 @@
       "special": 1
     },
     "bingo": [
-      "xmas2026",
       "2026_events",
-      "2026_mutants"
+      "2026_events",
+      "2026_mutants",
+      "xmas2026"
     ],
     "chance": 0,
-    "bank": 42,
+    "bank": 84,
     "tier": "",
-    "name_attack1": "Атака 1",
-    "name_attack2": "Атака 2",
+    "name_attack1": "Пронзительные цепи",
+    "name_attack2": "Взаимосвязанные мысли",
     "name_attack3": "",
-    "name_lore": "Описание для FC_15"
+    "name_lore": "(Вся информация, касающаяся этого мутанта, является конфиденциальной. Она будет обнародована после того, как Дарвин завершит свой анализ.)"
   }
 ]

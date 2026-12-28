@@ -3394,5 +3394,11 @@
     "lore": "Bu uzay komutanı, uzaydaki kaya kümelerini tespit edip kontrol etmesini sağlayan etkileyici telekinetik güçler geliştirmiştir. Bu gücü tekrar tekrar kullanarak, bir çatışma sırasında yörüngesinden saptırılan dev bir göktaşının imparatorluğunu yok etmesinden önce, galaksinin kadrantının tamamı üzerinde kontrolü ele geçirmeyi başarmıştır. O günden beri, galaksinin arenalarında zaferler kazanarak, gün boyu rakiplerinin üzerine göktaşları yağdırarak kendini avutmaktadır.",
     "atk1Name": "Göktaşı Yağmuru",
     "atk2Name": "Göktaşı Kıyameti"
+  },
+  "specimen_fc_15": {
+    "name": "Beklenmedik Bağlantı",
+    "lore": "(Bu mutantla ilgili tüm bilgiler gizlidir. Bu bilgiler, Darwin analizini tamamladığında paylaşılacaktır.)",
+    "atk1Name": "Delici Zincirler",
+    "atk2Name": "Birbirine Bağlı Düşünceler"
   }
 }

@@ -3394,5 +3394,11 @@
     "lore": "Deze ruimtecommandant heeft indrukwekkende telekinetische krachten ontwikkeld waarmee hij rotsformaties in de ruimte kan opsporen en beheersen. Door herhaaldelijk gebruik van deze kracht wist hij de controle te verwerven over een heel kwadrant van de melkweg, voordat zijn rijk instortte, vernietigd door een gigantische meteoriet die tijdens een conflict uit zijn baan was afgebogen. Sindsdien stelt hij zich tevreden met roem in de arena’s van de melkweg, waar hij de hele dag door meteorieten op zijn tegenstanders laat neerstorten.",
     "atk1Name": "Meteorenregen",
     "atk2Name": "Meteorische Apocalyps"
+  },
+  "specimen_fc_15": {
+    "name": "Het Onverwachte Verband",
+    "lore": "(Alle informatie over deze mutant is vertrouwelijk. Deze gegevens worden vrijgegeven zodra Darwin zijn analyse heeft afgerond.)",
+    "atk1Name": "Doordringende Kettingen",
+    "atk2Name": "Verstrengelde Gedachten"
   }
 }
