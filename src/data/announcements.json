@@ -20543,7 +20543,9 @@
         "exactDateStart": "2026-12-17T10:00:00+00:00",
         "exactDateEnd": "2027-01-08T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|filter_dungeon_xmas26_1",
@@ -20552,8 +20554,8 @@
         "price": null,
         "ribbon": null,
         "discountPercent": null,
-        "exactDateLabel": "≈ 22 — 24 декабря",
-        "exactDateStart": "2026-12-23T10:00:00.000Z",
+        "exactDateLabel": "≈ 3 — 5 января",
+        "exactDateStart": "2027-01-04T10:00:00.000Z",
         "exactDateEnd": null,
         "exactDateApprox": true,
         "exactDateUncertainDays": 1,
@@ -20570,7 +20572,9 @@
         "exactDateStart": "2026-12-17T10:00:00+00:00",
         "exactDateEnd": "2026-12-23T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|PayWall_xmas26_tokens",
@@ -20583,7 +20587,9 @@
         "exactDateStart": "2026-12-27T10:00:00+00:00",
         "exactDateEnd": "2026-12-30T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_Xmas26_token_pack_5",
@@ -20615,7 +20621,8 @@
         "exactDateStart": "2027-01-02T10:00:00+00:00",
         "exactDateEnd": "2027-01-04T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_Xmas26_token_pack_3",
@@ -20631,7 +20638,8 @@
         "exactDateStart": "2026-12-29T10:00:00+00:00",
         "exactDateEnd": "2026-12-31T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_Xmas26_token_pack_2",
@@ -20647,7 +20655,9 @@
         "exactDateStart": "2026-12-25T10:00:00+00:00",
         "exactDateEnd": "2026-12-27T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_Xmas26_token_pack_1",
@@ -20663,7 +20673,9 @@
         "exactDateStart": "2026-12-19T10:00:00+00:00",
         "exactDateEnd": "2026-12-21T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_pack_powerlevel_94",
@@ -20779,7 +20791,8 @@
         "exactDateStart": "2027-01-02T10:00:00+00:00",
         "exactDateEnd": "2027-01-05T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|daily_news_jackpot_madness_weekend_25jt",
@@ -20808,7 +20821,8 @@
         "exactDateStart": "2026-12-31T10:00:00+00:00",
         "exactDateEnd": "2027-01-02T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_bundle_orbs_speed_4_23",
@@ -20824,7 +20838,8 @@
         "exactDateStart": "2026-12-30T10:00:00+00:00",
         "exactDateEnd": "2027-01-02T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_Pack_Fuschia",
@@ -20840,7 +20855,8 @@
         "exactDateStart": "2026-12-29T10:00:00+00:00",
         "exactDateEnd": "2027-01-01T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|OneDayOneBox_Elite",
@@ -20849,8 +20865,8 @@
         "price": null,
         "ribbon": null,
         "discountPercent": null,
-        "exactDateLabel": "≈ 31 декабря — 2 января",
-        "exactDateStart": "2027-01-01T10:00:00.000Z",
+        "exactDateLabel": "≈ 28 — 30 декабря",
+        "exactDateStart": "2026-12-29T10:00:00.000Z",
         "exactDateEnd": null,
         "exactDateApprox": true,
         "exactDateUncertainDays": 1,
@@ -20870,7 +20886,8 @@
         "exactDateStart": "2027-01-03T10:00:00+00:00",
         "exactDateEnd": "2027-01-04T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_LuckyBox_Zoo_Elite",
@@ -20886,7 +20903,8 @@
         "exactDateStart": "2026-12-30T10:00:00+00:00",
         "exactDateEnd": "2026-12-31T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_LuckyBox_Necro_Elite",
@@ -20902,7 +20920,8 @@
         "exactDateStart": "2027-01-02T10:00:00+00:00",
         "exactDateEnd": "2027-01-03T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_LuckyBox_Mystic_Elite",
@@ -20918,7 +20937,8 @@
         "exactDateStart": "2027-01-01T10:00:00+00:00",
         "exactDateEnd": "2027-01-02T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_LuckyBox_Cyber_Elite",
@@ -20934,7 +20954,8 @@
         "exactDateStart": "2026-12-31T10:00:00+00:00",
         "exactDateEnd": "2027-01-01T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_Mystery_Saber_Elite",
@@ -20950,7 +20971,8 @@
         "exactDateStart": "2026-12-29T10:00:00+00:00",
         "exactDateEnd": "2026-12-30T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Daily_news_exchange_office_block_12_2026",
@@ -20963,7 +20985,9 @@
         "exactDateStart": "2026-12-29T10:00:00+00:00",
         "exactDateEnd": "2027-01-26T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_bundle_orbs_crafting_master",
@@ -20979,7 +21003,8 @@
         "exactDateStart": "2026-12-27T10:00:00+00:00",
         "exactDateEnd": "2026-12-29T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_bundle_orbs_experimental_growth_12",
@@ -20995,7 +21020,8 @@
         "exactDateStart": "2026-12-27T10:00:00+00:00",
         "exactDateEnd": "2026-12-30T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_Pack_Crimson",
@@ -21011,7 +21037,8 @@
         "exactDateStart": "2026-12-26T10:00:00+00:00",
         "exactDateEnd": "2026-12-29T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Daily_news_gacha_12days_winter",
@@ -21024,7 +21051,9 @@
         "exactDateStart": "2026-12-25T10:00:00+00:00",
         "exactDateEnd": "2027-01-06T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Daily_news_shop_24h_2026_263b",
@@ -21037,7 +21066,8 @@
         "exactDateStart": "2027-01-02T10:00:00.000Z",
         "exactDateEnd": "2027-01-09T10:00:00.000Z",
         "exactDateApprox": false,
-        "exactDateSource": "rule"
+        "exactDateSource": "rule",
+        "featuredMutant": null
       },
       {
         "id": "264|Daily_news_shop_24h_2026_263a",
@@ -21050,7 +21080,8 @@
         "exactDateStart": "2026-12-26T10:00:00.000Z",
         "exactDateEnd": "2027-01-02T10:00:00.000Z",
         "exactDateApprox": false,
-        "exactDateSource": "rule"
+        "exactDateSource": "rule",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_Mystery_Xmas26_2",
@@ -21066,7 +21097,9 @@
         "exactDateStart": "2026-12-28T10:00:00+00:00",
         "exactDateEnd": "2027-01-08T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_Mystery_Xmas26_1",
@@ -21078,8 +21111,8 @@
         },
         "ribbon": "seasonal",
         "discountPercent": null,
-        "exactDateLabel": "≈ 25 — 27 декабря",
-        "exactDateStart": "2026-12-26T10:00:00.000Z",
+        "exactDateLabel": "≈ 3 — 5 января",
+        "exactDateStart": "2027-01-04T10:00:00.000Z",
         "exactDateEnd": null,
         "exactDateApprox": true,
         "exactDateUncertainDays": 1,
@@ -21096,7 +21129,9 @@
         "exactDateStart": "2026-12-24T10:00:00+00:00",
         "exactDateEnd": "2026-12-27T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|PayWall_xmas26_special",
@@ -21105,8 +21140,8 @@
         "price": null,
         "ribbon": null,
         "discountPercent": null,
-        "exactDateLabel": "≈ 27 — 29 декабря",
-        "exactDateStart": "2026-12-28T10:00:00.000Z",
+        "exactDateLabel": "≈ 3 — 5 января",
+        "exactDateStart": "2027-01-04T10:00:00.000Z",
         "exactDateEnd": null,
         "exactDateApprox": true,
         "exactDateUncertainDays": 1,
@@ -21126,7 +21161,9 @@
         "exactDateStart": "2027-01-01T10:00:00+00:00",
         "exactDateEnd": "2027-01-04T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_Pack_Xmas26_2",
@@ -21142,7 +21179,9 @@
         "exactDateStart": "2026-12-28T10:00:00+00:00",
         "exactDateEnd": "2026-12-31T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       },
       {
         "id": "264|Shop_Pack_Xmas26_1",
@@ -21154,8 +21193,8 @@
         },
         "ribbon": "seasonal",
         "discountPercent": null,
-        "exactDateLabel": "≈ 22 — 24 декабря",
-        "exactDateStart": "2026-12-23T10:00:00.000Z",
+        "exactDateLabel": "≈ 3 — 5 января",
+        "exactDateStart": "2027-01-04T10:00:00.000Z",
         "exactDateEnd": null,
         "exactDateApprox": true,
         "exactDateUncertainDays": 1,
@@ -21172,7 +21211,9 @@
         "exactDateStart": "2026-12-28T10:00:00+00:00",
         "exactDateEnd": "2027-01-08T10:00:00+00:00",
         "exactDateApprox": false,
-        "exactDateSource": "kartel"
+        "exactDateUncertainDays": 1,
+        "exactDateSource": "kartel",
+        "featuredMutant": null
       }
     ],
     "link": "/announcements",
