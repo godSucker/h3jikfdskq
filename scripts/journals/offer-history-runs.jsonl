@@ -562,3 +562,5 @@
 {"ts":"2026-12-30T10:12:14.751Z","script":"offer-history","status":"snapshot_missing"}
 {"ts":"2026-12-30T11:04:15.213Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
 {"ts":"2026-12-30T11:04:17.722Z","script":"offer-history","status":"snapshot_missing"}
+{"ts":"2026-12-30T12:02:15.483Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
+{"ts":"2026-12-30T12:02:17.395Z","script":"offer-history","status":"snapshot_missing"}
