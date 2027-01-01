@@ -576,3 +576,15 @@
 {"ts":"2026-12-31T11:03:56.381Z","script":"offer-history","status":"snapshot_missing"}
 {"ts":"2026-12-31T12:03:43.798Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
 {"ts":"2026-12-31T12:03:45.646Z","script":"offer-history","status":"snapshot_missing"}
+{"ts":"2027-01-01T07:03:23.408Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
+{"ts":"2027-01-01T07:03:26.306Z","script":"offer-history","status":"snapshot_missing"}
+{"ts":"2027-01-01T08:02:34.147Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
+{"ts":"2027-01-01T08:02:36.513Z","script":"offer-history","status":"snapshot_missing"}
+{"ts":"2027-01-01T09:02:34.059Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
+{"ts":"2027-01-01T09:02:36.544Z","script":"offer-history","status":"snapshot_missing"}
+{"ts":"2027-01-01T10:14:06.441Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
+{"ts":"2027-01-01T10:14:08.680Z","script":"offer-history","status":"snapshot_missing"}
+{"ts":"2027-01-01T11:02:46.812Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
+{"ts":"2027-01-01T11:02:49.199Z","script":"offer-history","status":"snapshot_missing"}
+{"ts":"2027-01-01T12:02:37.410Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
+{"ts":"2027-01-01T12:02:39.944Z","script":"offer-history","status":"snapshot_missing"}
