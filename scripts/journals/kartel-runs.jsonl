@@ -590,3 +590,4 @@
 {"ts":"2027-01-02T09:03:25.390Z","fetch":"failure","status":"missing","requested":null,"returned":null,"failed":[],"horizonDays":null,"promoActive":null}
 {"ts":"2027-01-02T10:13:56.701Z","fetch":"failure","status":"missing","requested":null,"returned":null,"failed":[],"horizonDays":null,"promoActive":null}
 {"ts":"2027-01-02T11:04:17.644Z","fetch":"failure","status":"missing","requested":null,"returned":null,"failed":[],"horizonDays":null,"promoActive":null}
+{"ts":"2027-01-02T12:02:31.667Z","fetch":"failure","status":"missing","requested":null,"returned":null,"failed":[],"horizonDays":null,"promoActive":null}
