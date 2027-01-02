@@ -1,5 +1,3 @@
-{"ts":"2026-11-14T07:03:40.456Z","script":"hall-rotations","status":"full","newsWindows":1,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"date-updated"},"wrote":true}
-{"ts":"2026-11-14T07:03:45.695Z","script":"offer-history","status":"ok","mutants":396,"changed":true,"stats":{"droppedLowChanceBox":731,"shop":915,"lastSeen":1,"gacha":120,"dungeon":9,"hall":6,"eventHall":3,"mystery":12,"pvp":63}}
 {"ts":"2026-11-14T08:01:41.138Z","script":"hall-rotations","status":"full","newsWindows":1,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
 {"ts":"2026-11-14T08:01:44.180Z","script":"offer-history","status":"ok","mutants":396,"changed":false,"stats":{"droppedLowChanceBox":731,"shop":915,"lastSeen":1,"gacha":120,"dungeon":9,"hall":6,"eventHall":3,"mystery":12,"pvp":63}}
 {"ts":"2026-11-14T09:03:14.015Z","script":"hall-rotations","status":"full","newsWindows":1,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
@@ -588,3 +586,15 @@
 {"ts":"2027-01-01T11:02:49.199Z","script":"offer-history","status":"snapshot_missing"}
 {"ts":"2027-01-01T12:02:37.410Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
 {"ts":"2027-01-01T12:02:39.944Z","script":"offer-history","status":"snapshot_missing"}
+{"ts":"2027-01-02T07:02:42.729Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
+{"ts":"2027-01-02T07:02:45.158Z","script":"offer-history","status":"snapshot_missing"}
+{"ts":"2027-01-02T08:03:26.883Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
+{"ts":"2027-01-02T08:03:28.815Z","script":"offer-history","status":"snapshot_missing"}
+{"ts":"2027-01-02T09:03:23.167Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
+{"ts":"2027-01-02T09:03:24.860Z","script":"offer-history","status":"snapshot_missing"}
+{"ts":"2027-01-02T10:13:53.625Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
+{"ts":"2027-01-02T10:13:56.160Z","script":"offer-history","status":"snapshot_missing"}
+{"ts":"2027-01-02T11:04:14.453Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
+{"ts":"2027-01-02T11:04:16.826Z","script":"offer-history","status":"snapshot_missing"}
+{"ts":"2027-01-02T12:02:28.752Z","script":"hall-rotations","status":"missing","newsWindows":2,"halls":{"event_hall":"unchanged","jackpot_hall":"unchanged","mystery_hall":"unchanged"},"wrote":true}
+{"ts":"2027-01-02T12:02:31.035Z","script":"offer-history","status":"snapshot_missing"}
